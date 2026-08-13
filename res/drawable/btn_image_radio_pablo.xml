@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@color/sem_color_bg_pressed_subtle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <selector>
+            <item android:state_checked="false" android:drawable="@drawable/btn_radio_image_border_pablo" />
+            <item android:state_checked="true" android:drawable="@drawable/btn_radio_image_border_selected_pablo" />
+        </selector>
+    </item>
+</ripple>

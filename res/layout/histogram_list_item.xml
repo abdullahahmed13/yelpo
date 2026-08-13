@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/histogram_list_item" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.ui.widgets.SpannableRelativeLayout android:layout_gravity="center" android:id="@id/content" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?sublistCellWithDisclosure">
+        <RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/icon" android:paddingRight="@dimen/sem_spacing_padding_200x" android:layout_width="@dimen/histogram_list_item_icon_width" android:layout_height="wrap_content" android:src="@drawable/notification_outline_24x24" android:scaleType="fitCenter" android:layout_centerVertical="true" android:contentDescription="@null" />
+            <LinearLayout android:orientation="vertical" android:paddingRight="@dimen/sem_spacing_padding_400x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/chevron" android:layout_toRightOf="@id/icon" android:layout_centerVertical="true">
+                <TextView android:textColor="@color/sem_color_text_default" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <ProgressBar android:id="@id/progress_bar" android:layout_width="fill_parent" android:layout_height="@dimen/rating_distribution_progressbar_height_small" android:layout_marginTop="@dimen/histogram_list_item_progress_bar_margin_top" android:max="100" android:indeterminate="false" android:indeterminateOnly="false" android:progressDrawable="@drawable/progressbar_thin_red_dark" />
+            </LinearLayout>
+            <ImageView android:id="@id/chevron" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_centerVertical="true" android:contentDescription="@null" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </com.yelp.android.ui.widgets.SpannableRelativeLayout>
+    <View android:layout_gravity="top" android:id="@id/top_divider" android:background="@color/gray_light_interface" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+    <View android:layout_gravity="bottom" android:id="@id/bottom_divider" android:background="@color/gray_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+</FrameLayout>

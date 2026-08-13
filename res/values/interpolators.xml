@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="interpolator" name="msf_interpolator">@android:interpolator/fast_out_slow_in</item>
+</resources>

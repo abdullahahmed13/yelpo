@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@color/blue_regular_interface" />
+    <item android:state_pressed="true" android:drawable="@color/gray_light_interface" />
+    <item android:drawable="@color/white_interface" />
+</selector>

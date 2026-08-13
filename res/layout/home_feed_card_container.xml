@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:id="@id/card_view" android:focusable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_8" android:layout_marginBottom="@dimen/legacy_cookbook_size_8" android:importantForAccessibility="no" android:layout_marginStart="@dimen/legacy_cookbook_size_20" android:layout_marginEnd="@dimen/legacy_cookbook_size_20" app:cardCornerRadius="@dimen/legacy_cookbook_size_8" app:cardElevation="@dimen/legacy_cookbook_size_4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.LinearLayoutCompat android:id="@id/linear_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.google.android.material.card.MaterialCardView>

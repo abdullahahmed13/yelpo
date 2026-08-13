@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/section_footer_button_one" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legacy_cookbook_size_12" android:layout_marginStart="@dimen/legacy_cookbook_size_24" android:layout_marginEnd="@dimen/legacy_cookbook_size_24" style="@style/Cookbook.Button.Core.Primary" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/section_footer_button_two" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_24" android:layout_marginEnd="@dimen/legacy_cookbook_size_24" style="@style/Cookbook.Button.Core.Secondary" />
+</LinearLayout>

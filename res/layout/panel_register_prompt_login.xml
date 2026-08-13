@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:gravity="center_horizontal" android:id="@id/create_account_question" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:text="@string/login_create_account_question_sign_up" yelp:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body3_Semibold" />
+</androidx.constraintlayout.widget.ConstraintLayout>

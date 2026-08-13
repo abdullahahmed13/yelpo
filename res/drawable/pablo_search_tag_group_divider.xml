@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/ref_color_gray_200" />
+    <size android:height="@dimen/cookbook_pill_border_stroke_width" />
+</shape>

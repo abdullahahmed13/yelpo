@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginStart="@dimen/legacy_cookbook_size_24" android:layout_marginEnd="@dimen/legacy_cookbook_size_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legacy_cookbook_size_8" android:text="@string/more_updates_coming_soon" android:maxLines="1" style="@style/Cookbook.TextView.Body3_Regular" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/business_post_carousel_item_follow_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legacy_cookbook_size_24" android:text="@string/follow" app:icon="@drawable/checkmark_24x24" style="@style/Cookbook.Button.Core.Tertiary" />
+</LinearLayout>

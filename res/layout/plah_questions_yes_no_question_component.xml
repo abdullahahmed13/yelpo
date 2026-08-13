@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookConstraintLayout android:paddingBottom="@dimen/ref_spacing_1200x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.helper.widget.Flow android:layout_width="0.0dip" android:layout_height="wrap_content" app:constraint_referenced_ids="question_text, buttons" app:flow_horizontalAlign="center" app:flow_horizontalStyle="spread_inside" app:flow_wrapMode="aligned" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/question_text" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Cookbook.TextView.Body1_Display_Bold" />
+    <include android:id="@id/buttons" layout="@layout/plah_questions_yes_no_buttons" />
+</com.yelp.android.cookbook.CookbookConstraintLayout>

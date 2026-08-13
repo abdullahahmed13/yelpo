@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/legacy_cookbook_size_24" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingHorizontal="@dimen/legacy_cookbook_size_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/black_regular_interface_v2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/unclaimed_badge_drawer_title" style="@style/Cookbook.TextView.Body1_Display_Bold" />
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/black_regular_interface_v2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_12" android:text="@string/unclaimed_badge_drawer_body_1" style="@style/Cookbook.TextView.Body1_Regular" />
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/black_regular_interface_v2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_12" android:text="@string/unclaimed_badge_drawer_body_2" style="@style/Cookbook.TextView.Body1_Regular" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/claimThisBusiness" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_24" android:text="@string/unclaimed_badge_drawer_cta" style="@style/Cookbook.Button.Core.Primary" />
+</LinearLayout>

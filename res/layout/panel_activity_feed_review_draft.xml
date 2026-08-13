@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/sem_color_bg_default" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/gray_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+    <include layout="@layout/panel_activity_feed_user_profile_header" />
+    <TextView android:textAppearance="@style/BodyText" android:id="@id/feed_description" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FeedItemBorder">
+        <include layout="@layout/panel_activity_feed_business_fullcontent_segment" />
+        <LinearLayout android:orientation="vertical" android:id="@id/user_review_draft_layout" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x">
+            <com.yelp.android.cookbook.CookbookReviewRibbon android:id="@id/star_rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginBottom="@dimen/sem_spacing_padding_100x" android:contentDescription="@null" style="@style/Cookbook.ReviewRibbon.Regular" />
+            <TextView android:textAppearance="@style/BodyText" android:ellipsize="end" android:id="@id/review_draft_text" android:background="@drawable/selector_white_rect" android:paddingTop="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="3" android:drawableRight="@null" android:lineSpacingExtra="@dimen/sem_spacing_padding_100x" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="@color/gray_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginTop="@dimen/sem_spacing_padding_200x" />
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/tv_button_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" style="@style/com_button_typography_label_standard_default" />
+    <com.yelp.android.cookbook.CookbookBadge android:id="@id/badge_number" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_4" app:badge_isBorderless="true" app:badge_isRound="true" app:badge_textColor="@color/ref_color_white_100" app:badge_textMaxLine="1" style="@style/Cookbook.Badge.Elite.Small" />
+</merge>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookPill android:textAppearance="@style/SectionText" android:id="@id/party_selector_button" android:layout_width="@dimen/gil_party_size_button_width" android:layout_height="@dimen/legacy_cookbook_size_40" android:layout_marginStart="@dimen/gil_party_size_button_gap" android:layout_marginEnd="@dimen/gil_party_size_button_gap" style="@style/Cookbook.Pill.Text"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

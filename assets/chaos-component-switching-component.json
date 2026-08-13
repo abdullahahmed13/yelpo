@@ -1,0 +1,107 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.switching-component",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "{self._component_identifier}-switching-component-example"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [
+                        "mock-uuid-2"
+                    ],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "off-button",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"Off\", \"type\": \"secondary\", \"onClick\": [{\"action_type\": \"chaos.experimental.set-property-value.v2\", \"parameters\": \"{\\\"property\\\": {\\\"name\\\": \\\"$view.chaos.properties.ephemeral.switching-button-example-state\\\", \\\"type\\\": \\\"boolean\\\"}, \\\"value\\\": {\\\"dataType\\\": \\\"boolean\\\", \\\"data\\\": \\\"true\\\"}}\", \"identifier\": \"mock-uuid-3\"}]}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "on-button",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"On\", \"type\": \"primary\", \"onClick\": [{\"action_type\": \"chaos.experimental.set-property-value.v2\", \"parameters\": \"{\\\"property\\\": {\\\"name\\\": \\\"$view.chaos.properties.ephemeral.switching-button-example-state\\\", \\\"type\\\": \\\"boolean\\\"}, \\\"value\\\": {\\\"dataType\\\": \\\"boolean\\\", \\\"data\\\": \\\"false\\\"}}\", \"identifier\": \"mock-uuid-4\"}]}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "{self._component_identifier}-switching-component-example",
+                    "type": "chaos.experimental.switching-component.v1",
+                    "parameters": "{\"componentIdExpressionId\": \"mock-uuid-5\"}"
+                }
+            ],
+            "expressionsJson": [
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.experimental.operation.v2",
+                    "parameters": "{\"operation\": \"if-then-else\", \"argumentIds\": [\"mock-uuid-6\", \"mock-uuid-7\", \"mock-uuid-8\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.experimental.operation.v2",
+                    "parameters": "{\"operation\": \"if-then-else\", \"argumentIds\": [\"mock-uuid-9\", \"mock-uuid-10\", \"mock-uuid-11\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-9",
+                    "type": "chaos.experimental.operation.v2",
+                    "parameters": "{\"operation\": \"is-null\", \"argumentIds\": [\"mock-uuid-12\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-12",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.properties.ephemeral.switching-button-example-state\", \"type\": \"boolean\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-10",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"boolean\", \"data\": \"false\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-11",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.properties.ephemeral.switching-button-example-state\", \"type\": \"boolean\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"on-button\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-8",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"off-button\"}"
+                }
+            ],
+            "actionsJson": [
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.set-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.properties.ephemeral.switching-button-example-state\", \"type\": \"boolean\"}, \"value\": {\"dataType\": \"boolean\", \"data\": \"false\"}}"
+                }
+            ],
+            "initialViewId": "common.public.internal.mocks.chaos.component.switching-component",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

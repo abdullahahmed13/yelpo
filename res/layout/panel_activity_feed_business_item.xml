@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/selector_white_rect" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/divider_line" android:layout_width="fill_parent" android:layout_height="@dimen/border" />
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/business_image" android:layout_width="@dimen/small_photo_size" android:layout_height="@dimen/small_photo_size" android:src="@null" yelp:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_weight="1.0">
+            <TextView android:textAppearance="@style/BodyText" android:id="@id/business_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.yelp.android.cookbook.CookbookReviewRibbon android:id="@id/star_rating" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Cookbook.ReviewRibbon.Small" />
+                <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:ellipsize="end" android:id="@id/star_rating_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_4" style="@style/Cookbook.TextView.Body3_Regular" />
+            </LinearLayout>
+        </LinearLayout>
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/bookmark_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/save_24x24" android:textOn="" android:textOff="" android:contentDescription="@string/action_bookmark" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textColor="@color/black_extra_light_interface" android:gravity="center_horizontal" android:id="@id/legal_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legal_text_margin" android:layout_marginStart="@dimen/legal_text_margin" android:layout_marginEnd="@dimen/legal_text_margin" style="@style/CaptionGreyText"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

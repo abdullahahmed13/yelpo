@@ -1,0 +1,164 @@
+.class public final Lcom/yelp/android/i5/m;
+.super Ljava/lang/Object;
+.source "SemanticsSort.kt"
+
+# interfaces
+.implements Ljava/util/Comparator;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/Comparator<",
+        "Lcom/yelp/android/i5/x;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final a:Lcom/yelp/android/i5/m;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/yelp/android/i5/m;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Ljava/lang/Object;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/yelp/android/i5/m;->a:Lcom/yelp/android/i5/m;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
+    .locals 2
+
+    .line 1
+    check-cast p1, Lcom/yelp/android/i5/x;
+
+    .line 2
+    .line 3
+    check-cast p2, Lcom/yelp/android/i5/x;
+
+    .line 4
+    .line 5
+    invoke-virtual {p1}, Lcom/yelp/android/i5/x;->h()Lcom/yelp/android/g4/d;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    invoke-virtual {p2}, Lcom/yelp/android/i5/x;->h()Lcom/yelp/android/g4/d;
+
+    .line 10
+    .line 11
+    .line 12
+    move-result-object p2
+
+    .line 13
+    iget v0, p2, Lcom/yelp/android/g4/d;->c:F
+
+    .line 14
+    .line 15
+    iget v1, p1, Lcom/yelp/android/g4/d;->c:F
+
+    .line 16
+    .line 17
+    invoke-static {v0, v1}, Ljava/lang/Float;->compare(FF)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v0
+
+    .line 21
+    if-eqz v0, :cond_0
+
+    .line 22
+    .line 23
+    return v0
+
+    .line 24
+    :cond_0
+    iget v0, p1, Lcom/yelp/android/g4/d;->b:F
+
+    .line 25
+    .line 26
+    iget v1, p2, Lcom/yelp/android/g4/d;->b:F
+
+    .line 27
+    .line 28
+    invoke-static {v0, v1}, Ljava/lang/Float;->compare(FF)I
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v0
+
+    .line 32
+    if-eqz v0, :cond_1
+
+    .line 33
+    .line 34
+    return v0
+
+    .line 35
+    :cond_1
+    iget v0, p1, Lcom/yelp/android/g4/d;->d:F
+
+    .line 36
+    .line 37
+    iget v1, p2, Lcom/yelp/android/g4/d;->d:F
+
+    .line 38
+    .line 39
+    invoke-static {v0, v1}, Ljava/lang/Float;->compare(FF)I
+
+    .line 40
+    .line 41
+    .line 42
+    move-result v0
+
+    .line 43
+    if-eqz v0, :cond_2
+
+    .line 44
+    .line 45
+    return v0
+
+    .line 46
+    :cond_2
+    iget p2, p2, Lcom/yelp/android/g4/d;->a:F
+
+    .line 47
+    .line 48
+    iget p1, p1, Lcom/yelp/android/g4/d;->a:F
+
+    .line 49
+    .line 50
+    invoke-static {p2, p1}, Ljava/lang/Float;->compare(FF)I
+
+    .line 51
+    .line 52
+    .line 53
+    move-result p1
+
+    .line 54
+    return p1
+.end method

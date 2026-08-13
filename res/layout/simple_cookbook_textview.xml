@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookTextView android:textColor="@color/black_regular_interface_v2" android:id="@android:id/text1" android:paddingLeft="@dimen/sem_spacing_padding_300x" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_300x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:foreground="?selectableItemBackground" android:minWidth="150.0dip" style="@style/Cookbook.TextView.Body3_Semibold"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/popular_dishes_coordinator" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:layout_gravity="top" android:id="@id/anim_toolbar" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:layout_collapseMode="pin">
+            <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_black_100" android:gravity="start" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Cookbook.TextView.Body1_Bold" />
+        </androidx.appcompat.widget.Toolbar>
+        <com.yelp.android.cookbook.CookbookTabs android:id="@id/tabs" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:tabContentStart="@dimen/legacy_cookbook_size_32" style="@style/Cookbook.Tabs.Header" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <include layout="@layout/activity_popular_dishes_placeholder" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent" yelp:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <androidx.viewpager2.widget.ViewPager2 android:id="@id/popular_dishes_viewpager" android:layout_width="fill_parent" android:layout_height="0.0dip" yelp:layout_constraintBottom_toTopOf="@id/sticky_layout" yelp:layout_constraintTop_toTopOf="parent" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/sticky_layout" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/cookbook_banner_height" android:elevation="@dimen/legacy_cookbook_size_20" yelp:layout_constraintBottom_toBottomOf="parent">
+            <com.yelp.android.cookbook.CookbookButton android:layout_gravity="bottom" android:id="@id/sticky_button" android:layout_width="fill_parent" android:layout_height="@dimen/cookbook_button_height" android:layout_marginTop="@dimen/legacy_cookbook_size_8" android:layout_marginBottom="@dimen/legacy_cookbook_size_16" android:text="@string/start_order" android:layout_marginStart="@dimen/legacy_cookbook_size_24" android:layout_marginEnd="@dimen/legacy_cookbook_size_24" yelp:layout_constraintBottom_toBottomOf="parent" yelp:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.Button.Core.Primary" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

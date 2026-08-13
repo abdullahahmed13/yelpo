@@ -1,0 +1,25 @@
+.class public interface abstract Lcom/yelp/android/ui/activities/profile/usercheckins/a$a;
+.super Ljava/lang/Object;
+.source "UserCheckInAdapter.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yelp/android/ui/activities/profile/usercheckins/a;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x609
+    name = "a"
+.end annotation
+
+
+# virtual methods
+.method public abstract G5(Lcom/yelp/android/model/checkins/network/YelpCheckIn;Z)V
+.end method
+
+.method public abstract T4(Lcom/yelp/android/model/checkins/network/YelpCheckIn;Z)V
+.end method
+
+.method public abstract Z4(Lcom/yelp/android/model/checkins/network/YelpCheckIn;Z)V
+.end method

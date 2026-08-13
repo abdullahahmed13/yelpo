@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingTop="@dimen/sem_spacing_padding_300x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/TitleText" android:textColor="@color/black_extra_light_interface" android:id="@id/header_text" android:layout_width="0.0dip" android:layout_height="wrap_content" yelp:layout_constraintBottom_toBottomOf="parent" yelp:layout_constraintEnd_toStartOf="@id/header_clickable_text" yelp:layout_constraintStart_toStartOf="parent" yelp:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textAppearance="@style/TitleText" android:textColor="@color/blue_regular_interface" android:id="@id/header_clickable_text" android:layout_width="wrap_content" android:layout_height="wrap_content" yelp:layout_constraintBottom_toBottomOf="parent" yelp:layout_constraintEnd_toEndOf="parent" yelp:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

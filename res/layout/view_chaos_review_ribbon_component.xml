@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookReviewRibbon android:id="@id/review_ribbon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.ReviewRibbon.Regular" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/review_text_container" android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="no" android:layout_marginStart="@dimen/legacy_cookbook_size_4" app:layout_constraintHorizontal_bias="0.0">
+        <com.yelp.android.cookbook.CookbookTextView android:id="@id/review_rating_text" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body3_Bold" />
+        <com.yelp.android.cookbook.CookbookTextView android:id="@id/review_count_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_4" app:layout_constraintBottom_toBottomOf="@id/review_rating_text" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_bias="0.0" app:layout_constraintStart_toEndOf="@id/review_rating_text" app:layout_constraintTop_toTopOf="@id/review_rating_text" app:layout_goneMarginStart="0.0dip" style="@style/Cookbook.TextView.Body3_Regular" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

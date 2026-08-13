@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookTwoTierButton android:id="@id/biz_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="@dimen/legacy_cookbook_size_20" app:icon="@drawable/pencil_v2_24x24" app:iconColor="@color/ref_color_black_100" app:label="@string/map" app:layout_constraintBottom_toTopOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

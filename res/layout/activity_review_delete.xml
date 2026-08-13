@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/reasons" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.yelp.android.cookbook.CookbookAlert android:id="@id/error_notification" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" yelp:alertTextPrimary="@string/please_select_a_reason" style="@style/Cookbook.Alert.Priority.Medium.Error" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_300x" android:text="@string/reason_to_remove_review" />
+        <com.yelp.android.ui.widgets.recyclerview.YelpRecyclerView android:id="@android:id/list" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+        <Button android:id="@id/continue_button" android:layout_width="fill_parent" android:layout_height="@dimen/clickable_size" android:layout_margin="@dimen/sem_spacing_padding_200x" android:text="@string/continue_action" android:textAllCaps="true" style="@style/Widget.Button" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/comment" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <TextView android:textAppearance="@style/SectionText" android:textColor="@color/sem_color_text_default" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/additional_information_about" style="@style/CaptionGreyText" />
+        <TextView android:textColor="@color/blue_regular_interface" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/additional_comments" />
+        <EditText android:id="@id/comment_box" android:layout_width="fill_parent" android:layout_height="wrap_content" android:inputType="textMultiLine" android:layout_marginStart="@dimen/sem_spacing_padding_200x" android:layout_marginEnd="@dimen/sem_spacing_padding_200x" />
+        <Button android:id="@id/delete_review_button" android:layout_width="fill_parent" android:layout_height="@dimen/clickable_size" android:layout_margin="@dimen/sem_spacing_padding_200x" android:text="@string/remove_review" android:textAllCaps="true" style="@style/Widget.Button" />
+    </LinearLayout>
+</merge>

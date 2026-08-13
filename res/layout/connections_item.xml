@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legacy_cookbook_size_12" android:paddingStart="@dimen/legacy_cookbook_size_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/catf_button" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Cookbook.Button.Core.Secondary" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/waitlist_details" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/live_bullet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/bullet_v2_16x16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/live_prefix" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toEndOf="@id/live_bullet" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body3_Semibold" />
+        <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_green_500" android:id="@id/live_title" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/live_prefix" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body3_Semibold" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

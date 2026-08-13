@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/cookbook_corner_radius" />
+    <stroke android:width="@dimen/cookbook_badge_border_width" android:color="@color/black_extra_light_alpha_20_interface_v2" />
+</shape>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_black_100" android:id="@id/text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/legacy_cookbook_size_24" android:paddingEnd="@dimen/legacy_cookbook_size_24" style="@style/Cookbook.TextView.Body1_Display_Bold"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

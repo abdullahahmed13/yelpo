@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:paddingLeft="@dimen/legacy_cookbook_size_24" android:paddingRight="@dimen/legacy_cookbook_size_24" android:paddingBottom="@dimen/legacy_cookbook_size_24" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/rating_overall" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yelp.android.cookbook.CookbookTextView android:id="@id/overall_rating" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body1_Bold" />
+        <com.yelp.android.cookbook.CookbookReviewRibbon android:id="@id/stars_rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_8" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/overall_rating" style="@style/Cookbook.ReviewRibbon.Regular" />
+        <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/reviews_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_8" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/stars_rating" style="@style/Cookbook.TextView.Body2_Regular" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/rating_distribution" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/progress_bar_margin_start" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/rating_overall" app:layout_constraintTop_toTopOf="parent">
+        <include android:id="@id/row_1" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/business_review_rating_row" />
+        <include android:id="@id/row_2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/progress_bar_margin_top" layout="@layout/business_review_rating_row" />
+        <include android:id="@id/row_3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/progress_bar_margin_top" layout="@layout/business_review_rating_row" />
+        <include android:id="@id/row_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/progress_bar_margin_top" layout="@layout/business_review_rating_row" />
+        <include android:id="@id/row_5" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/progress_bar_margin_top" layout="@layout/business_review_rating_row" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

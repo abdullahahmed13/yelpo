@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="@dimen/search_tags_detailed_panel_height"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/separator" android:background="@color/sem_color_divider_default" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/search_tag_filter_holder" android:background="@color/sem_color_bg_default" android:paddingTop="@dimen/sem_spacing_padding_100x" android:paddingRight="@dimen/sem_spacing_padding_100x" android:paddingBottom="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Widget.TextView.SectionDivider">
+        <TextView android:textAppearance="@style/BodyGreyText" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/search_tag_filter_text" android:clickable="false" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_100x" android:maxLines="1" android:layout_weight="1.0" />
+        <Button android:textAppearance="@style/ButtonText" android:textColor="@color/blue_regular_interface" android:layout_gravity="right|center" android:id="@id/filter_modify_button" android:paddingLeft="@dimen/sem_spacing_padding_100x" android:paddingRight="@dimen/sem_spacing_padding_100x" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filter_modify_button_label" android:includeFontPadding="false" android:textAllCaps="true" style="?android:borderlessButtonStyle" />
+    </LinearLayout>
+</LinearLayout>

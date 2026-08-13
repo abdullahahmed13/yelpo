@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/SectionText" android:id="@id/deal_title" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/purchase_row" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="3.0">
+        <TextView android:gravity="left" android:id="@id/customer" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:gravity="left" android:id="@id/purchaser" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+    <TextView android:id="@id/expiration" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <TextView android:textAppearance="@style/TitleText" android:textColor="@color/red_dark_interface" android:id="@id/what_you_get" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

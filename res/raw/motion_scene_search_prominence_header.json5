@@ -1,0 +1,70 @@
+{
+  ConstraintSets: {
+    start: {
+      fakeStatusBar: {
+        width: 'spread',
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+        top: ['parent', 'top']
+      },
+      categoryIcons: {
+        width: 'spread',
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+        top: ['fakeStatusBar', 'bottom'],
+        alpha: 1
+      },
+      searchBar: {
+        width: 'spread',
+        height: 80,
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+        top: ['categoryIcons', 'bottom']
+      },
+      headerContainer: {
+        width: 'spread',
+        height: 'spread',
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+        top: ['parent', 'top'],
+        bottom: ['searchBar', 'bottom']
+      }
+    },
+    end: {
+      fakeStatusBar: {
+        width: 'spread',
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+        top: ['parent', 'top']
+      },
+      categoryIcons: {
+        width: 'spread',
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+        bottom: ['fakeStatusBar', 'bottom', 8],
+        alpha: 0
+      },
+      searchBar: {
+        width: 'spread',
+        height: 72,
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+        top: ['fakeStatusBar', 'bottom']
+      },
+      headerContainer: {
+        width: 'spread',
+        height: 'spread',
+        start: ['parent', 'start'],
+        end: ['parent', 'end'],
+        top: ['parent', 'top'],
+        bottom: ['searchBar', 'bottom']
+      }
+    }
+  },
+  Transitions: {
+    default: {
+      from: 'start',
+      to: 'end'
+    }
+  }
+}

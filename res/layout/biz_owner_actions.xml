@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/biz_actions_drawer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/legacy_cookbook_size_20"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

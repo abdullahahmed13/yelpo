@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/LegacyBody2_Text_Bold" android:textColor="@color/black_regular_interface_v2" android:id="@id/title" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingTop="@dimen/sem_spacing_padding_300x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+    <View android:id="@id/divider" android:background="@color/gray_divider" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_margin="@dimen/sem_spacing_padding_200x" android:layout_below="@id/title" />
+    <com.yelp.android.ui.util.ScrollToLoadListView android:id="@android:id/list" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@drawable/user_passport_pressed" android:divider="@color/gray_divider" android:dividerHeight="@dimen/separator_line_width" android:fillViewport="true" android:layout_below="@id/divider" android:layout_alignParentBottom="true" style="?listViewStyle" />
+    <com.yelp.android.ui.panels.PanelLoading android:id="@id/loading" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <TextView android:textAppearance="@style/BodyGrayLightText" android:gravity="center" android:id="@id/error_panel" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/sem_spacing_padding_200x" android:text="@string/unknown_error" />
+</RelativeLayout>

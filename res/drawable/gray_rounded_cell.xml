@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <corners android:radius="@dimen/item_quantity_corner_radius" />
+    <solid android:color="@color/gray_regular_interface" />
+    <padding android:left="@dimen/sem_spacing_padding_50x" android:top="@dimen/sem_spacing_padding_50x" android:right="@dimen/sem_spacing_padding_50x" android:bottom="@dimen/sem_spacing_padding_50x" />
+</shape>

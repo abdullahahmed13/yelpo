@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/cost_guide_gradient" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_8" android:layout_marginBottom="@dimen/legacy_cookbook_size_4" app:layout_constraintBottom_toTopOf="@id/gradient" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/subtitle">
+        <com.yelp.android.cookbook.CookbookTextView android:gravity="center_horizontal" android:id="@id/min_price" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/Cookbook.TextView.Body2_Bold" />
+        <com.yelp.android.cookbook.CookbookTextView android:gravity="center" android:id="@id/avg_price" android:background="@drawable/rounded_gray_rect" android:padding="@dimen/ref_spacing_50x" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Cookbook.TextView.Body3_Bold" />
+        <com.yelp.android.cookbook.CookbookTextView android:gravity="center_horizontal" android:id="@id/max_price" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/Cookbook.TextView.Body2_Bold" />
+    </LinearLayout>
+    <LinearLayout android:id="@id/gradient" android:background="@drawable/cost_guide_gradient" android:layout_width="fill_parent" android:layout_height="@dimen/legacy_cookbook_size_20" android:layout_marginBottom="@dimen/legacy_cookbook_size_8" app:layout_constraintBottom_toTopOf="@id/get_quotes_button" app:layout_constraintStart_toStartOf="parent">
+        <ImageView android:id="@id/arrow1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/trending_down_v2_16x16" android:layout_weight="1.0" android:contentDescription="@null" app:tint="@color/white" />
+        <ImageView android:id="@id/arrow2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/trending_down_v2_16x16" android:layout_weight="1.0" android:contentDescription="@null" app:tint="@color/white" />
+        <ImageView android:id="@id/arrow3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:src="@drawable/trending_down_v2_16x16" android:layout_weight="1.0" android:contentDescription="@null" app:tint="@color/white" />
+    </LinearLayout>
+</merge>

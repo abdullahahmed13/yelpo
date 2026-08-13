@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ref_spacing_50x" android:layout_marginBottom="@dimen/ref_spacing_50x"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.helper.widget.Flow android:id="@id/badges_flow" android:layout_width="wrap_content" android:layout_height="wrap_content" app:constraint_referenced_ids="first_badge,divider,second_badge" app:flow_horizontalBias="0.0" app:flow_horizontalStyle="packed" app:flow_wrapMode="chain" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <RelativeLayout android:id="@id/first_badge" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="@id/badges_flow" app:layout_constraintTop_toTopOf="@id/badges_flow">
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/first_badge_photo" android:layout_width="@dimen/legacy_cookbook_size_16" android:layout_height="@dimen/legacy_cookbook_size_16" android:layout_centerVertical="true" android:contentDescription="@null" android:layout_marginEnd="@dimen/legacy_cookbook_size_4" />
+        <com.yelp.android.cookbook.CookbookTextView android:ellipsize="end" android:id="@id/first_badge_text" android:padding="@dimen/ref_spacing_50x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_toEndOf="@id/first_badge_photo" style="@style/Cookbook.TextView.Body3_Bold" />
+    </RelativeLayout>
+    <TextView android:id="@id/divider" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/dot_with_spaces" />
+    <RelativeLayout android:id="@id/second_badge" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/second_badge_photo" android:layout_width="@dimen/legacy_cookbook_size_16" android:layout_height="@dimen/legacy_cookbook_size_16" android:layout_centerVertical="true" android:contentDescription="@null" android:layout_marginEnd="@dimen/legacy_cookbook_size_4" />
+        <com.yelp.android.cookbook.CookbookTextView android:ellipsize="end" android:id="@id/second_badge_text" android:padding="@dimen/ref_spacing_50x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:includeFontPadding="false" android:layout_toEndOf="@id/second_badge_photo" style="@style/Cookbook.TextView.Body3_Bold" />
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

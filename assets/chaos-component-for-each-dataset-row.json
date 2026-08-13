@@ -1,0 +1,83 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.for-each-dataset-row",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "ForEachDatasetRowV1-default"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [
+                        "mock-uuid-2"
+                    ],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.experimental.dynamic-component.v1",
+                    "parameters": "{\"staticComponentType\": \"chaos.experimental.text.v1\", \"parametersExpressionId\": \"mock-uuid-4\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ForEachDatasetRowV1-default",
+                    "type": "chaos.experimental.for-each-dataset-row.v1",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-5\", \"rowComponentIds\": [\"mock-uuid-3\"]}"
+                }
+            ],
+            "expressionsJson": [
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.experimental.map.v1",
+                    "parameters": "{\"keyToExpressionId\": {\"data\": \"mock-uuid-6\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.experimental.map.v1",
+                    "parameters": "{\"keyToExpressionId\": {\"style\": \"mock-uuid-7\", \"value\": \"mock-uuid-8\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"body1-display-bold\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-8",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$row.views\", \"type\": \"string\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-dataset\", \"type\": \"dataset\"}}"
+                }
+            ],
+            "actionsJson": [
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.set-dataset-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-dataset\", \"type\": \"dataset\"}, \"dataset\": {\"datasetType\": \"chaos.ephemeral.v1\", \"columnIds\": [\"views\", \"attribution\", \"date\"], \"columnTypes\": [{\"columnId\": \"views\", \"dataType\": \"integer\"}, {\"columnId\": \"attribution\", \"dataType\": \"string\"}, {\"columnId\": \"organic\", \"dataType\": \"string\"}], \"rows\": [{\"views\": {\"dataType\": \"integer\", \"data\": \"100\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-01\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"200\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-02\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"300\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-03\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"400\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-04\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"500\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-05\"}}]}}"
+                }
+            ],
+            "initialViewId": "common.public.internal.mocks.chaos.component.for-each-dataset-row",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

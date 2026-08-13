@@ -1,0 +1,555 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.horizontal-stack",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "HorizontalStackV3-basic",
+                            "HorizontalStackV3-left-align",
+                            "HorizontalStackV3-right-align",
+                            "HorizontalStackV3-center-align",
+                            "HorizontalStackV3-bottom-vert-align",
+                            "HorizontalStackV3-center-vert-align",
+                            "HorizontalStackV3-top-vert-align",
+                            "HorizontalStackV3-blue-border-with-shadow",
+                            "HorizontalStackV3-gray-bg-black-border-dashed",
+                            "HorizontalStackV3-horizontal-separator",
+                            "HorizontalStackV3-blue-border-with-custom-radii",
+                            "HorizontalStackV2-basic",
+                            "HorizontalStackV2-left-align",
+                            "HorizontalStackV2-right-align",
+                            "HorizontalStackV2-center-align",
+                            "HorizontalStackV2-bottom-vert-align",
+                            "HorizontalStackV2-center-vert-align",
+                            "HorizontalStackV2-top-vert-align",
+                            "HorizontalStackV2-blue-border-with-shadow",
+                            "HorizontalStackV2-gray-bg-black-border-dashed",
+                            "HorizontalStackV2-horizontal-separator"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"basic-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"basic-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"basic-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-basic",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-2\", \"mock-uuid-3\", \"mock-uuid-4\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-basic\\\"}\", \"identifier\": \"mock-uuid-5\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"left-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"left-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-8",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"left-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-left-align",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-6\", \"mock-uuid-7\", \"mock-uuid-8\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-left-align\\\"}\", \"identifier\": \"mock-uuid-9\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-10",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"right-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-11",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"right-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-12",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"right-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-right-align",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-10\", \"mock-uuid-11\", \"mock-uuid-12\"], \"horizontalAlignment\": \"right\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-right-align\\\"}\", \"identifier\": \"mock-uuid-13\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-14",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-15",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-16",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-center-align",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-14\", \"mock-uuid-15\", \"mock-uuid-16\"], \"horizontalAlignment\": \"center\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-center-align\\\"}\", \"identifier\": \"mock-uuid-17\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-18",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"bottom-vert-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-19",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"bottom-vert-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-20",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"bottom-vert-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-bottom-vert-align",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-18\", \"mock-uuid-19\", \"mock-uuid-20\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"bottom\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-bottom-vert-align\\\"}\", \"identifier\": \"mock-uuid-21\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-22",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-vert-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-23",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-vert-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-24",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-vert-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-center-vert-align",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-22\", \"mock-uuid-23\", \"mock-uuid-24\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"center\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-center-vert-align\\\"}\", \"identifier\": \"mock-uuid-25\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-26",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"top-vert-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-27",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"top-vert-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-28",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"top-vert-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-top-vert-align",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-26\", \"mock-uuid-27\", \"mock-uuid-28\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-top-vert-align\\\"}\", \"identifier\": \"mock-uuid-29\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-30",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"shadow-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-31",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"shadow-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-32",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"shadow-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-blue-border-with-shadow",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-30\", \"mock-uuid-31\", \"mock-uuid-32\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"shadowConfig\": {\"blurRadius\": 5, \"color\": \"grayscale-black-regular\", \"opacity\": 0.2}, \"borderConfig\": {\"borderStyle\": \"dashed\", \"borderWidth\": 1, \"borderRadius\": 0.0, \"borderColor\": \"ui-blue-regular\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-blue-border-with-shadow\\\"}\", \"identifier\": \"mock-uuid-33\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-34",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"gray-bg-black-border-dashed-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-35",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"gray-bg-black-border-dashed-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-36",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"gray-bg-black-border-dashed-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-gray-bg-black-border-dashed",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-34\", \"mock-uuid-35\", \"mock-uuid-36\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"borderConfig\": {\"borderStyle\": \"dashed\", \"borderWidth\": 1, \"borderRadius\": 5, \"backgroundColor\": \"grayscale-gray-light\", \"borderColor\": \"grayscale-black-regular\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-gray-bg-black-border-dashed\\\"}\", \"identifier\": \"mock-uuid-37\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-38",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"horizontal-separator-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-39",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"horizontal-separator-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-40",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"horizontal-separator-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-horizontal-separator",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-38\", \"mock-uuid-39\", \"mock-uuid-40\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"separatorConfig\": {\"width\": 5, \"color\": \"grayscale-gray-light\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-horizontal-separator\\\"}\", \"identifier\": \"mock-uuid-41\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-42",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"blue-border-with-custom-radii-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-43",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"blue-border-with-custom-radii-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-44",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"blue-border-with-custom-radii-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV3-blue-border-with-custom-radii",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-42\", \"mock-uuid-43\", \"mock-uuid-44\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"shadowConfig\": {\"blurRadius\": 5, \"color\": \"grayscale-black-regular\", \"opacity\": 0.5}, \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1, \"borderRadius\": 5, \"customCornerRadii\": {\"topLeft\": 10, \"topRight\": 5, \"bottomLeft\": 5, \"bottomRight\": 10}, \"borderColor\": \"ui-blue-regular\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV3-blue-border-with-custom-radii\\\"}\", \"identifier\": \"mock-uuid-45\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-46",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"basic-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-47",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"basic-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-48",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"basic-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-basic",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-46\", \"mock-uuid-47\", \"mock-uuid-48\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-basic\\\"}\", \"identifier\": \"mock-uuid-49\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-50",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"left-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-51",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"left-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-52",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"left-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-left-align",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-50\", \"mock-uuid-51\", \"mock-uuid-52\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-left-align\\\"}\", \"identifier\": \"mock-uuid-53\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-54",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"right-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-55",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"right-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-56",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"right-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-right-align",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-54\", \"mock-uuid-55\", \"mock-uuid-56\"], \"horizontalAlignment\": \"right\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-right-align\\\"}\", \"identifier\": \"mock-uuid-57\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-58",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-59",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-60",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-center-align",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-58\", \"mock-uuid-59\", \"mock-uuid-60\"], \"horizontalAlignment\": \"center\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-center-align\\\"}\", \"identifier\": \"mock-uuid-61\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-62",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"bottom-vert-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-63",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"bottom-vert-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-64",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"bottom-vert-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-bottom-vert-align",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-62\", \"mock-uuid-63\", \"mock-uuid-64\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"bottom\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-bottom-vert-align\\\"}\", \"identifier\": \"mock-uuid-65\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-66",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-vert-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-67",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-vert-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-68",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"center-vert-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-center-vert-align",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-66\", \"mock-uuid-67\", \"mock-uuid-68\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"center\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-center-vert-align\\\"}\", \"identifier\": \"mock-uuid-69\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-70",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"top-vert-align-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-71",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"top-vert-align-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-72",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"top-vert-align-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-top-vert-align",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-70\", \"mock-uuid-71\", \"mock-uuid-72\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-top-vert-align\\\"}\", \"identifier\": \"mock-uuid-73\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-74",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"with-shadow-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-75",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"with-shadow-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-76",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"with-shadow-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-blue-border-with-shadow",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-74\", \"mock-uuid-75\", \"mock-uuid-76\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"hasShadow\": true, \"borderConfig\": {\"borderStyle\": \"dashed\", \"borderWidth\": 1, \"borderRadius\": 5, \"borderColor\": \"ui-blue-regular\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-with-shadow\\\"}\", \"identifier\": \"mock-uuid-77\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-78",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"gray-bg-black-border-dashed-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-79",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"gray-bg-black-border-dashed-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-80",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"gray-bg-black-border-dashed-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-gray-bg-black-border-dashed",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-78\", \"mock-uuid-79\", \"mock-uuid-80\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"hasShadow\": true, \"borderConfig\": {\"borderStyle\": \"dashed\", \"borderWidth\": 1, \"borderRadius\": 5, \"backgroundColor\": \"grayscale-gray-light\", \"borderColor\": \"grayscale-black-regular\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-gray-bg-black-border-dashed\\\"}\", \"identifier\": \"mock-uuid-81\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-82",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"horizontal-separator-1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-83",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"horizontal-separator-2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-84",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-bold\", \"value\": \"horizontal-separator-3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "HorizontalStackV2-horizontal-separator",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-82\", \"mock-uuid-83\", \"mock-uuid-84\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\", \"separatorConfig\": {\"width\": 5, \"color\": \"grayscale-gray-light\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Clicked HorizontalStackV2-horizontal-separator\\\"}\", \"identifier\": \"mock-uuid-85\"}]}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.horizontal-stack",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

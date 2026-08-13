@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.ui.util.SquareRelativeLayout android:id="@id/add_media_cell_button" android:background="@drawable/button_add_media_cell" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_50x" style="?android:buttonStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/BodyBlackExtraLightText" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add" android:includeFontPadding="false" android:drawableTop="@null" android:drawablePadding="@dimen/sem_spacing_padding_200x" />
+</com.yelp.android.ui.util.SquareRelativeLayout>

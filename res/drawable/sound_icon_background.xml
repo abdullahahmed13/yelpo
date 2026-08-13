@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/shadow_for_white_text" />
+    <size android:height="@dimen/sem_spacing_padding_200x" android:width="@dimen/sem_spacing_padding_200x" />
+</shape>

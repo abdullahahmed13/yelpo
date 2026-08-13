@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/white_interface" />
+    <corners android:radius="@dimen/badge_border_radius" />
+    <size android:height="@dimen/badge_borderless_height" android:width="@dimen/badge_borderless_width" />
+</shape>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.ui.widgets.recyclerview.YelpRecyclerView android:id="@id/menu_headers_recycler_view" android:background="@drawable/white_cell_with_top_and_bottom_border" android:visibility="gone" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" />
+    <FrameLayout android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/gray_dark_interface_v2" android:gravity="center" android:layout_gravity="center" android:id="@id/menu_hours" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="@dimen/search_bar_height" android:drawableLeft="@drawable/clock_18x18" android:drawablePadding="@dimen/sem_spacing_padding_100x" style="@style/Cookbook.TextView.Body2_Regular" />
+    </FrameLayout>
+</LinearLayout>

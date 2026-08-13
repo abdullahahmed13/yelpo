@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookTextView android:id="@id/menu_section_header_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_20" android:layout_marginStart="@dimen/legacy_cookbook_size_16" style="@style/Cookbook.TextView.Body1_Bold"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

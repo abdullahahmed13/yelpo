@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/HeadlineText" android:textStyle="bold" android:textColor="@color/sem_color_text_default" android:id="@id/report_dialog_title" android:paddingLeft="@dimen/sem_spacing_padding_400x" android:paddingTop="@dimen/sem_spacing_padding_400x" android:paddingRight="@dimen/sem_spacing_padding_400x" android:paddingBottom="@dimen/sem_spacing_padding_300x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@null" />
+    <View android:background="@color/divider_gray" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/not_helpful_layout" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_400x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@id/not_helpful_button" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/RadioButton" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/SectionText" android:textColor="@color/sem_color_text_default" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/not_helpful" />
+            <TextView android:textAppearance="@style/BodyText" android:textColor="@color/sem_color_text_subtle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/not_helpful_description" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/miscategorized_layout" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_400x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@id/miscategorized_button" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/RadioButton" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/SectionText" android:textColor="@color/sem_color_text_default" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/miscategorized" />
+            <TextView android:textAppearance="@style/BodyText" android:textColor="@color/sem_color_text_subtle" android:id="@id/miscategorized_category" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@null" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/inappropriate_layout" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_400x" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@id/inappropriate_button" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/RadioButton" />
+        <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/SectionText" android:textColor="@color/sem_color_text_default" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/inappropriate" />
+            <TextView android:textAppearance="@style/BodyText" android:textColor="@color/sem_color_text_subtle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/inappropriate_description" />
+        </LinearLayout>
+    </LinearLayout>
+    <EditText android:gravity="top" android:id="@id/complaint" android:background="@color/transparent" android:paddingLeft="@dimen/sem_spacing_padding_400x" android:paddingTop="@dimen/sem_spacing_padding_100x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_100x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/whats_inappropriate_about_this_photo" android:minLines="4" android:inputType="textMultiLine" />
+    <View android:background="@color/divider_gray" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginTop="@dimen/sem_spacing_padding_200x" />
+    <LinearLayout android:layout_gravity="right" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/cancel_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/cancel_button" style="@style/Cookbook.Button.Core.Ghost" />
+        <com.yelp.android.cookbook.CookbookButton android:enabled="false" android:layout_gravity="right" android:id="@id/report_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_300x" android:text="@string/report" style="@style/Cookbook.Button.Core.Ghost" />
+    </LinearLayout>
+</LinearLayout>

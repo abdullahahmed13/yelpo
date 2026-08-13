@@ -1,0 +1,108 @@
+.class public final Lcom/yelp/android/lb1/p1;
+.super Lcom/yelp/android/lb1/x4;
+.source "SearchResultAnnotationActionServices.java"
+
+# interfaces
+.implements Lcom/yelp/android/lb1/m1;
+
+
+# static fields
+.field public static final CREATOR:Lcom/yelp/parcelgen/JsonParser$DualCreator;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/yelp/parcelgen/JsonParser$DualCreator<",
+            "Lcom/yelp/android/lb1/p1;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    .line 1
+    new-instance v0, Lcom/yelp/android/lb1/p1$a;
+
+    .line 2
+    .line 3
+    invoke-direct {v0}, Lcom/yelp/parcelgen/JsonParser$DualCreator;-><init>()V
+
+    .line 4
+    .line 5
+    .line 6
+    sput-object v0, Lcom/yelp/android/lb1/p1;->CREATOR:Lcom/yelp/parcelgen/JsonParser$DualCreator;
+
+    .line 7
+    .line 8
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/yelp/android/lb1/x4;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public final U()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/yelp/android/lb1/x4;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    return-object v0
+
+    .line 6
+    :cond_0
+    const-string v0, ""
+
+    .line 7
+    .line 8
+    return-object v0
+.end method
+
+.method public final W0()Z
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public final Y1()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    return v0
+.end method
+
+.method public final c()Lcom/yelp/android/model/search/enums/SearchResultAnnotationActionType;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lcom/yelp/android/model/search/enums/SearchResultAnnotationActionType;->VIEW_SERVICES:Lcom/yelp/android/model/search/enums/SearchResultAnnotationActionType;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

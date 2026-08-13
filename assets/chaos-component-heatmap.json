@@ -1,0 +1,53 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.heatmap",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "mock-uuid-2"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [
+                        "mock-uuid-3"
+                    ],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.heatmap.v1",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-4\", \"latitudeColumnId\": \"latitude\", \"longitudeColumnId\": \"longitude\", \"coordinateTypeColumnId\": \"type\", \"coordinateWeightColumnId\": \"weight\", \"isInteractive\": true, \"webConfiguration\": {\"locale\": \"en_US\"}}"
+                }
+            ],
+            "expressionsJson": [
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.heatmap-example-dataset\", \"type\": \"dataset\"}}"
+                }
+            ],
+            "actionsJson": [
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.experimental.set-dataset-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.heatmap-example-dataset\", \"type\": \"dataset\"}, \"dataset\": {\"datasetType\": \"chaos.ephemeral.v1\", \"columnIds\": [\"latitude\", \"longitude\", \"type\", \"weight\"], \"columnTypes\": [{\"columnId\": \"latitude\", \"dataType\": \"integer\"}, {\"columnId\": \"longitude\", \"dataType\": \"integer\"}, {\"columnId\": \"type\", \"dataType\": \"string\"}], \"rows\": [{\"latitude\": {\"dataType\": \"float\", \"data\": \"37.7749\"}, \"longitude\": {\"dataType\": \"float\", \"data\": \"-122.4194\"}, \"type\": {\"dataType\": \"string\", \"data\": \"heatmap\"}, \"weight\": {\"dataType\": \"integer\", \"data\": \"1\"}}, {\"latitude\": {\"dataType\": \"float\", \"data\": \"37.7749\"}, \"longitude\": {\"dataType\": \"float\", \"data\": \"-122.4195\"}, \"type\": {\"dataType\": \"string\", \"data\": \"heatmap\"}, \"weight\": {\"dataType\": \"integer\", \"data\": \"1\"}}, {\"latitude\": {\"dataType\": \"float\", \"data\": \"37.7749\"}, \"longitude\": {\"dataType\": \"float\", \"data\": \"-122.4196\"}, \"type\": {\"dataType\": \"string\", \"data\": \"heatmap\"}, \"weight\": {\"dataType\": \"integer\", \"data\": \"1\"}}, {\"latitude\": {\"dataType\": \"float\", \"data\": \"37.7749\"}, \"longitude\": {\"dataType\": \"float\", \"data\": \"-122.4197\"}, \"type\": {\"dataType\": \"string\", \"data\": \"heatmap\"}, \"weight\": {\"dataType\": \"integer\", \"data\": \"1\"}}, {\"latitude\": {\"dataType\": \"float\", \"data\": \"37.7749\"}, \"longitude\": {\"dataType\": \"float\", \"data\": \"-122.4198\"}, \"type\": {\"dataType\": \"string\", \"data\": \"heatmap\"}, \"weight\": {\"dataType\": \"integer\", \"data\": \"1\"}}, {\"latitude\": {\"dataType\": \"float\", \"data\": \"37.7749\"}, \"longitude\": {\"dataType\": \"float\", \"data\": \"-122.4199\"}, \"type\": {\"dataType\": \"string\", \"data\": \"heatmap\"}, \"weight\": {\"dataType\": \"integer\", \"data\": \"1\"}}, {\"latitude\": {\"dataType\": \"float\", \"data\": \"37.7749\"}, \"longitude\": {\"dataType\": \"float\", \"data\": \"-122.4193\"}, \"type\": {\"dataType\": \"string\", \"data\": \"heatmap\"}, \"weight\": {\"dataType\": \"integer\", \"data\": \"1\"}}, {\"latitude\": {\"dataType\": \"float\", \"data\": \"37.7749\"}, \"longitude\": {\"dataType\": \"float\", \"data\": \"-122.4192\"}, \"type\": {\"dataType\": \"string\", \"data\": \"heatmap\"}, \"weight\": {\"dataType\": \"integer\", \"data\": \"1\"}}]}}"
+                }
+            ],
+            "initialViewId": "common.public.internal.mocks.chaos.component.heatmap",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

@@ -1,0 +1,60 @@
+.class public final Lcom/yelp/android/t5/n;
+.super Ljava/lang/Object;
+.source "EmojiCompatStatus.android.kt"
+
+# interfaces
+.implements Lcom/yelp/android/l3/w4;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Lcom/yelp/android/l3/w4<",
+        "Ljava/lang/Boolean;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:Z
+
+
+# direct methods
+.method public constructor <init>(Z)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-boolean p1, p0, Lcom/yelp/android/t5/n;->a:Z
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getValue()Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-boolean v0, p0, Lcom/yelp/android/t5/n;->a:Z
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Boolean;->valueOf(Z)Ljava/lang/Boolean;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v0
+
+    .line 7
+    return-object v0
+.end method

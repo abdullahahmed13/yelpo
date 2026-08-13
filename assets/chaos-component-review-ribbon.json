@@ -1,0 +1,72 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.review-ribbon",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "ReviewRibbonV1-dont-show-rating",
+                            "ReviewRibbonV1-show-rating",
+                            "ReviewRibbonV1-large-size",
+                            "ReviewRibbonV1-medium-size",
+                            "ReviewRibbonV1-small-size",
+                            "ReviewRibbonV1-bottom-left-edge"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ReviewRibbonV1-dont-show-rating",
+                    "type": "chaos.experimental.review-ribbon.v1",
+                    "parameters": "{\"rating\": 4.5, \"showRating\": false, \"size\": \"medium\", \"textPosition\": \"trailing\", \"textColor\": \"grayscale-black-light\", \"component_type\": \"chaos.experimental.review-ribbon.v1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ReviewRibbonV1-show-rating",
+                    "type": "chaos.experimental.review-ribbon.v1",
+                    "parameters": "{\"rating\": 4.5, \"showRating\": true, \"size\": \"medium\", \"textPosition\": \"trailing\", \"textColor\": \"grayscale-black-light\", \"component_type\": \"chaos.experimental.review-ribbon.v1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ReviewRibbonV1-large-size",
+                    "type": "chaos.experimental.review-ribbon.v1",
+                    "parameters": "{\"rating\": 4.5, \"showRating\": true, \"reviewCountText\": \"1000 reviews\", \"size\": \"large\", \"textPosition\": \"trailing\", \"textColor\": \"grayscale-black-regular\", \"component_type\": \"chaos.experimental.review-ribbon.v1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ReviewRibbonV1-medium-size",
+                    "type": "chaos.experimental.review-ribbon.v1",
+                    "parameters": "{\"rating\": 3.5, \"showRating\": true, \"reviewCountText\": \"900 reviews\", \"size\": \"medium\", \"textPosition\": \"trailing\", \"textColor\": \"grayscale-black-regular\", \"component_type\": \"chaos.experimental.review-ribbon.v1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ReviewRibbonV1-small-size",
+                    "type": "chaos.experimental.review-ribbon.v1",
+                    "parameters": "{\"rating\": 2.5, \"showRating\": true, \"reviewCountText\": \"800 reviews\", \"size\": \"small\", \"textPosition\": \"trailing\", \"textColor\": \"grayscale-black-regular\", \"component_type\": \"chaos.experimental.review-ribbon.v1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ReviewRibbonV1-bottom-left-edge",
+                    "type": "chaos.experimental.review-ribbon.v1",
+                    "parameters": "{\"rating\": 4.8, \"showRating\": true, \"reviewCountText\": \"700 reviews\", \"size\": \"small\", \"textPosition\": \"bottom-left-edge\", \"textColor\": \"grayscale-black-regular\", \"component_type\": \"chaos.experimental.review-ribbon.v1\"}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.review-ribbon",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

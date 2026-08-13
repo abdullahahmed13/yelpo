@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/yelp_share_text" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/share_check_in_with_friends_on_yelp" android:layout_marginEnd="@dimen/legacy_cookbook_size_12" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toStartOf="@id/yelp_share_switch" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body2_Semibold" />
+    <com.yelp.android.cookbook.CookbookSwitch android:id="@id/yelp_share_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/yelp_share_text" app:layout_constraintTop_toTopOf="parent" app:switchChecked="true" />
+</com.yelp.android.cookbook.CookbookConstraintLayout>

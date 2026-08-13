@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/tab_view_pager_parent" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.tabs.TabLayout android:id="@id/pager_tab_layout" android:background="@drawable/tab_layout_white_bg_grey_line" android:layout_width="fill_parent" android:layout_height="wrap_content" app:tabIndicatorColor="@color/blue_regular_interface" app:tabMode="scrollable" app:tabSelectedTextColor="@color/blue_regular_interface" app:tabTextColor="@color/gray_dark_interface" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/view_pager" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+</LinearLayout>

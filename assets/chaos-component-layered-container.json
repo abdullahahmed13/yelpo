@@ -1,0 +1,55 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.layered-container",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "LayeredContainerV1-basic"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.vertical-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-3\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "seperator_v2_vertical_100_grayscale-black-regular",
+                    "type": "chaos.experimental.separator.v2",
+                    "parameters": "{\"axis\": \"vertical\", \"size\": 100, \"color\": \"grayscale-black-regular\", \"webIsAxisFixed\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-semibold\", \"value\": \"Foreground Text\", \"color\": \"grayscale-white\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "LayeredContainerV1-basic",
+                    "type": "chaos.experimental.layered-container.v1",
+                    "parameters": "{\"foregroundComponentId\": \"mock-uuid-2\", \"backgroundComponentId\": \"seperator_v2_vertical_100_grayscale-black-regular\"}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.layered-container",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

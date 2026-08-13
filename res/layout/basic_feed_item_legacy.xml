@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?selectableItemBackground" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sem_spacing_padding_200x" android:paddingEnd="@dimen/sem_spacing_padding_200x"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/primary_photo" android:layout_width="@dimen/small_photo_size" android:layout_height="@dimen/small_photo_size" android:scaleType="centerCrop" android:contentDescription="@null" />
+    <ImageView android:id="@id/secondary_photo" android:layout_width="@dimen/small_photo_size" android:layout_height="@dimen/small_photo_size" android:scaleType="centerCrop" android:contentDescription="@null" android:layout_alignParentEnd="true" />
+    <TextView android:textAppearance="@style/BodyText" android:ellipsize="end" android:id="@id/content_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginStart="@dimen/sem_spacing_padding_200x" android:layout_marginEnd="@dimen/sem_spacing_padding_200x" android:layout_toStartOf="@id/secondary_photo" android:layout_toEndOf="@id/primary_photo" />
+    <TextView android:textAppearance="@style/CaptionGrayDarkText" android:id="@id/time_ago" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/content_text" android:layout_alignStart="@id/content_text" />
+</RelativeLayout>

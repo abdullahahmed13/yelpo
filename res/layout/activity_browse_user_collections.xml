@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.swiperefreshlayout.widget.SwipeRefreshLayout android:id="@id/browse_user_collection_refresh_layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:layout_width="wrap_content" android:layout_height="fill_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/browse_user_collection_recycler_view" android:background="@color/sem_color_bg_subtle_default" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <include android:layout_gravity="center" android:id="@id/browse_user_collection_error_pane" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/panel_collections_error" />
+    </FrameLayout>
+</androidx.swiperefreshlayout.widget.SwipeRefreshLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/list_divider_yelp" />
+    <com.yelp.android.ui.panels.PanelLoading android:layout_width="fill_parent" android:layout_height="@dimen/yelp_loading_footer_height" />
+</RelativeLayout>

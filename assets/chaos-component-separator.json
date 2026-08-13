@@ -1,0 +1,83 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.separator",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "SeparatorV2-basic",
+                            "SeparatorV2-with-color",
+                            "mock-uuid-2",
+                            "SeparatorV1-basic",
+                            "SeparatorV1-with-color"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SeparatorV2-basic",
+                    "type": "chaos.experimental.separator.v2",
+                    "parameters": "{\"axis\": \"vertical\", \"size\": 10, \"webIsAxisFixed\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SeparatorV2-with-color",
+                    "type": "chaos.experimental.separator.v2",
+                    "parameters": "{\"axis\": \"vertical\", \"size\": 10, \"color\": \"ui-red-regular\", \"webIsAxisFixed\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"Separator -&gt;\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SeparatorV2-horizontal",
+                    "type": "chaos.experimental.separator.v2",
+                    "parameters": "{\"axis\": \"horizontal\", \"size\": 10, \"color\": \"ui-blue-regular\", \"webIsAxisFixed\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"&lt;- Separator\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.horizontal-stack.v3",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-3\", \"SeparatorV2-horizontal\", \"mock-uuid-4\"], \"horizontalAlignment\": \"left\", \"verticalAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SeparatorV1-basic",
+                    "type": "chaos.experimental.separator.v1",
+                    "parameters": "{\"height\": 10}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SeparatorV1-with-color",
+                    "type": "chaos.experimental.separator.v1",
+                    "parameters": "{\"height\": 10, \"color\": \"ui-red-regular\"}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.separator",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

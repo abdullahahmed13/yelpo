@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_gravity="center_vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/main_control" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <ViewStub android:id="@id/stub" android:inflatedId="@id/icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sem_spacing_padding_200x" android:layout_alignParentEnd="true" />
+        <TextView android:textAppearance="@style/TitleText" android:id="@id/title_text" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:layout_centerVertical="true" android:layout_toStartOf="@id/icon" />
+    </RelativeLayout>
+    <AutoCompleteTextView android:id="@id/edit_text" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="1" android:layout_below="@id/main_control" android:imeOptions="actionDone" android:layout_marginEnd="@dimen/sem_spacing_padding_200x" android:layout_toStartOf="@id/icon" />
+    <ViewStub android:id="@id/placeholder_stub" android:visibility="gone" android:inflatedId="@id/placeholder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/main_control" android:layout_alignParentEnd="true" />
+    <TextView android:textAppearance="@style/BodyGreyText" android:id="@id/subtitle_text" android:visibility="gone" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:layout_below="@id/main_control" android:layout_toStartOf="@id/placeholder" />
+</merge>

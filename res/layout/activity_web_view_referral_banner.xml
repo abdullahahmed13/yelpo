@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/referral_banner" android:background="@drawable/referral_banner_background" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="110.0dip" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_100x">
+        <View android:id="@id/anchor" android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_centerInParent="true" />
+        <TextView android:textAppearance="@style/BodyText" android:gravity="center_horizontal" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_above="@id/details" android:layout_centerHorizontal="true" />
+        <TextView android:textAppearance="@style/CaptionText" android:textColor="@color/blue_regular_interface" android:id="@id/details" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/details" android:layout_above="@id/anchor" android:layout_centerHorizontal="true" />
+        <TextView android:textAppearance="@style/BodyText" android:textColor="@color/white_interface" android:gravity="center" android:id="@id/copy_coupon" android:background="@drawable/referral_banner_button_background" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_margin="1.0dip" android:text="@string/copy_referral_code" android:layout_alignParentBottom="true" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_alignParentLeft="true" android:contentDescription="@null" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_alignParentRight="true" android:contentDescription="@null" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/scroll_wrapper" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <WebView android:id="@id/web_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    </FrameLayout>
+</LinearLayout>

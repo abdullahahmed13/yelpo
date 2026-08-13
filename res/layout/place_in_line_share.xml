@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/legacy_cookbook_size_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/shared_title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Cookbook.TextView.Header3" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/shared_status_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_4" android:layout_marginBottom="@dimen/legacy_cookbook_size_16" style="@style/Cookbook.TextView.Body1_Regular" />
+    <FrameLayout android:id="@id/pil_bubble_holder" android:layout_width="wrap_content" android:layout_height="@dimen/pil_bubble_dimen_with_border" android:layout_marginTop="@dimen/legacy_cookbook_size_4" android:layout_marginBottom="@dimen/legacy_cookbook_size_4">
+        <FrameLayout android:id="@id/pil_bubble_holder_shared" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/pil_bubble_dimen_with_border" />
+        <FrameLayout android:id="@id/pil_bubble_holder_not_shared" android:layout_width="wrap_content" android:layout_height="@dimen/pil_bubble_dimen_with_border" />
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/user_profile_picture" android:background="@drawable/gray_circle" android:layout_width="@dimen/pil_bubble_dimen_with_border" android:layout_height="@dimen/pil_bubble_dimen_with_border" android:src="@drawable/profile_24x24" android:scaleType="centerCrop" yelp:shapeAppearanceOverlay="@style/Cookbook.Shapes.Circle" />
+    </FrameLayout>
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/share_place_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_16" android:layout_marginBottom="@dimen/legacy_cookbook_size_8" style="@style/Cookbook.Button.Core.Secondary" />
+</LinearLayout>

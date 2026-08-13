@@ -1,0 +1,79 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.styled-text",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "StyledTextV1-basic",
+                            "StyledTextV1-centered",
+                            "StyledTextV1-right",
+                            "StyledTextV1-selectable",
+                            "StyledTextV1-truncated",
+                            "StyledTextV1-various-colors",
+                            "StyledTextV1-with_links"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "StyledTextV1-basic",
+                    "type": "chaos.experimental.styled-text.v1",
+                    "parameters": "{\"data\": {\"textSegments\": [{\"style\": \"body1-text-regular\", \"value\": \"Styled Text 1 \"}, {\"style\": \"body2-text-regular\", \"value\": \"Styled Text 2 \"}, {\"style\": \"body3-text-regular\", \"value\": \"Styled Text 3\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "StyledTextV1-centered",
+                    "type": "chaos.experimental.styled-text.v1",
+                    "parameters": "{\"data\": {\"textSegments\": [{\"style\": \"body1-text-regular\", \"value\": \"Styled Centered\"}], \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "StyledTextV1-right",
+                    "type": "chaos.experimental.styled-text.v1",
+                    "parameters": "{\"data\": {\"textSegments\": [{\"style\": \"body1-text-regular\", \"value\": \"Styled Right\"}], \"textAlignment\": \"right\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "StyledTextV1-selectable",
+                    "type": "chaos.experimental.styled-text.v1",
+                    "parameters": "{\"data\": {\"textSegments\": [{\"style\": \"body1-text-regular\", \"value\": \"Styled Text Selectable\"}], \"allowTextSelection\": true}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "StyledTextV1-truncated",
+                    "type": "chaos.experimental.styled-text.v1",
+                    "parameters": "{\"data\": {\"textSegments\": [{\"style\": \"body1-text-regular\", \"value\": \"Super long text that should be truncated after one line if there is not enough space to display it all\"}], \"truncationConfig\": {\"mobileMaxLines\": 1, \"maxLines\": 1, \"truncationType\": \"end\"}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "StyledTextV1-various-colors",
+                    "type": "chaos.experimental.styled-text.v1",
+                    "parameters": "{\"data\": {\"textSegments\": [{\"style\": \"body1-text-regular\", \"value\": \"Styled Text Red \", \"color\": \"ui-red-regular\"}, {\"style\": \"body1-text-regular\", \"value\": \"Styled Text Blue (italicized on web) \", \"decorations\": \"italicize\", \"color\": \"ui-blue-regular\"}, {\"style\": \"body1-text-regular\", \"value\": \"Styled Text Green strikethrough\", \"decorations\": \"strikethrough\", \"color\": \"ui-green-regular\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "StyledTextV1-with_links",
+                    "type": "chaos.experimental.styled-text.v1",
+                    "parameters": "{\"data\": {\"textSegments\": [{\"style\": \"body1-text-regular\", \"value\": \"Some Link \", \"color\": \"ui-blue-regular\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: StyledTextV1MockProvider-basic-with_links\\\"}\", \"identifier\": \"mock-uuid-2\"}]}, {\"style\": \"body1-text-regular\", \"value\": \"Another Link\", \"color\": \"ui-blue-regular\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: StyledTextV1MockProvider-basic-with_links_underlined\\\"}\", \"identifier\": \"mock-uuid-3\"}], \"shouldUnderlineLink\": true}]}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.styled-text",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/yelp_fragment_container" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/tag_list" android:fadingEdge="none" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" android:divider="@null" android:dividerHeight="0.0dip" yelp:layout_behavior="@string/appbar_scrolling_view_behavior" style="?listViewStyle" />
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/tag_friends_search_bar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:layout_scrollFlags="scroll|enterAlways">
+            <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_50x" yelp:layout_collapseMode="parallax" layout="@layout/search_bar_with_shadow_below" />
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

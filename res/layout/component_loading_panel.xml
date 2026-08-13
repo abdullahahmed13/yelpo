@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.ui.panels.PanelLoading android:layout_gravity="center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_400x" android:contentDescription="@string/loading_dot_dot_dot"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

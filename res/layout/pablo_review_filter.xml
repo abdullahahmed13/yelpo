@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.chip.Chip android:textAppearance="@style/LegacyBody3_Text_Semibold" android:textColor="@color/pablo_selector_text" android:id="@id/reviewFilter" android:layout_width="wrap_content" android:layout_height="wrap_content" app:checkedIconVisible="false" app:chipBackgroundColor="@color/pablo_selector_background" app:chipStrokeColor="@color/pablo_selector_boundary" app:chipStrokeWidth="@dimen/review_filter_chip_stroke_width" style="@style/Widget.MaterialComponents.Chip.Choice"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

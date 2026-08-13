@@ -1,0 +1,44 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.user-passport",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "UserPassportV1-basic",
+                            "UserPassportV1-with-image-and-data"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "UserPassportV1-basic",
+                    "type": "chaos.experimental.user-passport.v1",
+                    "parameters": "{\"name\": \"John Doe\", \"friendCount\": 0, \"reviewCount\": 0, \"mediaCount\": 0, \"component_type\": \"chaos.experimental.user-passport.v1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "UserPassportV1-with-image-and-data",
+                    "type": "chaos.experimental.user-passport.v1",
+                    "parameters": "{\"name\": \"John Doe\", \"photoUrl\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"friendCount\": 10, \"reviewCount\": 5, \"mediaCount\": 2, \"component_type\": \"chaos.experimental.user-passport.v1\"}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.user-passport",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

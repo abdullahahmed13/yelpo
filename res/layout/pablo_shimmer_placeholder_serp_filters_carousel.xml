@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<HorizontalScrollView android:paddingBottom="@dimen/legacy_cookbook_size_24" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <include android:gravity="center" android:layout_width="@dimen/legacy_cookbook_size_40" android:layout_height="@dimen/legacy_cookbook_size_40" layout="@layout/pablo_shimmer_placeholder_cookbook_pill" />
+        <include layout="@layout/pablo_shimmer_placeholder_cookbook_pill" />
+        <include layout="@layout/pablo_shimmer_placeholder_cookbook_pill" />
+        <include layout="@layout/pablo_shimmer_placeholder_cookbook_pill" />
+        <include layout="@layout/pablo_shimmer_placeholder_cookbook_pill" />
+        <include layout="@layout/pablo_shimmer_placeholder_cookbook_pill" />
+        <include layout="@layout/pablo_shimmer_placeholder_cookbook_pill" />
+        <include layout="@layout/pablo_shimmer_placeholder_cookbook_pill" />
+        <include android:layout_width="@dimen/pablo_cookbook_pill_placeholder_default_width" android:layout_height="@dimen/legacy_cookbook_size_40" android:layout_marginStart="@dimen/legacy_cookbook_size_4" android:layout_marginEnd="@dimen/legacy_cookbook_size_24" layout="@layout/pablo_shimmer_placeholder_cookbook_pill" />
+    </LinearLayout>
+</HorizontalScrollView>

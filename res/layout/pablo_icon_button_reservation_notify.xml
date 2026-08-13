@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookButton android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/reservation_notify_me_button" android:layout_marginStart="@dimen/pablo_reservation_list_item_padding" app:icon="@drawable/notification_v2_16x16" app:iconGravity="textStart" style="@style/Cookbook.Button.Core.Secondary"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

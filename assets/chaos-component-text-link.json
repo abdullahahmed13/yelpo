@@ -1,0 +1,44 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.text-link",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "TextLinkV1-basic",
+                            "TextLinkV1-with-icon"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextLinkV1-basic",
+                    "type": "chaos.experimental.text-link.v1",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Text Link\"}}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"TextLinkV1-basic Clicked\\\"}\", \"identifier\": \"mock-uuid-2\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextLinkV1-with-icon",
+                    "type": "chaos.experimental.text-link.v1",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Text Link\"}}, \"iconRight\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"TextLinkV1-with-icon Clicked\\\"}\", \"identifier\": \"mock-uuid-3\"}]}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.text-link",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

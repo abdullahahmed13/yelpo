@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/upcoming_events_header" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content" android:translationZ="@dimen/toolbar_elevation" android:elevation="@dimen/toolbar_elevation" app:theme="@style/WhiteToolbar">
+        <androidx.appcompat.widget.Toolbar android:id="@id/upcoming_events_toolbar" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/actionbar_height" app:navigationIcon="@drawable/arrow_left_24x24" app:theme="@style/WhiteToolbar" app:title="@string/upcoming_events" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.yelp.android.ui.util.ScrollToLoadListView android:id="@id/upcoming_events_list" android:layout_width="fill_parent" android:layout_height="fill_parent" android:dividerHeight="0.0px" android:layout_below="@id/upcoming_events_header" style="?listViewStyle" />
+    <ViewStub android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</RelativeLayout>

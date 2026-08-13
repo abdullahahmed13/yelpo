@@ -1,0 +1,91 @@
+.class public final Lcom/yelp/android/m42/a;
+.super Lcom/yelp/android/f42/b;
+.source "MaybeToFlowable.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/yelp/android/m42/a$a;
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Lcom/yelp/android/f42/b<",
+        "TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final a:Lcom/yelp/android/f42/f;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Lcom/yelp/android/f42/f<",
+            "TT;>;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(Lcom/yelp/android/f42/f;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/yelp/android/f42/f<",
+            "TT;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/yelp/android/m42/a;->a:Lcom/yelp/android/f42/f;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final c(Lcom/yelp/android/wd2/b;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/yelp/android/wd2/b<",
+            "-TT;>;)V"
+        }
+    .end annotation
+
+    .line 1
+    new-instance v0, Lcom/yelp/android/m42/a$a;
+
+    .line 2
+    .line 3
+    invoke-direct {v0, p1}, Lcom/yelp/android/r42/a;-><init>(Lcom/yelp/android/wd2/b;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget-object p1, p0, Lcom/yelp/android/m42/a;->a:Lcom/yelp/android/f42/f;
+
+    .line 7
+    .line 8
+    invoke-interface {p1, v0}, Lcom/yelp/android/f42/f;->a(Lcom/yelp/android/f42/e;)V
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method

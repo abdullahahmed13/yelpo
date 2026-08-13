@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:textColor="@color/black_extra_light_interface" android:id="@id/reservation_party_picker" android:background="@drawable/yelp_holo_spinner_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_100x" android:layout_weight="1.0" />
+    <Button android:textColor="@color/black_extra_light_interface" android:id="@id/reservation_date_picker" android:background="@drawable/yelp_holo_spinner_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_weight="1.0" />
+    <Button android:textColor="@color/black_extra_light_interface" android:id="@id/reservation_time_picker" android:background="@drawable/yelp_holo_spinner_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_weight="1.0" />
+</merge>

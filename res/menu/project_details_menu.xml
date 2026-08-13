@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/pencil_v2_24x24" android:id="@id/rename" android:title="@string/edit_project_name" />
+    <item android:icon="@drawable/folder_v2_24x24" android:id="@id/archive_project" android:title="@string/archive_project" />
+    <item android:icon="@drawable/folder_v2_24x24" android:id="@id/unarchive_project" android:title="@string/unarchive_project" />
+</menu>

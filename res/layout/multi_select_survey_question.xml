@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/legacy_cookbook_size_24" android:paddingEnd="@dimen/legacy_cookbook_size_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/question" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body1_Display_Bold" />
+    <com.google.android.flexbox.FlexboxLayout android:id="@id/options" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_16" android:layout_marginBottom="@dimen/legacy_cookbook_size_24" app:flexWrap="wrap" app:justifyContent="flex_start" app:layout_constraintBottom_toTopOf="@id/action_button" app:layout_constraintTop_toBottomOf="@id/question" app:layout_constraintVertical_chainStyle="spread_inside" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/action_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/not_sure" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/options" style="@style/Cookbook.Button.Core.Base" />
+</com.yelp.android.cookbook.CookbookConstraintLayout>

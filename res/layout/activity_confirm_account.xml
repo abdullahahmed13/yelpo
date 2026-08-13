@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/confirm_account" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/confirm_scroll_view" android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <include layout="@layout/panel_confirm_account" />
+            <TextView android:textAppearance="@style/HeadlineText" android:gravity="center" android:id="@id/tagline" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/confirm_your_email" />
+            <TextView android:textAppearance="@style/BodyText" android:gravity="center" android:id="@id/confirmed_email_required" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingTop="@dimen/sem_spacing_padding_100x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <TextView android:textAppearance="@style/BodyText" android:gravity="center" android:id="@id/check_for_confirmation_email" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/check_for_confirmation_email" />
+            <TextView android:textAppearance="@style/BodyGreyText" android:gravity="center" android:id="@id/tip_check_your_spam" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_100x" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/tip_check_your_spam" />
+        </LinearLayout>
+    </ScrollView>
+    <View android:background="@drawable/divider_line" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+    <FrameLayout android:id="@id/send_email_flipper" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_300x" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginRight="@dimen/sem_spacing_padding_300x" android:layout_marginBottom="@dimen/sem_spacing_padding_100x">
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/resend_confirmation_button" android:layout_width="fill_parent" android:layout_height="@dimen/button_height" android:text="@string/resend_confirmation_email" style="@style/Cookbook.Button.Core.Primary" />
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/email_sent_button" android:focusable="false" android:visibility="gone" android:clickable="false" android:layout_width="fill_parent" android:layout_height="@dimen/button_height" android:text="@string/email_sent" style="@style/Cookbook.Button.Core.Primary" />
+    </FrameLayout>
+    <View android:background="@drawable/divider_line" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+    <TextView android:textAppearance="@style/BodyText" android:gravity="center" android:id="@id/wrong_email_change_it" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/wrong_email_change_it" />
+</LinearLayout>

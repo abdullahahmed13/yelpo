@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/divider_line" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+    <com.yelp.android.serviceslib.ui.messaging.MessageComposerView android:id="@id/conversation_thread_message_composer_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</LinearLayout>

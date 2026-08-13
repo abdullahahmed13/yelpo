@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/search_tags_panel_root" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/search_tag_filters" android:background="@color/sem_color_bg_default" android:paddingLeft="@dimen/sem_spacing_padding_100x" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_100x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" />
+    <include android:id="@id/search_tag_detailed_panel" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/search_tag_filters" layout="@layout/panel_search_tag_detailed_filter" />
+    <include android:id="@id/pablo_search_tag_detailed_panel" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/search_tag_filters" layout="@layout/pablo_panel_search_tag_detailed_filter" />
+    <include android:id="@id/sticky_search_filter_tag" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_100x" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_alignLeft="@id/search_tag_filters" android:layout_alignTop="@id/search_tag_filters" layout="@layout/search_tag_filters_view_holder_panel" />
+    <View android:id="@id/search_tag_thin_border" android:background="@color/sem_color_divider_default" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_below="@id/search_tag_detailed_panel" />
+</RelativeLayout>

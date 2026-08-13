@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/control_panel" android:background="@drawable/camera_chrome_background" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingTop="@dimen/sem_spacing_padding_100x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="50.0dip" android:layout_alignParentBottom="true">
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/change_photo_action" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_300x" android:layout_marginRight="@dimen/sem_spacing_padding_300x" android:layout_weight="1.0" style="@style/Cookbook.Button.Core.Secondary" />
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/confirm_photo_action" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_300x" android:layout_marginRight="@dimen/sem_spacing_padding_300x" android:layout_weight="1.0" style="@style/Cookbook.Button.Core.Secondary" />
+    </LinearLayout>
+    <ImageView android:id="@id/photo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="fitCenter" android:layout_above="@id/control_panel" android:layout_alignParentTop="true" android:contentDescription="@null" />
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true" layout="@layout/toolbar_layout" />
+</RelativeLayout>

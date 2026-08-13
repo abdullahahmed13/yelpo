@@ -1,0 +1,114 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.spinner",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "SpinnerV1-SpinnerSize.SMALL-SpinnerType.PRIMARY",
+                            "SpinnerV1-SpinnerSize.SMALL-SpinnerType.SECONDARY",
+                            "SpinnerV1-SpinnerSize.SMALL-SpinnerType.WHITE",
+                            "SpinnerV1-SpinnerSize.MEDIUM-SpinnerType.PRIMARY",
+                            "SpinnerV1-SpinnerSize.MEDIUM-SpinnerType.SECONDARY",
+                            "SpinnerV1-SpinnerSize.MEDIUM-SpinnerType.WHITE",
+                            "SpinnerV1-SpinnerSize.LARGE-SpinnerType.PRIMARY",
+                            "SpinnerV1-SpinnerSize.LARGE-SpinnerType.SECONDARY",
+                            "SpinnerV1-SpinnerSize.LARGE-SpinnerType.WHITE",
+                            "SpinnerV1-SpinnerSize.EXTRA_LARGE-SpinnerType.PRIMARY",
+                            "SpinnerV1-SpinnerSize.EXTRA_LARGE-SpinnerType.SECONDARY",
+                            "SpinnerV1-SpinnerSize.EXTRA_LARGE-SpinnerType.WHITE"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.SMALL-SpinnerType.PRIMARY",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"small\", \"type\": \"primary\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.SMALL-SpinnerType.SECONDARY",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"small\", \"type\": \"secondary\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.SMALL-SpinnerType.WHITE",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"small\", \"type\": \"white\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.MEDIUM-SpinnerType.PRIMARY",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"medium\", \"type\": \"primary\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.MEDIUM-SpinnerType.SECONDARY",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"medium\", \"type\": \"secondary\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.MEDIUM-SpinnerType.WHITE",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"medium\", \"type\": \"white\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.LARGE-SpinnerType.PRIMARY",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"large\", \"type\": \"primary\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.LARGE-SpinnerType.SECONDARY",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"large\", \"type\": \"secondary\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.LARGE-SpinnerType.WHITE",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"large\", \"type\": \"white\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.EXTRA_LARGE-SpinnerType.PRIMARY",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"extra-large\", \"type\": \"primary\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.EXTRA_LARGE-SpinnerType.SECONDARY",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"extra-large\", \"type\": \"secondary\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SpinnerV1-SpinnerSize.EXTRA_LARGE-SpinnerType.WHITE",
+                    "type": "chaos.component.spinner.v1",
+                    "parameters": "{\"size\": \"extra-large\", \"type\": \"white\"}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.spinner",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

@@ -1,0 +1,54 @@
+.class public final Lcom/yelp/android/rn/e;
+.super Lcom/google/android/gms/common/api/Api$AbstractClientBuilder;
+.source "com.google.android.gms:play-services-awareness@@18.0.0"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/android/gms/common/api/Api$AbstractClientBuilder<",
+        "Lcom/google/android/gms/internal/contextmanager/zzcq;",
+        "Lcom/yelp/android/rn/b;",
+        ">;"
+    }
+.end annotation
+
+
+# virtual methods
+.method public final synthetic buildClient(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Ljava/lang/Object;Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)Lcom/google/android/gms/common/api/Api$Client;
+    .locals 7
+
+    .line 1
+    move-object v4, p4
+
+    .line 2
+    check-cast v4, Lcom/yelp/android/rn/b;
+
+    .line 3
+    .line 4
+    new-instance v0, Lcom/google/android/gms/internal/contextmanager/zzcq;
+
+    .line 5
+    .line 6
+    move-object v1, p1
+
+    .line 7
+    move-object v2, p2
+
+    .line 8
+    move-object v3, p3
+
+    .line 9
+    move-object v5, p5
+
+    .line 10
+    move-object v6, p6
+
+    .line 11
+    invoke-direct/range {v0 .. v6}, Lcom/google/android/gms/internal/contextmanager/zzcq;-><init>(Landroid/content/Context;Landroid/os/Looper;Lcom/google/android/gms/common/internal/ClientSettings;Lcom/yelp/android/rn/b;Lcom/google/android/gms/common/api/GoogleApiClient$ConnectionCallbacks;Lcom/google/android/gms/common/api/GoogleApiClient$OnConnectionFailedListener;)V
+
+    .line 12
+    .line 13
+    .line 14
+    return-object v0
+.end method

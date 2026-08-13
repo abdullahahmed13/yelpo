@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.LinearLayoutCompat android:background="?selectableItemBackground" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/legacy_cookbook_size_16" android:paddingVertical="@dimen/legacy_cookbook_size_12"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/menu_item_icon" android:visibility="visible" android:layout_width="@dimen/legacy_cookbook_size_24" android:layout_height="@dimen/legacy_cookbook_size_24" android:src="@drawable/page_upgrades_v2_24x24" android:importantForAccessibility="no" app:tint="@color/sem_color_icon_default" />
+    <com.yelp.android.cookbook.CookbookTextView android:layout_gravity="center_vertical" android:id="@id/menu_item_text" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginStart="@dimen/legacy_cookbook_size_12" style="@style/Cookbook.TextView.Body2_Semibold" />
+</androidx.appcompat.widget.LinearLayoutCompat>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/NotificationFeedHeaderItem"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:layout_gravity="top" android:id="@id/photo" android:layout_width="@dimen/medium_photo_size" android:layout_height="@dimen/medium_photo_size" android:scaleType="fitCenter" app:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+    <LinearLayout android:orientation="vertical" android:id="@id/information_box" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/legacy_cookbook_size_12" android:layout_weight="1.0">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_200x">
+            <LinearLayout android:orientation="vertical" android:id="@id/text_wrapper" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.yelp.android.cookbook.CookbookTextView android:id="@id/title" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" style="@style/Cookbook.TextView.Body2_Regular" />
+                <com.yelp.android.cookbook.CookbookTextView android:ellipsize="end" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" style="@style/Cookbook.TextView.Body2_Regular" />
+            </LinearLayout>
+            <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/gray_dark_interface" android:id="@id/time_ago" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/legacy_cookbook_size_8" style="@style/Cookbook.TextView.Body2_Regular" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/alert_photo_frame" android:layout_width="fill_parent" android:layout_height="@dimen/list_photo_height" android:layout_marginTop="@dimen/sem_spacing_padding_100x">
+            <com.yelp.android.cookbook.CookbookImageView android:id="@id/alert_photo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" app:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+            <include layout="@layout/video_play_icon" />
+        </FrameLayout>
+        <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.yelp.android.cookbook.CookbookButton android:id="@id/action_button_grey" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_weight="1.0" style="@style/Cookbook.Button.Core.Secondary" />
+            <com.yelp.android.cookbook.CookbookButton android:id="@id/action_button_green" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/Cookbook.Button.Core.Tertiary" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/panel_content" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookBanner android:id="@id/alternate_search_banner" android:layout_width="fill_parent" android:layout_height="wrap_content" app:banner_clickable="true" app:banner_dismissible="true" app:banner_text_color="@color/sem_color_text_default" xmlns:app="http://schemas.android.com/apk/res-auto" />
+</LinearLayout>

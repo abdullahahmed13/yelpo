@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textAppearance="@style/TitleText" android:gravity="center_vertical" android:background="?selectableItemBackground" android:paddingTop="@dimen/default_large_gap_size" android:paddingBottom="@dimen/default_large_gap_size" android:layout_width="fill_parent" android:layout_height="wrap_content" android:includeFontPadding="false" android:drawablePadding="@dimen/default_huge_gap_size" android:drawableStart="@drawable/add_14x14"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

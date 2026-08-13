@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookFloatingActionButton android:layout_gravity="end|bottom" android:id="@id/fab_request_quotes" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/legacy_cookbook_size_20" android:text="@string/request_quotes" app:icon="@drawable/add_v2_24x24" style="@style/Cookbook.Fab.Primary" />
+</merge>

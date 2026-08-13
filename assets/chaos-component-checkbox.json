@@ -1,0 +1,134 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.checkbox",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "CheckboxV1-checkbox-start-unchecked",
+                            "CheckboxV1-checkbox-start-checked",
+                            "CheckboxV1-checkbox-disabled"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [
+                        "mock-uuid-2",
+                        "mock-uuid-3"
+                    ],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "CheckboxV1-checkbox-start-unchecked",
+                    "type": "chaos.experimental.checkbox.v1",
+                    "parameters": "{\"isCheckedExpressionId\": \"mock-uuid-4\", \"text\": \"Start Unchecked\", \"isDisabled\": false, \"onCheck\": [{\"action_type\": \"chaos.experimental.set-property-value.v2\", \"parameters\": \"{\\\"property\\\": {\\\"name\\\": \\\"$client.chaos.properties.ephemeral.is-checked-start-unchecked\\\", \\\"type\\\": \\\"boolean\\\"}, \\\"value\\\": {\\\"dataType\\\": \\\"boolean\\\", \\\"data\\\": \\\"true\\\"}}\", \"identifier\": \"mock-uuid-5\"}], \"onUncheck\": [{\"action_type\": \"chaos.experimental.set-property-value.v2\", \"parameters\": \"{\\\"property\\\": {\\\"name\\\": \\\"$client.chaos.properties.ephemeral.is-checked-start-unchecked\\\", \\\"type\\\": \\\"boolean\\\"}, \\\"value\\\": {\\\"dataType\\\": \\\"boolean\\\", \\\"data\\\": \\\"false\\\"}}\", \"identifier\": \"mock-uuid-6\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "CheckboxV1-checkbox-start-checked",
+                    "type": "chaos.experimental.checkbox.v1",
+                    "parameters": "{\"isCheckedExpressionId\": \"mock-uuid-7\", \"text\": \"Start Checked\", \"isDisabled\": false, \"onCheck\": [{\"action_type\": \"chaos.experimental.set-property-value.v2\", \"parameters\": \"{\\\"property\\\": {\\\"name\\\": \\\"$client.chaos.properties.ephemeral.is-checked-start-checked\\\", \\\"type\\\": \\\"boolean\\\"}, \\\"value\\\": {\\\"dataType\\\": \\\"boolean\\\", \\\"data\\\": \\\"true\\\"}}\", \"identifier\": \"mock-uuid-8\"}], \"onUncheck\": [{\"action_type\": \"chaos.experimental.set-property-value.v2\", \"parameters\": \"{\\\"property\\\": {\\\"name\\\": \\\"$client.chaos.properties.ephemeral.is-checked-start-checked\\\", \\\"type\\\": \\\"boolean\\\"}, \\\"value\\\": {\\\"dataType\\\": \\\"boolean\\\", \\\"data\\\": \\\"false\\\"}}\", \"identifier\": \"mock-uuid-9\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "CheckboxV1-checkbox-disabled",
+                    "type": "chaos.experimental.checkbox.v1",
+                    "parameters": "{\"isCheckedExpressionId\": \"mock-uuid-10\", \"text\": \"Disabled\", \"isDisabled\": true}"
+                }
+            ],
+            "expressionsJson": [
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.experimental.operation.v2",
+                    "parameters": "{\"operation\": \"if-then-else\", \"argumentIds\": [\"mock-uuid-11\", \"mock-uuid-12\", \"mock-uuid-13\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-11",
+                    "type": "chaos.experimental.operation.v2",
+                    "parameters": "{\"operation\": \"is-null\", \"argumentIds\": [\"mock-uuid-14\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-14",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$client.chaos.properties.ephemeral.is-checked-start-unchecked\", \"type\": \"boolean\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-12",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"boolean\", \"data\": \"false\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-13",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$client.chaos.properties.ephemeral.is-checked-start-unchecked\", \"type\": \"boolean\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.experimental.operation.v2",
+                    "parameters": "{\"operation\": \"if-then-else\", \"argumentIds\": [\"mock-uuid-15\", \"mock-uuid-16\", \"mock-uuid-17\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-15",
+                    "type": "chaos.experimental.operation.v2",
+                    "parameters": "{\"operation\": \"is-null\", \"argumentIds\": [\"mock-uuid-18\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-18",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$client.chaos.properties.ephemeral.is-checked-start-checked\", \"type\": \"boolean\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-16",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"boolean\", \"data\": \"false\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-17",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$client.chaos.properties.ephemeral.is-checked-start-checked\", \"type\": \"boolean\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-10",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"boolean\", \"data\": \"false\"}"
+                }
+            ],
+            "actionsJson": [
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.set-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$client.chaos.properties.ephemeral.is-checked-start-unchecked\", \"type\": \"boolean\"}, \"value\": {\"dataType\": \"boolean\", \"data\": \"false\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.experimental.set-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$client.chaos.properties.ephemeral.is-checked-start-checked\", \"type\": \"boolean\"}, \"value\": {\"dataType\": \"boolean\", \"data\": \"true\"}}"
+                }
+            ],
+            "initialViewId": "common.public.internal.mocks.chaos.component.checkbox",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

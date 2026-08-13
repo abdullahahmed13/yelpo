@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/SectionText" android:id="@id/title" android:background="@color/sem_color_bg_default" android:paddingLeft="@dimen/sem_spacing_padding_400x" android:paddingTop="@dimen/sem_spacing_padding_300x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fontFamily="sans-serif-medium" />
+    <com.yelp.android.bento.components.carousel.CarouselRecyclerView android:id="@id/carousel_list" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <View android:id="@id/bottom_divider" android:background="@color/sem_color_divider_default" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/thin_line_width" android:layout_marginLeft="@dimen/sem_spacing_padding_400x" android:layout_marginRight="@dimen/sem_spacing_padding_400x" />
+</LinearLayout>

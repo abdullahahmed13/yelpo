@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/legacy_cookbook_size_16" android:layout_marginTop="@dimen/legacy_cookbook_size_8" android:layout_marginRight="@dimen/legacy_cookbook_size_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="fill_parent" android:layout_height="@dimen/pablo_preference_survey_end_component_height" android:layout_margin="@dimen/legacy_cookbook_size_8" layout="@layout/pablo_preference_survey_end" />
+</androidx.constraintlayout.widget.ConstraintLayout>

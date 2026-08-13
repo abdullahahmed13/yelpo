@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textAppearance="@style/BodyText" android:gravity="top" android:id="@id/flagging_explanation_text" android:background="@color/sem_color_bg_default" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="fill_parent" android:inputType="textCapSentences|textAutoCorrect|textMultiLine" />
+</merge>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookConstraintLayout android:layout_width="@dimen/retry_media_upload_adapter_item_thumbnail_size" android:layout_height="@dimen/retry_media_upload_adapter_item_thumbnail_size"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/thumbnail" android:layout_width="@dimen/retry_media_upload_adapter_item_thumbnail_size" android:layout_height="@dimen/retry_media_upload_adapter_item_thumbnail_size" android:foreground="?selectableItemBackground" android:scaleType="centerCrop" android:adjustViewBounds="true" app:shapeAppearanceOverlay="@style/Cookbook.Shapes.Rounded" />
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/video_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/video_play_v2_40x40" android:tint="@color/white" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</com.yelp.android.cookbook.CookbookConstraintLayout>

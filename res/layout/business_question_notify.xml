@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/BodyText" android:gravity="center_vertical" android:id="@id/notify_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/question_notify" android:layout_toLeftOf="@id/notify_switch" android:layout_alignTop="@id/notify_switch" android:layout_alignBottom="@id/notify_switch" android:layout_alignParentLeft="true" />
+    <androidx.appcompat.widget.SwitchCompat android:id="@id/notify_switch" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_100x" android:layout_alignParentRight="true" />
+</merge>

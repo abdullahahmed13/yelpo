@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/androidx_nav_root_view" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.fragment.app.FragmentContainerView android:name="androidx.navigation.fragment.NavHostFragment" android:id="@id/content_frame_nav_root_androidx" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" app:defaultNavHost="true" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/content_frame_nav_root" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <com.yelp.android.support.lightspeed.LightspeedBottomNavBar android:id="@id/lighthouse_bottom_nav_bar" android:background="@drawable/navbar_shadow" android:paddingTop="@dimen/legacy_cookbook_size_8" android:paddingBottom="@dimen/legacy_cookbook_size_8" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="@dimen/legacy_cookbook_size_24" />
+</LinearLayout>

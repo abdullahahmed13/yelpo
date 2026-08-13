@@ -1,0 +1,111 @@
+.class final Lcom/google/android/gms/internal/ads/zzafc;
+.super Ljava/lang/Object;
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field private final synthetic zzcgj:Lcom/google/android/gms/internal/ads/zzafa;
+
+.field final synthetic zzcgk:Lorg/json/JSONObject;
+
+.field final synthetic zzcgl:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>(Lcom/google/android/gms/internal/ads/zzafa;Lorg/json/JSONObject;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/google/android/gms/internal/ads/zzafc;->zzcgj:Lcom/google/android/gms/internal/ads/zzafa;
+
+    .line 2
+    .line 3
+    iput-object p2, p0, Lcom/google/android/gms/internal/ads/zzafc;->zzcgk:Lorg/json/JSONObject;
+
+    .line 4
+    .line 5
+    iput-object p3, p0, Lcom/google/android/gms/internal/ads/zzafc;->zzcgl:Ljava/lang/String;
+
+    .line 6
+    .line 7
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    .line 9
+    .line 10
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 3
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzafc;->zzcgj:Lcom/google/android/gms/internal/ads/zzafa;
+
+    .line 2
+    .line 3
+    invoke-static {}, Lcom/google/android/gms/internal/ads/zzafa;->zzoe()Lcom/google/android/gms/internal/ads/zzvf;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object v1
+
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    invoke-virtual {v1, v2}, Lcom/google/android/gms/internal/ads/zzvf;->zzb(Lcom/google/android/gms/internal/ads/zzci;)Lcom/google/android/gms/internal/ads/zzvs;
+
+    .line 9
+    .line 10
+    .line 11
+    move-result-object v1
+
+    .line 12
+    invoke-static {v0, v1}, Lcom/google/android/gms/internal/ads/zzafa;->zza(Lcom/google/android/gms/internal/ads/zzafa;Lcom/google/android/gms/internal/ads/zzvs;)Lcom/google/android/gms/internal/ads/zzvs;
+
+    .line 13
+    .line 14
+    .line 15
+    iget-object v0, p0, Lcom/google/android/gms/internal/ads/zzafc;->zzcgj:Lcom/google/android/gms/internal/ads/zzafa;
+
+    .line 16
+    .line 17
+    invoke-static {v0}, Lcom/google/android/gms/internal/ads/zzafa;->zzb(Lcom/google/android/gms/internal/ads/zzafa;)Lcom/google/android/gms/internal/ads/zzvs;
+
+    .line 18
+    .line 19
+    .line 20
+    move-result-object v0
+
+    .line 21
+    new-instance v1, Lcom/google/android/gms/internal/ads/zzafd;
+
+    .line 22
+    .line 23
+    invoke-direct {v1, p0}, Lcom/google/android/gms/internal/ads/zzafd;-><init>(Lcom/google/android/gms/internal/ads/zzafc;)V
+
+    .line 24
+    .line 25
+    .line 26
+    new-instance v2, Lcom/google/android/gms/internal/ads/zzafe;
+
+    .line 27
+    .line 28
+    invoke-direct {v2, p0}, Lcom/google/android/gms/internal/ads/zzafe;-><init>(Lcom/google/android/gms/internal/ads/zzafc;)V
+
+    .line 29
+    .line 30
+    .line 31
+    invoke-virtual {v0, v1, v2}, Lcom/google/android/gms/internal/ads/zzaop;->zza(Lcom/google/android/gms/internal/ads/zzaoo;Lcom/google/android/gms/internal/ads/zzaom;)V
+
+    .line 32
+    .line 33
+    .line 34
+    return-void
+.end method

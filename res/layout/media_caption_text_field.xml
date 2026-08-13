@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/sem_spacing_padding_400x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="@dimen/sem_spacing_padding_200x" android:paddingEnd="@dimen/sem_spacing_padding_200x"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/TitleText" android:id="@id/caption_text_prompt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/whats_in_this_photo" />
+    <EditText android:textAppearance="@style/BodyText" android:textColorHint="@color/black_extra_light_interface_v2" android:gravity="top" android:id="@id/caption_edit_text" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:hint="@string/menu_items_caption_hint" android:inputType="textCapSentences|textAutoCorrect|textMultiLine" android:imeOptions="actionDone" />
+</LinearLayout>

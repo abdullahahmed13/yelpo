@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@color/ref_color_gray_500"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/mask">
+        <shape android:shape="oval">
+            <solid android:color="@color/ref_color_gray_300" />
+            <corners android:radius="@dimen/cookbook_button_border_radius" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <size android:height="20.0dip" android:width="20.0dip" />
+            <solid android:color="@android:color/transparent" />
+            <stroke android:width="@dimen/cookbook_button_border_stroke_width" android:color="@color/ref_color_gray_400" />
+        </shape>
+    </item>
+</ripple>

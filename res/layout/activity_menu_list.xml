@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:fitsSystemWindows="true" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/coordinator_layout" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.Toolbar android:gravity="center" android:layout_gravity="center" android:id="@id/anim_toolbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:layout_collapseMode="pin" app:navigationContentDescription="@string/abc_action_bar_up_description">
+                <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_black_100" android:layout_gravity="center" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/menu" android:maxLines="1" style="@style/Cookbook.TextView.Body1_Semibold" />
+            </androidx.appcompat.widget.Toolbar>
+            <com.yelp.android.cookbook.CookbookTabs android:id="@id/menu_tabs" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content" app:tabGravity="fill" app:tabMaxWidth="0.0dip" app:tabMode="fixed" style="@style/Cookbook.Tabs.Header" />
+        </com.google.android.material.appbar.AppBarLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <androidx.viewpager2.widget.ViewPager2 android:id="@id/pager" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <FrameLayout android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:elevation="@dimen/legacy_cookbook_size_12">
+        <com.yelp.android.widgets.ordering.CookbookOrderingStickyButton android:id="@id/ordering_sticky_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_20" android:layout_marginBottom="@dimen/legacy_cookbook_size_20" android:layout_marginStart="@dimen/legacy_cookbook_size_16" android:layout_marginEnd="@dimen/legacy_cookbook_size_16" />
+    </FrameLayout>
+</RelativeLayout>

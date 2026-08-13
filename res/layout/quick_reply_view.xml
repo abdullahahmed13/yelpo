@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/CaptionText" android:textColor="@color/gray_dark_interface" android:gravity="center_horizontal" android:id="@id/tvTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_gap_200x" android:layout_marginBottom="@dimen/sem_spacing_gap_200x" />
+    <TableLayout android:layout_gravity="center_horizontal" android:id="@id/tlItems" android:background="@drawable/rounded_gray_border_white_rect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_gap_200x" android:divider="@drawable/gray_horizontal_line" android:showDividers="middle" />
+</merge>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="@color/sem_color_bg_default" android:paddingTop="@dimen/sem_spacing_padding_400x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/error_image" android:paddingTop="@dimen/default_image_gap_size" android:paddingBottom="@dimen/default_image_gap_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:contentDescription="@null" />
+    <TextView android:textAppearance="@style/BodyText" android:gravity="center" android:id="@id/error_text" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/sign_width" android:text="@string/unknown_error" android:lineSpacingMultiplier="1.2" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/error_button" android:paddingLeft="@dimen/sem_spacing_padding_400x" android:paddingRight="@dimen/sem_spacing_padding_400x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_400x" android:text="@string/retry" android:textAlignment="center" style="@style/Cookbook.Button.Core.Primary" />
+</LinearLayout>

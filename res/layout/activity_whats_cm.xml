@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/sem_color_bg_subtle_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/community_managers" style="@style/Widget.TextView.ListSeparatorYelp.GrayBackground" />
+    <TextView android:textColor="@color/sem_color_text_default" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/cm_description" style="@style/Gutter" />
+    <com.yelp.android.widgets.LeftDrawableButton android:textColor="@color/sem_color_text_default" android:id="@id/whats_elite_button" android:background="@color/sem_color_bg_default" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:src="@drawable/yelp_24x24" android:text="@string/what_is_yelp_elite" />
+</LinearLayout>

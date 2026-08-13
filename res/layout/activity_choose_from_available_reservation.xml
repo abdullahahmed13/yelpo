@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="@dimen/sem_spacing_padding_300x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/BodyText" android:id="@id/informational_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_300x" />
+    <GridView android:gravity="center" android:id="@id/choices" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_300x" android:horizontalSpacing="@dimen/sem_spacing_padding_200x" android:verticalSpacing="@dimen/sem_spacing_padding_300x" android:stretchMode="columnWidth" android:numColumns="auto_fit" />
+    <com.yelp.android.widgets.reservations.ReservationAttribution android:layout_gravity="center_horizontal" android:id="@id/attribution" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

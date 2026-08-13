@@ -1,0 +1,153 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.tabs-container",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "TabsContainerV1-basic-tabs-container",
+                            "TabsContainerV1-tabs-container-with-1-start-pos"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Tab 1 content\", \"color\": \"ui-red-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Tab 3 content\", \"color\": \"ui-blue-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Tab 3 content\", \"color\": \"ui-green-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TabsContainerV1-basic-tabs-container",
+                    "type": "chaos.experimental.tabs-container.v1",
+                    "parameters": "{\"tabs\": [{\"componentId\": \"mock-uuid-2\", \"titleExpressionId\": \"mock-uuid-5\", \"subtitleExpressionId\": \"mock-uuid-6\"}, {\"componentId\": \"mock-uuid-3\", \"titleExpressionId\": \"mock-uuid-7\", \"subtitleExpressionId\": \"mock-uuid-8\"}, {\"componentId\": \"mock-uuid-4\", \"titleExpressionId\": \"mock-uuid-9\", \"subtitleExpressionId\": \"mock-uuid-10\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-11",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Tab 1 content\", \"color\": \"ui-red-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-12",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Tab 2 content. This should be the starting tab!\", \"color\": \"ui-blue-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-13",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Tab 3 content\", \"color\": \"ui-green-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TabsContainerV1-tabs-container-with-1-start-pos",
+                    "type": "chaos.experimental.tabs-container.v1",
+                    "parameters": "{\"tabs\": [{\"componentId\": \"mock-uuid-11\", \"titleExpressionId\": \"mock-uuid-14\", \"subtitleExpressionId\": \"mock-uuid-15\"}, {\"componentId\": \"mock-uuid-12\", \"titleExpressionId\": \"mock-uuid-16\", \"subtitleExpressionId\": \"mock-uuid-17\"}, {\"componentId\": \"mock-uuid-13\", \"titleExpressionId\": \"mock-uuid-18\", \"subtitleExpressionId\": \"mock-uuid-19\"}], \"selectedTabPosition\": 1}"
+                }
+            ],
+            "expressionsJson": [
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Tab 1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Subtitle 1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Tab 2\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-8",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Subtitle 3\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-9",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Tab 3\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-10",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Subtitle 3\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-14",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Tab 1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-15",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Subtitle 1\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-16",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Tab 2\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-17",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Subtitle 2\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-18",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Tab 3\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-19",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"Subtitle 3\"}"
+                }
+            ],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.tabs-container",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/SectionText" android:textStyle="bold" android:textColor="@color/white_interface" android:ellipsize="end" android:gravity="center" android:layout_gravity="center" android:id="@id/badge_title" android:background="?titlebarBackground" android:layout_width="fill_parent" android:layout_height="@dimen/actionbar_height" android:maxLines="1" android:layout_alignParentTop="true" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/yeah_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" android:text="@string/oh_yeah" android:layout_alignParentBottom="true" style="@style/Cookbook.Button.Core.Primary" />
+    <View android:id="@id/divider" android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_above="@id/yeah_button" />
+    <FrameLayout android:id="@id/badge_feed" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/badge_title" android:layout_alignWithParentIfMissing="true" />
+</RelativeLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:importantForAccessibility="noHideDescendants"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/badge_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/yelp_guaranteed_v2_16x16" android:scaleType="center" android:contentDescription="@string/business_credentials" />
+</FrameLayout>

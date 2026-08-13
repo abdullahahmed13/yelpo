@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/image" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_12" android:scaleType="centerCrop" android:contentDescription="@string/waitlist_reservation" />
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_12" style="@style/Cookbook.TextView.Body1_Bold" />
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/subtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_12" style="@style/Cookbook.TextView.Body1_Regular" />
+</LinearLayout>

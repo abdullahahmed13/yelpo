@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/popular_dish_report_modal_rounded" android:padding="@dimen/legacy_cookbook_size_20" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legacy_cookbook_size_20">
+        <com.yelp.android.cookbook.CookbookTextView android:id="@id/report_modal_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/report_as" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body1_Display_Bold" />
+        <com.yelp.android.cookbook.CookbookImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/close_v2_24x24" android:layout_marginEnd="5.0dip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/report_not_x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/report_not_food" style="@style/Cookbook.TextView.Body2_Semibold" />
+    <View android:id="@id/divider_not_menu_item" android:background="@color/ref_color_gray_200" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/ref_spacing_300x" android:layout_marginBottom="@dimen/ref_spacing_300x" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/not_menu_item" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/report_not_a_menu_item" style="@style/Cookbook.TextView.Body2_Semibold" />
+    <View android:background="@color/ref_color_gray_200" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/ref_spacing_300x" android:layout_marginBottom="@dimen/ref_spacing_300x" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/poor_photo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/report_poor_photo_quality" style="@style/Cookbook.TextView.Body2_Semibold" />
+    <View android:background="@color/ref_color_gray_200" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/ref_spacing_300x" android:layout_marginBottom="@dimen/ref_spacing_300x" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/wrong_price" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/report_wrong_price" style="@style/Cookbook.TextView.Body2_Semibold" />
+    <View android:background="@color/ref_color_gray_200" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/ref_spacing_300x" android:layout_marginBottom="@dimen/legacy_cookbook_size_12" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/other" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/report_other" style="@style/Cookbook.TextView.Body2_Semibold" />
+</LinearLayout>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:yelp="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/refresh" android:visible="false" android:title="@string/refresh" yelp:showAsAction="always" />
+    <item android:id="@id/add_review" android:title="@string/add_review" />
+    <item android:id="@id/add_media" android:title="@string/add_media" />
+    <item android:icon="@null" android:id="@id/checkin" android:title="@string/action_check_in" />
+    <item android:icon="@null" android:id="@id/bookmark" android:title="@string/action_bookmark" />
+    <item android:id="@id/call" android:title="@string/call" />
+    <item android:id="@id/edit_business" android:title="@string/edit_business" />
+    <item android:id="@id/save_business" android:title="@string/save_business" />
+    <item android:id="@id/add_to_collection" android:title="@string/add_to_collection" />
+    <item android:id="@id/save" android:title="@string/save" yelp:showAsAction="ifRoom" />
+    <item android:id="@id/share" android:title="@string/share" yelp:showAsAction="ifRoom" />
+    <item android:id="@id/compare_components" android:visible="false" android:title="Compare Components" />
+</menu>

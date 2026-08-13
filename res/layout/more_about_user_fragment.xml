@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/more_about_user_toolbar" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/actionbar_height" android:elevation="@dimen/toolbar_elevation" app:theme="@style/WhiteToolbar" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/more_about_user_recycler_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/more_about_user_toolbar" />
+    <com.yelp.android.support.loadingpanel.LoadingPanel android:id="@id/more_about_user_loading_panel" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</RelativeLayout>

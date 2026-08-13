@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/bottomsheet_coordinator" android:background="@color/ref_color_black_100" android:layout_width="fill_parent" android:layout_height="fill_parent" android:elevation="@dimen/legacy_cookbook_size_16" app:layout_constraintBottom_toBottomOf="parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/chaos_bottom_drawer_body" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+        <View android:background="@color/sem_color_divider_default" android:layout_width="fill_parent" android:layout_height="1.0dip" />
+        <View android:layout_gravity="center_horizontal" android:id="@id/pull_tab" android:background="@color/sem_color_divider_default" android:layout_width="@dimen/ref_sizing_1400x" android:layout_height="@dimen/ref_sizing_100x" android:layout_marginTop="@dimen/ref_spacing_200x" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

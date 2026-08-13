@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="0.0dip" android:layout_height="fill_parent" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/progress_bar_segment" android:background="@color/gray_light_interface" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/ref_spacing_50x" android:layout_marginRight="@dimen/ref_spacing_50x" android:progress="0" android:progressTint="@color/black_regular_interface" android:progressBackgroundTint="@color/gray_light_interface" style="@android:style/Widget.ProgressBar.Horizontal" />
+</FrameLayout>

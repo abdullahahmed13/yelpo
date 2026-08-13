@@ -1,0 +1,1343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="abc_action_bar_content_inset_material">16.0dip</dimen>
+    <dimen name="abc_action_bar_content_inset_with_nav">72.0dip</dimen>
+    <dimen name="abc_action_bar_default_height_material">56.0dip</dimen>
+    <dimen name="abc_action_bar_default_padding_end_material">0.0dip</dimen>
+    <dimen name="abc_action_bar_default_padding_start_material">0.0dip</dimen>
+    <dimen name="abc_action_bar_elevation_material">4.0dip</dimen>
+    <dimen name="abc_action_bar_subtitle_top_margin_material">-3.0dip</dimen>
+    <dimen name="abc_alert_dialog_button_bar_height">48.0dip</dimen>
+    <dimen name="abc_alert_dialog_button_dimen">48.0dip</dimen>
+    <item type="dimen" name="abc_button_inset_horizontal_material">@dimen/abc_control_inset_material</item>
+    <dimen name="abc_button_inset_vertical_material">6.0dip</dimen>
+    <dimen name="abc_button_padding_horizontal_material">8.0dip</dimen>
+    <item type="dimen" name="abc_button_padding_vertical_material">@dimen/abc_control_padding_material</item>
+    <dimen name="abc_cascading_menus_min_smallest_width">720.0dip</dimen>
+    <dimen name="abc_config_prefDialogWidth">320.0dip</dimen>
+    <dimen name="abc_control_corner_material">2.0dip</dimen>
+    <dimen name="abc_control_inset_material">4.0dip</dimen>
+    <dimen name="abc_control_padding_material">4.0dip</dimen>
+    <dimen name="abc_dialog_corner_radius_material">2.0dip</dimen>
+    <dimen name="abc_dialog_list_padding_bottom_no_buttons">8.0dip</dimen>
+    <dimen name="abc_dialog_list_padding_top_no_title">8.0dip</dimen>
+    <item type="dimen" name="abc_dialog_min_width_major">65.0%</item>
+    <item type="dimen" name="abc_dialog_min_width_minor">95.00001%</item>
+    <dimen name="abc_dialog_padding_material">24.0dip</dimen>
+    <dimen name="abc_dialog_padding_top_material">18.0dip</dimen>
+    <dimen name="abc_dialog_title_divider_material">8.0dip</dimen>
+    <dimen name="abc_dropdownitem_icon_width">32.0dip</dimen>
+    <dimen name="abc_dropdownitem_text_padding_left">8.0dip</dimen>
+    <dimen name="abc_dropdownitem_text_padding_right">8.0dip</dimen>
+    <dimen name="abc_edit_text_inset_bottom_material">7.0dip</dimen>
+    <dimen name="abc_edit_text_inset_horizontal_material">4.0dip</dimen>
+    <dimen name="abc_edit_text_inset_top_material">10.0dip</dimen>
+    <dimen name="abc_floating_window_z">16.0dip</dimen>
+    <dimen name="abc_list_item_height_large_material">80.0dip</dimen>
+    <dimen name="abc_list_item_height_material">64.0dip</dimen>
+    <dimen name="abc_list_item_height_small_material">48.0dip</dimen>
+    <item type="dimen" name="abc_list_item_padding_horizontal_material">@dimen/abc_action_bar_content_inset_material</item>
+    <dimen name="abc_panel_menu_list_width">296.0dip</dimen>
+    <dimen name="abc_progress_bar_height_material">4.0dip</dimen>
+    <dimen name="abc_search_view_preferred_height">48.0dip</dimen>
+    <dimen name="abc_search_view_preferred_width">320.0dip</dimen>
+    <dimen name="abc_select_dialog_padding_start_material">20.0dip</dimen>
+    <dimen name="abc_star_big">48.0dip</dimen>
+    <dimen name="abc_star_medium">36.0dip</dimen>
+    <dimen name="abc_star_small">16.0dip</dimen>
+    <dimen name="abc_switch_padding">0.0px</dimen>
+    <dimen name="abc_text_size_menu_header_material">14.0sp</dimen>
+    <dimen name="abc_text_size_menu_material">16.0sp</dimen>
+    <dimen name="accent_dot_size">8.0dip</dimen>
+    <dimen name="actionbar_height">56.0dip</dimen>
+    <dimen name="activity_horizontal_margin">1.0dip</dimen>
+    <dimen name="activity_vertical_margin">5.0dip</dimen>
+    <dimen name="add_a_business_component_height">54.0dip</dimen>
+    <dimen name="add_caption_media_height_photo">160.0dip</dimen>
+    <dimen name="add_caption_media_height_video">120.0dip</dimen>
+    <dimen name="add_caption_photo_image_size">82.0dip</dimen>
+    <dimen name="add_caption_photo_thumbnail">140.0dip</dimen>
+    <dimen name="add_caption_v2_caption_height">136.0dip</dimen>
+    <dimen name="add_caption_video_icon">40.0dip</dimen>
+    <dimen name="add_caption_video_thumbnail">100.0dip</dimen>
+    <dimen name="additional_text_input_height">100.0dip</dimen>
+    <dimen name="address_field_margin_huge">30.0dip</dimen>
+    <dimen name="age_gate_description_margin_bottom">20.0dip</dimen>
+    <item type="dimen" name="alpha">1.0</item>
+    <dimen name="annotation_icon_large">18.0dip</dimen>
+    <dimen name="appcompat_dialog_background_inset">16.0dip</dimen>
+    <dimen name="ask_anything_non_rfn_bottom_margin">165.0dip</dimen>
+    <dimen name="ask_anything_rfn_bottom_margin">100.0dip</dimen>
+    <dimen name="atp_bottomsheet_height">500.0dip</dimen>
+    <dimen name="attachment_image">120.0dip</dimen>
+    <dimen name="avatar_image">32.0dip</dimen>
+    <dimen name="badge_border_radius">1.0dip</dimen>
+    <dimen name="badge_border_thickness">2.0dip</dimen>
+    <dimen name="badge_borderless_height">13.0dip</dimen>
+    <dimen name="badge_borderless_width">17.0dip</dimen>
+    <dimen name="badge_circle_diameter">19.0dip</dimen>
+    <dimen name="badge_column_padding">5.0dip</dimen>
+    <dimen name="badge_column_size">80.0dip</dimen>
+    <dimen name="badge_feed_header_height">20.0dip</dimen>
+    <dimen name="badge_feed_header_width">25.0dip</dimen>
+    <dimen name="badge_height">17.0dip</dimen>
+    <dimen name="badge_item_width">80.0dip</dimen>
+    <dimen name="badge_nav_width">28.0dip</dimen>
+    <dimen name="badge_width">27.0dip</dimen>
+    <dimen name="banner_elevation">3.0dip</dimen>
+    <item type="dimen" name="base_container_margin">@dimen/sem_spacing_gap_300x</item>
+    <item type="dimen" name="base_text_padding">@dimen/sem_spacing_gap_200x</item>
+    <dimen name="before_badge_text_size">16.0sp</dimen>
+    <dimen name="bento_list_divider_line_height">0.5dip</dimen>
+    <dimen name="bento_loading_footer_height">50.0dip</dimen>
+    <dimen name="biz_annotations_shimmer_width">200.0dip</dimen>
+    <dimen name="biz_carousel_photo_size">130.0dip</dimen>
+    <dimen name="biz_claim_business_image">64.0dip</dimen>
+    <dimen name="biz_onboard_button_height_padding">50.0dip</dimen>
+    <dimen name="biz_onboard_cookbook_padding_offset">-6.0dip</dimen>
+    <dimen name="biz_onboard_default_base_half">4.0dip</dimen>
+    <item type="dimen" name="biz_onboard_layout_0_25_bias">0.25</item>
+    <dimen name="biz_onboard_shimmer_cell_height">94.0dip</dimen>
+    <dimen name="biz_onboard_shimmer_subtitle_height_v2">20.0dip</dimen>
+    <dimen name="biz_onboard_shimmer_subtitle_width_v2">300.0dip</dimen>
+    <dimen name="biz_onboard_shimmer_title_height">14.0dip</dimen>
+    <dimen name="biz_onboard_shimmer_title_width_v2">200.0dip</dimen>
+    <item type="dimen" name="biz_search_mid_gap_size">@dimen/sem_spacing_padding_200x</item>
+    <dimen name="bookmark_collections_detail_thumbnail_small">50.0dip</dimen>
+    <dimen name="bookmark_collections_detail_thumbnail_small_half">25.0dip</dimen>
+    <item type="dimen" name="bookmark_collections_header_padding">@dimen/top_photo_carousel_header_height</item>
+    <dimen name="bookmarks_collection_search_end_offset">16.0dip</dimen>
+    <dimen name="bookmarks_collection_search_header_min_text_size">64.0dip</dimen>
+    <dimen name="bookmarks_collection_search_start_offset">16.0dip</dimen>
+    <dimen name="bookmarks_collection_search_suggestion_margin">12.0dip</dimen>
+    <dimen name="border">1.0px</dimen>
+    <dimen name="border_circle_stroke">2.0dip</dimen>
+    <dimen name="border_circle_stroke_thin">1.0dip</dimen>
+    <dimen name="bottom_sheet_button_answers_min_height">200.0dip</dimen>
+    <dimen name="bottom_sheet_default_bottom_margin">24.0dip</dimen>
+    <dimen name="bottom_sheet_default_top_margin">52.0dip</dimen>
+    <dimen name="bottom_sheet_pill_answers_min_height">100.0dip</dimen>
+    <dimen name="bottom_sheet_thank_you_button_margin">76.0dip</dimen>
+    <dimen name="bottom_sheet_thank_you_top_margin">40.0dip</dimen>
+    <dimen name="bottomsheet_default_sheet_width">0.0dip</dimen>
+    <dimen name="bottomsheet_top_shadow_height">10.0dip</dimen>
+    <dimen name="brand_photo_ad_size">84.0dip</dimen>
+    <dimen name="browser_actions_context_menu_max_width">500.0dip</dimen>
+    <dimen name="browser_actions_context_menu_min_padding">20.0dip</dimen>
+    <dimen name="bt_choose_existing_payment_label_padding_top">16.0dip</dimen>
+    <dimen name="bt_choose_new_payment_label_padding_top">24.0dip</dimen>
+    <dimen name="bt_default_small_text_size">11.0sp</dimen>
+    <dimen name="bt_default_text_size">16.0sp</dimen>
+    <dimen name="bt_edit_text_icon_padding">24.0dip</dimen>
+    <dimen name="bt_input_text_size">16.0sp</dimen>
+    <dimen name="bt_margin">8.0dip</dimen>
+    <dimen name="bt_mobile_number_explanation_padding">53.0dip</dimen>
+    <dimen name="bt_no_edit_text_icon_padding">49.0dip</dimen>
+    <dimen name="bt_payment_label_padding_bottom">12.0dip</dimen>
+    <dimen name="bt_payment_method_card_margin">16.0dip</dimen>
+    <dimen name="bt_progress_bar_diameter">28.0dip</dimen>
+    <dimen name="bt_save_card_checkbox_left_margin">-7.0dip</dimen>
+    <dimen name="bt_vault_manager_list_item_margin">14.0dip</dimen>
+    <dimen name="bt_vault_manager_list_item_text_margin">5.0dip</dimen>
+    <dimen name="bt_vault_manager_text_size">14.0sp</dimen>
+    <dimen name="business_logo_diameter">60.0dip</dimen>
+    <dimen name="business_page_header_min_height">200.0dip</dimen>
+    <dimen name="business_pitch_border">2.0dip</dimen>
+    <dimen name="business_pitch_dash_gap">4.0dip</dimen>
+    <dimen name="business_pitch_dash_width">4.0dip</dimen>
+    <dimen name="business_pitch_radius">12.0dip</dimen>
+    <dimen name="business_post_carousel_item_outline_size">120.0dip</dimen>
+    <dimen name="business_post_carousel_item_size">104.0dip</dimen>
+    <dimen name="business_story_carousel_item_border_size">122.0dip</dimen>
+    <dimen name="business_story_carousel_item_border_thickness">6.0dip</dimen>
+    <dimen name="business_story_carousel_item_height">200.0dip</dimen>
+    <dimen name="business_story_carousel_item_interior_spacing">16.0dip</dimen>
+    <dimen name="business_story_carousel_item_width">160.0dip</dimen>
+    <dimen name="businesspage_cell_min_height">40.0dip</dimen>
+    <dimen name="button_height">54.0dip</dimen>
+    <dimen name="button_padding">9.0dip</dimen>
+    <item type="dimen" name="button_pressed_scale">0.8</item>
+    <dimen name="button_tap_target">36.0dip</dimen>
+    <dimen name="captioning_preview_height">200.0dip</dimen>
+    <dimen name="cardview_default_elevation">2.0dip</dimen>
+    <dimen name="cardview_default_radius">2.0dip</dimen>
+    <dimen name="carousel_component_margin">18.0dip</dimen>
+    <dimen name="carousel_cover_bottom_photo_height">112.0dip</dimen>
+    <dimen name="carousel_cover_top_photo_height">26.0dip</dimen>
+    <dimen name="carousel_image_height">150.0dip</dimen>
+    <dimen name="carousel_image_width">200.0dip</dimen>
+    <dimen name="carousel_item_large">255.0dip</dimen>
+    <dimen name="carousel_item_medium">200.0dip</dimen>
+    <dimen name="carousel_large_one_photo_4x3_height">150.0dip</dimen>
+    <dimen name="carousel_large_one_photo_height">133.0dip</dimen>
+    <dimen name="carousel_large_one_photo_square_height">200.0dip</dimen>
+    <dimen name="carousel_large_one_photo_width">200.0dip</dimen>
+    <dimen name="carousel_large_tall_one_photo_height">280.0dip</dimen>
+    <dimen name="carousel_large_tall_one_photo_width">210.0dip</dimen>
+    <dimen name="carousel_large_three_photo_height">176.0dip</dimen>
+    <dimen name="carousel_large_three_photo_width">264.0dip</dimen>
+    <dimen name="carousel_last_item_image_width">100.0dip</dimen>
+    <dimen name="carousel_medium_one_photo_height">106.0dip</dimen>
+    <dimen name="carousel_medium_one_photo_width">160.0dip</dimen>
+    <dimen name="carousel_menu_image_begin">86.0dip</dimen>
+    <dimen name="carousel_photo_size">130.0dip</dimen>
+    <dimen name="carousel_primary_image_width">166.0dip</dimen>
+    <dimen name="carousel_small_one_photo_height">100.0dip</dimen>
+    <dimen name="carousel_small_one_photo_width">100.0dip</dimen>
+    <dimen name="carousel_tall_one_photo_height">185.0dip</dimen>
+    <dimen name="carousel_tall_one_photo_width">150.0dip</dimen>
+    <dimen name="category_padding">20.0dip</dimen>
+    <dimen name="category_search_suggest_icon_size">24.0dip</dimen>
+    <dimen name="chaos_alert_view_icon_right_translation_y">-4.0dip</dimen>
+    <dimen name="chaos_options_bottom_sheet_max_height">300.0dip</dimen>
+    <dimen name="chart_height">240.0dip</dimen>
+    <dimen name="check_box_image_size">24.0dip</dimen>
+    <dimen name="check_ins_text_field_height">160.0dip</dimen>
+    <dimen name="checkin_thumbsize">46.0dip</dimen>
+    <dimen name="checkout_validation_message_size">12.0sp</dimen>
+    <dimen name="chip_boarder">1.0dip</dimen>
+    <dimen name="circular_border_size">120.0dip</dimen>
+    <dimen name="circular_primary_image_size">104.0dip</dimen>
+    <dimen name="click_to_call_button_height">62.0dip</dimen>
+    <dimen name="click_to_call_button_horizontal_padding">30.0dip</dimen>
+    <dimen name="clickable_size">54.0dip</dimen>
+    <dimen name="clock_face_margin_start">64.0dip</dimen>
+    <dimen name="collection_details_update_icon_height">8.0dip</dimen>
+    <dimen name="collection_list_header_text_min_width">128.0dip</dimen>
+    <dimen name="collection_list_photo_dimen">64.0dip</dimen>
+    <dimen name="collection_list_photo_half_dimen">32.0dip</dimen>
+    <dimen name="collection_photo_height">96.0dip</dimen>
+    <item type="dimen" name="com_alert_inline_spacing_gap_vertical">@dimen/sem_spacing_gap_200x</item>
+    <item type="dimen" name="com_alert_inline_spacing_padding_top_icon">@dimen/sem_spacing_padding_50x</item>
+    <item type="dimen" name="com_avatar_sizing_medium">@dimen/sem_sizing_thumbnail_medium</item>
+    <item type="dimen" name="com_avatar_sizing_small">@dimen/sem_sizing_thumbnail_small</item>
+    <item type="dimen" name="com_badge_border_radius_default">@dimen/sem_border_radius_small</item>
+    <item type="dimen" name="com_badge_border_radius_rounded">@dimen/sem_border_radius_full</item>
+    <item type="dimen" name="com_badge_sizing_icon">@dimen/sem_sizing_icon_small</item>
+    <item type="dimen" name="com_badge_spacing_gap_vertical_squared">@dimen/sem_spacing_gap_100x</item>
+    <item type="dimen" name="com_badge_spacing_padding_bottom_naked">@dimen/sem_spacing_padding_0x</item>
+    <item type="dimen" name="com_badge_spacing_padding_bottom_rounded">@dimen/sem_spacing_padding_100x</item>
+    <item type="dimen" name="com_badge_spacing_padding_bottom_squared">@dimen/sem_spacing_padding_50x</item>
+    <item type="dimen" name="com_badge_spacing_padding_left_naked">@dimen/sem_spacing_padding_0x</item>
+    <item type="dimen" name="com_badge_spacing_padding_left_rounded">@dimen/sem_spacing_padding_200x</item>
+    <item type="dimen" name="com_badge_spacing_padding_left_squared">@dimen/sem_spacing_padding_100x</item>
+    <item type="dimen" name="com_badge_spacing_padding_right_naked">@dimen/sem_spacing_padding_0x</item>
+    <item type="dimen" name="com_badge_spacing_padding_right_rounded">@dimen/sem_spacing_padding_200x</item>
+    <item type="dimen" name="com_badge_spacing_padding_right_squared">@dimen/sem_spacing_padding_100x</item>
+    <item type="dimen" name="com_badge_spacing_padding_top_naked">@dimen/sem_spacing_padding_0x</item>
+    <item type="dimen" name="com_badge_spacing_padding_top_rounded">@dimen/sem_spacing_padding_100x</item>
+    <item type="dimen" name="com_badge_spacing_padding_top_squared">@dimen/sem_spacing_padding_50x</item>
+    <item type="dimen" name="com_banner_border_radius">@dimen/sem_border_radius_small</item>
+    <item type="dimen" name="com_banner_border_width_default">@dimen/sem_border_width_small</item>
+    <item type="dimen" name="com_banner_sizing_icon">@dimen/sem_sizing_icon_large</item>
+    <item type="dimen" name="com_banner_spacing_gap_vertical">@dimen/sem_spacing_gap_200x</item>
+    <item type="dimen" name="com_banner_spacing_padding_bottom">@dimen/sem_spacing_padding_350x</item>
+    <item type="dimen" name="com_banner_spacing_padding_left">@dimen/sem_spacing_padding_500x</item>
+    <item type="dimen" name="com_banner_spacing_padding_right">@dimen/sem_spacing_padding_500x</item>
+    <item type="dimen" name="com_banner_spacing_padding_top">@dimen/sem_spacing_padding_350x</item>
+    <item type="dimen" name="com_bizpassport_sizing_thumbnail_large">@dimen/sem_sizing_thumbnail_xlarge</item>
+    <item type="dimen" name="com_bizpassport_sizing_thumbnail_medium">@dimen/sem_sizing_thumbnail_large</item>
+    <item type="dimen" name="com_bizpassport_sizing_thumbnail_small">@dimen/sem_sizing_thumbnail_medium</item>
+    <item type="dimen" name="com_bizpassport_spacing_gap_horizontal">@dimen/sem_spacing_gap_100x</item>
+    <item type="dimen" name="com_bizpassport_spacing_gap_vertical">@dimen/sem_spacing_gap_300x</item>
+    <dimen name="com_braze_card_background_corner_radius">1.0dip</dimen>
+    <dimen name="com_braze_content_card_background_corner_radius">1.0dip</dimen>
+    <dimen name="com_braze_content_card_background_shadow_radius">2.0dip</dimen>
+    <dimen name="com_braze_content_cards_divider_height">32.0dip</dimen>
+    <dimen name="com_braze_content_cards_divider_left_margin">10.0dip</dimen>
+    <dimen name="com_braze_content_cards_divider_right_margin">10.0dip</dimen>
+    <dimen name="com_braze_content_cards_image_border_radius">3.0dip</dimen>
+    <dimen name="com_braze_content_cards_max_width">380.0dip</dimen>
+    <dimen name="com_braze_content_cards_unread_bar_height">4.0dip</dimen>
+    <dimen name="com_braze_inappmessage_button_border_stroke">1.0dip</dimen>
+    <dimen name="com_braze_inappmessage_button_border_stroke_focused">4.0dip</dimen>
+    <dimen name="com_braze_inappmessage_button_corner_radius">5.0dip</dimen>
+    <dimen name="com_braze_inappmessage_close_button_click_area_height">48.0dip</dimen>
+    <dimen name="com_braze_inappmessage_close_button_click_area_width">48.0dip</dimen>
+    <dimen name="com_braze_inappmessage_modal_margin">15.0dip</dimen>
+    <dimen name="com_braze_inappmessage_modal_max_height">750.0dip</dimen>
+    <dimen name="com_braze_inappmessage_modal_max_width">450.0dip</dimen>
+    <dimen name="com_braze_inappmessage_modal_min_width">320.0dip</dimen>
+    <dimen name="com_braze_inappmessage_slideup_left_message_margin_no_image">20.0dip</dimen>
+    <dimen name="com_braze_inappmessage_slideup_max_width">450.0dip</dimen>
+    <dimen name="com_braze_push_inline_image_header_separating_margin">2.0dip</dimen>
+    <item type="dimen" name="com_braze_push_inline_image_image_layout_weight">4.0</item>
+    <item type="dimen" name="com_braze_push_inline_image_text_area_layout_weight">6.0</item>
+    <item type="dimen" name="com_braze_push_inline_image_total_weight_sum">10.0</item>
+    <item type="dimen" name="com_button_border_radius_default">@dimen/sem_border_radius_xxlarge</item>
+    <item type="dimen" name="com_button_border_radius_small">@dimen/sem_border_radius_xlarge</item>
+    <item type="dimen" name="com_button_border_width_default">@dimen/sem_border_width_small</item>
+    <item type="dimen" name="com_button_spacing_gap_vertical_standard">@dimen/sem_spacing_gap_200x</item>
+    <item type="dimen" name="com_button_spacing_padding_bottom_standard">@dimen/sem_spacing_padding_200x</item>
+    <item type="dimen" name="com_button_spacing_padding_left_small">@dimen/sem_spacing_padding_300x</item>
+    <item type="dimen" name="com_button_spacing_padding_left_standard">@dimen/sem_spacing_padding_400x</item>
+    <item type="dimen" name="com_button_spacing_padding_right_standard">@dimen/sem_spacing_padding_400x</item>
+    <item type="dimen" name="com_button_spacing_padding_top_small">@dimen/sem_spacing_padding_200x</item>
+    <item type="dimen" name="com_button_spacing_padding_top_standard">@dimen/sem_spacing_padding_200x</item>
+    <item type="dimen" name="com_button_spacing_target_small">@dimen/sem_spacing_target_small</item>
+    <item type="dimen" name="com_button_spacing_target_standard">@dimen/sem_spacing_target_standard</item>
+    <item type="dimen" name="com_checkbox_border_radius_control">@dimen/sem_border_radius_small</item>
+    <item type="dimen" name="com_checkbox_border_width">@dimen/sem_border_width_small</item>
+    <item type="dimen" name="com_checkbox_sizing_control_width">@dimen/sem_sizing_graphic_500x</item>
+    <item type="dimen" name="com_floating_button_border_radius">@dimen/sem_border_radius_xxxlarge</item>
+    <item type="dimen" name="com_floating_button_border_width_default">@dimen/sem_border_width_small</item>
+    <item type="dimen" name="com_floating_button_spacing_gap_vertical">@dimen/sem_spacing_gap_200x</item>
+    <item type="dimen" name="com_floating_button_spacing_padding_bottom_default">@dimen/sem_spacing_padding_300x</item>
+    <item type="dimen" name="com_floating_button_spacing_padding_left_default">@dimen/sem_spacing_padding_400x</item>
+    <item type="dimen" name="com_floating_button_spacing_padding_right_default">@dimen/sem_spacing_padding_400x</item>
+    <item type="dimen" name="com_floating_button_spacing_padding_top_default">@dimen/sem_spacing_padding_300x</item>
+    <item type="dimen" name="com_icon_button_spacing_gap_horizontal">@dimen/sem_spacing_gap_200x</item>
+    <item type="dimen" name="com_icon_button_spacing_padding_left">@dimen/sem_spacing_padding_200x</item>
+    <item type="dimen" name="com_icon_button_spacing_padding_top">@dimen/sem_spacing_padding_200x</item>
+    <item type="dimen" name="com_modal_border_radius_bottomsheet">@dimen/sem_border_radius_sheet</item>
+    <item type="dimen" name="com_progress_bar_sizing_height">@dimen/sem_sizing_graphic_100x</item>
+    <item type="dimen" name="com_progress_ring_border_width_progress">@dimen/sem_border_width_large</item>
+    <item type="dimen" name="com_progress_ring_border_width_rail">@dimen/sem_border_width_large</item>
+    <item type="dimen" name="com_progress_ring_sizing_icon">@dimen/sem_sizing_icon_medium</item>
+    <item type="dimen" name="com_progress_ring_sizing_large">@dimen/sem_sizing_loader_large</item>
+    <item type="dimen" name="com_progress_ring_sizing_medium">@dimen/sem_sizing_loader_medium</item>
+    <item type="dimen" name="com_progress_ring_sizing_small">@dimen/sem_sizing_loader_small</item>
+    <item type="dimen" name="com_radio_border_width">@dimen/sem_border_width_small</item>
+    <item type="dimen" name="com_radio_sizing_control_width">@dimen/sem_sizing_graphic_500x</item>
+    <item type="dimen" name="com_radio_sizing_knob_width">@dimen/sem_sizing_graphic_300x</item>
+    <item type="dimen" name="com_radio_spacing_gap_vertical">@dimen/sem_spacing_gap_200x</item>
+    <item type="dimen" name="com_review_ribbon_sizing_large">@dimen/sem_sizing_graphic_800x</item>
+    <item type="dimen" name="com_review_ribbon_sizing_medium">@dimen/sem_sizing_graphic_500x</item>
+    <item type="dimen" name="com_review_ribbon_sizing_small">@dimen/sem_sizing_graphic_400x</item>
+    <item type="dimen" name="com_review_ribbon_spacing_gap_vertical_small_inner">@dimen/sem_spacing_gap_100x</item>
+    <item type="dimen" name="com_review_ribbon_spacing_gap_vertical_stars_large_inner">@dimen/sem_spacing_gap_100x</item>
+    <item type="dimen" name="com_review_ribbon_spacing_gap_vertical_stars_medium_inner">@dimen/sem_spacing_gap_50x</item>
+    <item type="dimen" name="com_review_ribbon_spacing_gap_vertical_stars_small_inner">@dimen/sem_spacing_gap_50x</item>
+    <item type="dimen" name="com_search_bar_border_radius">@dimen/sem_border_radius_small</item>
+    <item type="dimen" name="com_search_bar_border_width_default">@dimen/sem_border_width_small</item>
+    <item type="dimen" name="com_search_bar_spacing_padding_left_default">@dimen/sem_spacing_padding_300x</item>
+    <item type="dimen" name="com_selection_pill_border_radius_rounded">@dimen/sem_border_radius_full</item>
+    <item type="dimen" name="com_selection_pill_border_radius_squared">@dimen/sem_border_radius_small</item>
+    <item type="dimen" name="com_selection_pill_border_width">@dimen/sem_border_width_small</item>
+    <item type="dimen" name="com_selection_pill_sizing_icon">@dimen/sem_sizing_icon_small</item>
+    <item type="dimen" name="com_selection_pill_spacing_padding_bottom">@dimen/sem_spacing_padding_200x</item>
+    <item type="dimen" name="com_selection_pill_spacing_padding_left">@dimen/sem_spacing_padding_300x</item>
+    <item type="dimen" name="com_selection_pill_spacing_padding_right">@dimen/sem_spacing_padding_300x</item>
+    <item type="dimen" name="com_selection_pill_spacing_padding_top">@dimen/sem_spacing_padding_200x</item>
+    <item type="dimen" name="com_shimmer_border_radius_small">@dimen/sem_border_radius_small</item>
+    <item type="dimen" name="com_spinner_sizing_large">@dimen/sem_sizing_loader_large</item>
+    <item type="dimen" name="com_spinner_sizing_medium">@dimen/sem_sizing_loader_medium</item>
+    <item type="dimen" name="com_spinner_sizing_small">@dimen/sem_sizing_loader_small</item>
+    <item type="dimen" name="com_spinner_sizing_xlarge">@dimen/sem_sizing_loader_xlarge</item>
+    <item type="dimen" name="com_switch_sizing_width_rail">@dimen/sem_sizing_graphic_1400x</item>
+    <item type="dimen" name="com_switch_spacing_padding_bottom">@dimen/sem_spacing_padding_100x</item>
+    <item type="dimen" name="com_switch_spacing_padding_left">@dimen/sem_spacing_padding_100x</item>
+    <item type="dimen" name="com_switch_spacing_padding_top">@dimen/sem_spacing_padding_100x</item>
+    <item type="dimen" name="com_tooltip_border_radius_body">@dimen/sem_border_radius_small</item>
+    <item type="dimen" name="com_tooltip_sizing_caret_height">@dimen/sem_sizing_caret_height</item>
+    <item type="dimen" name="com_tooltip_sizing_caret_width">@dimen/sem_sizing_caret_width</item>
+    <item type="dimen" name="com_tooltip_sizing_max_width">@dimen/sem_sizing_popover_medium</item>
+    <item type="dimen" name="com_tooltip_spacing_padding_bottom">@dimen/sem_spacing_padding_300x</item>
+    <item type="dimen" name="com_tooltip_spacing_padding_left">@dimen/sem_spacing_padding_400x</item>
+    <item type="dimen" name="com_tooltip_spacing_padding_right">@dimen/sem_spacing_padding_400x</item>
+    <item type="dimen" name="com_tooltip_spacing_padding_top">@dimen/sem_spacing_padding_300x</item>
+    <item type="dimen" name="com_user_passport_spacing_gap_horizontal_small">@dimen/sem_spacing_gap_100x</item>
+    <item type="dimen" name="com_user_passport_spacing_gap_vertical_badge">@dimen/sem_spacing_gap_100x</item>
+    <item type="dimen" name="com_user_passport_spacing_gap_vertical_outer">@dimen/sem_spacing_gap_300x</item>
+    <item type="dimen" name="com_user_passport_spacing_gap_vertical_user_meta_inner">@dimen/sem_spacing_gap_100x</item>
+    <item type="dimen" name="com_user_passport_spacing_gap_vertical_user_meta_outer">@dimen/sem_spacing_gap_200x</item>
+    <dimen name="compliment_button_minimum_width">80.0dip</dimen>
+    <dimen name="component_title_top_margin">24.0dip</dimen>
+    <dimen name="contextual_search_bar_height">48.0dip</dimen>
+    <dimen name="contextual_search_bar_margin">10.0dip</dimen>
+    <dimen name="contribution_carousel_corner_radius">4.0dip</dimen>
+    <dimen name="contribution_carousel_image_boarder_width">1.0dip</dimen>
+    <dimen name="contribution_carousel_item_height">132.0dip</dimen>
+    <dimen name="contribution_carousel_item_image_size">48.0dip</dimen>
+    <dimen name="contribution_carousel_item_width">306.0dip</dimen>
+    <dimen name="contributions_component_placeholder_size">112.0dip</dimen>
+    <item type="dimen" name="cookbook_badge_border_width">@dimen/cookbook_stroke_width</item>
+    <dimen name="cookbook_banner_elevation">4.0dip</dimen>
+    <dimen name="cookbook_banner_height">72.0dip</dimen>
+    <dimen name="cookbook_business_passport_large_photo_size">88.0dip</dimen>
+    <dimen name="cookbook_business_passport_medium_photo_size">68.0dip</dimen>
+    <dimen name="cookbook_business_passport_right_barrier_margin">-12.0dip</dimen>
+    <dimen name="cookbook_business_passport_small_photo_size">44.0dip</dimen>
+    <item type="dimen" name="cookbook_button_border_radius">@dimen/cookbook_button_corner_radius</item>
+    <item type="dimen" name="cookbook_button_border_stroke_width">@dimen/cookbook_stroke_width</item>
+    <item type="dimen" name="cookbook_button_border_stroke_width_checked">@dimen/cookbook_stroke_width</item>
+    <item type="dimen" name="cookbook_button_corner_radius">@dimen/cookbook_corner_radius</item>
+    <dimen name="cookbook_button_default_elevation">0.0dip</dimen>
+    <dimen name="cookbook_button_disabled_elevation">0.0dip</dimen>
+    <dimen name="cookbook_button_disabled_z">0.0dip</dimen>
+    <dimen name="cookbook_button_display_height_large">48.0dip</dimen>
+    <dimen name="cookbook_button_display_height_regular">40.0dip</dimen>
+    <dimen name="cookbook_button_elevation">2.0dip</dimen>
+    <dimen name="cookbook_button_focused_z">2.0dip</dimen>
+    <dimen name="cookbook_button_height">48.0dip</dimen>
+    <item type="dimen" name="cookbook_button_height_large">@dimen/cookbook_button_height</item>
+    <dimen name="cookbook_button_hovered_z">2.0dip</dimen>
+    <dimen name="cookbook_button_icon_padding">8.0dip</dimen>
+    <dimen name="cookbook_button_icon_padding_badged">18.0dip</dimen>
+    <dimen name="cookbook_button_offset">1.0dip</dimen>
+    <dimen name="cookbook_button_padding_bottom_vertical">24.0dip</dimen>
+    <dimen name="cookbook_button_padding_horizontal_small">8.0dip</dimen>
+    <dimen name="cookbook_button_padding_horizontal_vertical">24.0dip</dimen>
+    <dimen name="cookbook_button_padding_icon">0.0dip</dimen>
+    <dimen name="cookbook_button_padding_top_vertical">20.0dip</dimen>
+    <dimen name="cookbook_button_padding_vertical_small">4.0dip</dimen>
+    <dimen name="cookbook_button_pressed_z">6.0dip</dimen>
+    <item type="dimen" name="cookbook_button_touch_target">@dimen/cookbook_touch_target</item>
+    <item type="dimen" name="cookbook_button_vertical_inset">@dimen/com_button_spacing_target_standard</item>
+    <dimen name="cookbook_button_vertical_inset_icon">2.0dip</dimen>
+    <item type="dimen" name="cookbook_button_vertical_inset_small">@dimen/com_button_spacing_target_small</item>
+    <dimen name="cookbook_button_vertical_inset_vertical">0.0dip</dimen>
+    <dimen name="cookbook_button_z">0.0dip</dimen>
+    <dimen name="cookbook_checkbox_text_size">14.0sp</dimen>
+    <dimen name="cookbook_corner_radius">4.0dip</dimen>
+    <item type="dimen" name="cookbook_fab_corner_radius">@dimen/com_floating_button_border_radius</item>
+    <dimen name="cookbook_fab_menu_elevation">10.0dip</dimen>
+    <dimen name="cookbook_fab_size">48.0dip</dimen>
+    <dimen name="cookbook_icon_badge_border_width">2.0dip</dimen>
+    <dimen name="cookbook_image_view_corner_radius">4.0dip</dimen>
+    <dimen name="cookbook_large_corner_radius">8.0dip</dimen>
+    <item type="dimen" name="cookbook_passport_user_image_size">@dimen/com_avatar_sizing_medium</item>
+    <item type="dimen" name="cookbook_pill_border_stroke_width">@dimen/cookbook_stroke_width</item>
+    <dimen name="cookbook_pill_filter_indicator_size">20.0dip</dimen>
+    <dimen name="cookbook_prompt_close_margin_adjustment">-12.0dip</dimen>
+    <dimen name="cookbook_radio_text_size">14.0sp</dimen>
+    <dimen name="cookbook_search_box_min_height">40.0dip</dimen>
+    <dimen name="cookbook_spinner_extra_large">60.0dip</dimen>
+    <item type="dimen" name="cookbook_stroke_width">@dimen/sem_border_width_small</item>
+    <item type="dimen" name="cookbook_text_input_border_width_thin">@dimen/cookbook_stroke_width</item>
+    <dimen name="cookbook_text_input_hint_text_size_regular">14.0sp</dimen>
+    <dimen name="cookbook_text_input_hint_text_size_small">12.0sp</dimen>
+    <dimen name="cookbook_toast_hidden_height">70.0dip</dimen>
+    <dimen name="cookbook_toast_hidden_offset">6.0dip</dimen>
+    <dimen name="cookbook_touch_target">48.0dip</dimen>
+    <dimen name="corner_radius">4.0dip</dimen>
+    <dimen name="cursor_width">2.0dip</dimen>
+    <dimen name="date_picker_tile_height">40.0dip</dimen>
+    <dimen name="def_drawer_elevation">10.0dip</dimen>
+    <dimen name="default_base_gap_size">8.0dip</dimen>
+    <dimen name="default_card_elevation">2.0dip</dimen>
+    <dimen name="default_fading_edge">50.0dip</dimen>
+    <dimen name="default_huge_gap_size">16.0dip</dimen>
+    <dimen name="default_image_gap_size">8.0dip</dimen>
+    <dimen name="default_large_gap_size">12.0dip</dimen>
+    <dimen name="default_pull_down_height">40.0dip</dimen>
+    <dimen name="default_small_gap_size">4.0dip</dimen>
+    <dimen name="default_small_icon_size">24.0dip</dimen>
+    <dimen name="default_tiny_gap_size">2.0dip</dimen>
+    <dimen name="default_title_bar_height">48.0dip</dimen>
+    <dimen name="design_appbar_elevation">4.0dip</dimen>
+    <dimen name="design_bottom_navigation_active_item_max_width">168.0dip</dimen>
+    <dimen name="design_bottom_navigation_active_item_min_width">96.0dip</dimen>
+    <dimen name="design_bottom_navigation_active_text_size">14.0sp</dimen>
+    <dimen name="design_bottom_navigation_elevation">8.0dip</dimen>
+    <dimen name="design_bottom_navigation_height">56.0dip</dimen>
+    <dimen name="design_bottom_navigation_icon_size">24.0dip</dimen>
+    <dimen name="design_bottom_navigation_item_max_width">96.0dip</dimen>
+    <dimen name="design_bottom_navigation_item_min_width">56.0dip</dimen>
+    <dimen name="design_bottom_navigation_label_padding">10.0dip</dimen>
+    <dimen name="design_bottom_navigation_margin">8.0dip</dimen>
+    <dimen name="design_bottom_navigation_text_size">12.0sp</dimen>
+    <dimen name="design_bottom_sheet_elevation">8.0dip</dimen>
+    <dimen name="design_bottom_sheet_modal_elevation">16.0dip</dimen>
+    <dimen name="design_bottom_sheet_peek_height_min">64.0dip</dimen>
+    <dimen name="design_fab_border_width">0.5dip</dimen>
+    <dimen name="design_fab_elevation">6.0dip</dimen>
+    <dimen name="design_fab_image_size">24.0dip</dimen>
+    <dimen name="design_fab_size_mini">40.0dip</dimen>
+    <dimen name="design_fab_size_normal">56.0dip</dimen>
+    <dimen name="design_fab_translation_z_hovered_focused">6.0dip</dimen>
+    <dimen name="design_fab_translation_z_pressed">6.0dip</dimen>
+    <dimen name="design_navigation_elevation">16.0dip</dimen>
+    <dimen name="design_navigation_icon_padding">32.0dip</dimen>
+    <dimen name="design_navigation_icon_size">24.0dip</dimen>
+    <dimen name="design_navigation_item_horizontal_padding">16.0dip</dimen>
+    <dimen name="design_navigation_item_icon_padding">32.0dip</dimen>
+    <dimen name="design_navigation_max_width">280.0dip</dimen>
+    <dimen name="design_navigation_padding_bottom">8.0dip</dimen>
+    <dimen name="design_navigation_separator_vertical_padding">8.0dip</dimen>
+    <dimen name="design_snackbar_action_inline_max_width">128.0dip</dimen>
+    <item type="dimen" name="design_snackbar_action_text_color_alpha">1.0</item>
+    <dimen name="design_snackbar_background_corner_radius">0.0dip</dimen>
+    <dimen name="design_snackbar_elevation">6.0dip</dimen>
+    <dimen name="design_snackbar_extra_spacing_horizontal">0.0dip</dimen>
+    <dimen name="design_snackbar_max_width">-1.0px</dimen>
+    <dimen name="design_snackbar_min_width">-1.0px</dimen>
+    <dimen name="design_snackbar_padding_horizontal">12.0dip</dimen>
+    <dimen name="design_snackbar_padding_vertical">14.0dip</dimen>
+    <dimen name="design_snackbar_padding_vertical_2lines">16.0dip</dimen>
+    <dimen name="design_snackbar_text_size">14.0sp</dimen>
+    <dimen name="design_tab_max_width">264.0dip</dimen>
+    <dimen name="design_tab_scrollable_min_width">72.0dip</dimen>
+    <dimen name="design_tab_text_size">14.0sp</dimen>
+    <dimen name="design_tab_text_size_2line">12.0sp</dimen>
+    <dimen name="design_textinput_caption_translate_y">5.0dip</dimen>
+    <dimen name="disclosure_arrow_width">11.0dip</dimen>
+    <dimen name="divider_height">1.0dip</dimen>
+    <dimen name="edit_pref_header_avatar_dimension">36.0dip</dimen>
+    <dimen name="edit_pref_header_avatar_overlap_amount">5.0dip</dimen>
+    <dimen name="edit_text_border_padding">2.0dip</dimen>
+    <dimen name="edit_text_border_radius">2.0dip</dimen>
+    <dimen name="edit_text_border_width">1.0dip</dimen>
+    <dimen name="edit_text_padding">6.0dip</dimen>
+    <dimen name="elite_badge_horizontal_padding">4.0dip</dimen>
+    <dimen name="elite_badge_vertical_padding">2.0dip</dimen>
+    <dimen name="elite_nomination_text_margin">75.0dip</dimen>
+    <dimen name="elite_radius">2.0dip</dimen>
+    <dimen name="elite_select_nominee_photo">72.0dip</dimen>
+    <dimen name="exo_error_message_height">32.0dip</dimen>
+    <dimen name="exo_error_message_margin_bottom">64.0dip</dimen>
+    <dimen name="exo_error_message_text_padding_horizontal">12.0dip</dimen>
+    <dimen name="exo_error_message_text_padding_vertical">4.0dip</dimen>
+    <dimen name="exo_error_message_text_size">14.0sp</dimen>
+    <dimen name="exo_icon_horizontal_margin">5.0dip</dimen>
+    <dimen name="exo_icon_padding">2.0dip</dimen>
+    <dimen name="exo_icon_padding_bottom">18.0dip</dimen>
+    <dimen name="exo_icon_size">52.0dip</dimen>
+    <dimen name="exo_icon_text_size">9.0dip</dimen>
+    <dimen name="exo_media_button_height">52.0dip</dimen>
+    <dimen name="exo_media_button_width">71.0dip</dimen>
+    <dimen name="exo_setting_width">150.0dip</dimen>
+    <dimen name="exo_settings_height">52.0dip</dimen>
+    <dimen name="exo_settings_icon_size">24.0dip</dimen>
+    <dimen name="exo_settings_main_text_size">14.0sp</dimen>
+    <dimen name="exo_settings_offset">8.0dip</dimen>
+    <dimen name="exo_settings_sub_text_size">12.0sp</dimen>
+    <dimen name="exo_small_icon_height">48.0dip</dimen>
+    <dimen name="exo_small_icon_horizontal_margin">2.0dip</dimen>
+    <dimen name="exo_small_icon_padding_horizontal">12.0dip</dimen>
+    <dimen name="exo_small_icon_padding_vertical">12.0dip</dimen>
+    <dimen name="exo_small_icon_width">48.0dip</dimen>
+    <dimen name="exo_styled_bottom_bar_height">60.0dip</dimen>
+    <dimen name="exo_styled_bottom_bar_margin_top">10.0dip</dimen>
+    <dimen name="exo_styled_bottom_bar_time_padding">10.0dip</dimen>
+    <dimen name="exo_styled_controls_padding">24.0dip</dimen>
+    <dimen name="exo_styled_minimal_controls_margin_bottom">4.0dip</dimen>
+    <dimen name="exo_styled_progress_bar_height">2.0dip</dimen>
+    <dimen name="exo_styled_progress_dragged_thumb_size">14.0dip</dimen>
+    <dimen name="exo_styled_progress_enabled_thumb_size">10.0dip</dimen>
+    <dimen name="exo_styled_progress_layout_height">48.0dip</dimen>
+    <dimen name="exo_styled_progress_margin_bottom">52.0dip</dimen>
+    <dimen name="exo_styled_progress_touch_target_height">48.0dip</dimen>
+    <dimen name="extra_large_gap_size">20.0dip</dimen>
+    <dimen name="fab_button_size">56.0dip</dimen>
+    <dimen name="fab_card_section_height">35.0dip</dimen>
+    <dimen name="fab_card_width">250.0dip</dimen>
+    <dimen name="fab_margin">16.0dip</dimen>
+    <dimen name="fab_margin_16">16.0dip</dimen>
+    <dimen name="fab_margin_2">2.0dip</dimen>
+    <dimen name="fastscroll_default_thickness">8.0dip</dimen>
+    <dimen name="fastscroll_margin">0.0dip</dimen>
+    <dimen name="fastscroll_minimum_range">50.0dip</dimen>
+    <dimen name="featured_collection_carousel_large_photo_height">176.0dip</dimen>
+    <dimen name="featured_collection_carousel_large_photo_width">200.0dip</dimen>
+    <dimen name="featured_collection_carousel_small_photo_dimen">88.0dip</dimen>
+    <dimen name="featured_collection_location_permission_error_margin_top">24.0dip</dimen>
+    <dimen name="feed_header_avatar_size">42.0dip</dimen>
+    <dimen name="feed_photo_size_medium">80.0dip</dimen>
+    <dimen name="feed_shimmer_large_height">260.0dip</dimen>
+    <dimen name="feed_shimmer_medium_width">160.0dip</dimen>
+    <dimen name="feed_shimmer_small_height">18.0dip</dimen>
+    <dimen name="feed_stacked_avatar_border_width">1.0dip</dimen>
+    <dimen name="feed_stacked_avatar_overlay">8.0dip</dimen>
+    <dimen name="feed_stacked_avatar_size">20.0dip</dimen>
+    <dimen name="feed_thumbsize">60.0dip</dimen>
+    <dimen name="feedback_cta_horizontal_margin">22.0dip</dimen>
+    <dimen name="feedback_pillbox_radius">22.0dip</dimen>
+    <dimen name="feedback_survey_header_height">40.0dip</dimen>
+    <dimen name="fixed_address_zip_code_length">140.0dip</dimen>
+    <dimen name="flag_popup_width">200.0dip</dimen>
+    <dimen name="flat_button_margin_bottom">24.0dip</dimen>
+    <dimen name="following_list_divider_thickness">0.5dip</dimen>
+    <dimen name="food_order_status_bar_height">4.0dip</dimen>
+    <dimen name="footer_bar_height_and_margin_top">80.0dip</dimen>
+    <dimen name="found_business_image">64.0dip</dimen>
+    <dimen name="four_photo_search_image_size">70.0dip</dimen>
+    <dimen name="gil_party_size_button_gap">4.0dip</dimen>
+    <dimen name="gil_party_size_button_width">70.0dip</dimen>
+    <dimen name="gil_section_header_margin_bottom">20.0dip</dimen>
+    <dimen name="group_section_header_avatar_dimension">36.0dip</dimen>
+    <dimen name="group_section_header_avatar_overlap_amount">4.0dip</dimen>
+    <dimen name="group_section_header_avatar_radius">18.0dip</dimen>
+    <dimen name="group_section_header_image_dimension">40.0dip</dimen>
+    <dimen name="hair_line">1.0dip</dimen>
+    <dimen name="header_businessavatar_name_end_margin">80.0dip</dimen>
+    <dimen name="heart_animation_height">148.0dip</dimen>
+    <dimen name="heart_animation_width">72.0dip</dimen>
+    <dimen name="heart_badge_translation_x">-8.0dip</dimen>
+    <dimen name="heart_badge_translation_y">-4.0dip</dimen>
+    <dimen name="heart_button_container_width">44.0sp</dimen>
+    <dimen name="heart_button_count_horizontal_padding">3.0dip</dimen>
+    <dimen name="heart_button_count_number_size">11.0sp</dimen>
+    <dimen name="heart_toggle_bottom_margin">2.0dip</dimen>
+    <dimen name="heart_toggle_margin">10.0dip</dimen>
+    <dimen name="heart_toggle_size">26.0dip</dimen>
+    <dimen name="heart_toggle_start_end_margin">3.0dip</dimen>
+    <dimen name="heart_toggle_top_margin">4.0dip</dimen>
+    <item type="dimen" name="highlight_alpha_material_colored">0.26</item>
+    <dimen name="highlighted_offer_photo_ad_height">84.0dip</dimen>
+    <item type="dimen" name="hint_alpha_material_dark">0.5</item>
+    <item type="dimen" name="hint_alpha_material_light">0.38</item>
+    <item type="dimen" name="hint_pressed_alpha_material_dark">0.7</item>
+    <item type="dimen" name="hint_pressed_alpha_material_light">0.54</item>
+    <dimen name="histogram_list_item_icon_width">32.0dip</dimen>
+    <dimen name="histogram_list_item_progress_bar_margin_top">2.0dip</dimen>
+    <dimen name="home_generic_banner_cta_text_size">16.0sp</dimen>
+    <dimen name="home_generic_banner_image_size">72.0dip</dimen>
+    <dimen name="home_generic_banner_subtitle_text_size">13.0sp</dimen>
+    <dimen name="hot_button_height">56.0dip</dimen>
+    <dimen name="illustration_height">300.0dip</dimen>
+    <dimen name="in_progress_notification_bizpage_image_height">40.0dip</dimen>
+    <dimen name="in_progress_notification_bizpage_image_width">40.0dip</dimen>
+    <item type="dimen" name="in_progress_notification_bizpage_quote_layout_weight">1.4</item>
+    <item type="dimen" name="in_progress_notification_bizpage_text_layout_weight">3.0</item>
+    <dimen name="in_progress_notification_home_image_height">64.0dip</dimen>
+    <dimen name="in_progress_notification_home_image_width">64.0dip</dimen>
+    <dimen name="in_progress_notification_pablo_read_indicator_dimension">10.0dip</dimen>
+    <dimen name="in_progress_notification_pablo_read_indicator_offset">1.0dip</dimen>
+    <dimen name="item_quantity_corner_radius">4.0dip</dimen>
+    <dimen name="item_touch_helper_max_drag_scroll_per_frame">20.0dip</dimen>
+    <dimen name="item_touch_helper_swipe_escape_max_velocity">800.0dip</dimen>
+    <dimen name="item_touch_helper_swipe_escape_velocity">120.0dip</dimen>
+    <dimen name="landscape_padding">8.0dip</dimen>
+    <dimen name="large_gap_minus_one">14.0dip</dimen>
+    <dimen name="large_gap_plus_one">16.0dip</dimen>
+    <dimen name="large_long_text_size">18.0sp</dimen>
+    <dimen name="large_photo_header_height">230.0dip</dimen>
+    <dimen name="large_photo_size">65.0dip</dimen>
+    <dimen name="left_button_bottom_left_radius_corner">0.0dip</dimen>
+    <item type="dimen" name="left_button_bottom_right_radius_corner">@dimen/sem_border_radius_small</item>
+    <dimen name="legacy_cookbook_size_12">12.0dip</dimen>
+    <dimen name="legacy_cookbook_size_16">16.0dip</dimen>
+    <dimen name="legacy_cookbook_size_20">20.0dip</dimen>
+    <dimen name="legacy_cookbook_size_24">24.0dip</dimen>
+    <dimen name="legacy_cookbook_size_32">32.0dip</dimen>
+    <dimen name="legacy_cookbook_size_4">4.0dip</dimen>
+    <dimen name="legacy_cookbook_size_40">40.0dip</dimen>
+    <dimen name="legacy_cookbook_size_8">8.0dip</dimen>
+    <dimen name="legal_text_margin">24.0dip</dimen>
+    <dimen name="list_cell_padding">7.0dip</dimen>
+    <dimen name="list_divider_line_height">0.5dip</dimen>
+    <dimen name="list_gutter_padding">10.0dip</dimen>
+    <dimen name="list_gutter_padding_narrow">7.0dip</dimen>
+    <dimen name="list_guttered_content_padding">13.0dip</dimen>
+    <dimen name="list_guttered_content_padding_vertical">6.0dip</dimen>
+    <dimen name="list_photo_height">90.0dip</dimen>
+    <item type="dimen" name="loading_overlay_opacity">0.85</item>
+    <dimen name="local_ad_image_size">34.0dip</dimen>
+    <dimen name="logo_for_splash_one_third_height">44.0dip</dimen>
+    <dimen name="map_bottom_sheet_peek_height">36.0dip</dimen>
+    <dimen name="map_height">120.0dip</dimen>
+    <item type="dimen" name="map_label_annotation_shadow_radius">32.0</item>
+    <dimen name="marginBottom">5.0dip</dimen>
+    <dimen name="marginBottom_10">10.0dip</dimen>
+    <dimen name="marginTop">10.0dip</dimen>
+    <dimen name="marginTop_20">20.0dip</dimen>
+    <dimen name="margin_16">16.0dip</dimen>
+    <dimen name="margin_30">30.0dip</dimen>
+    <dimen name="margin_40">40.0dip</dimen>
+    <dimen name="margin_below_textview">3.0dip</dimen>
+    <dimen name="match_parent">-1.0px</dimen>
+    <dimen name="material_bottom_sheet_max_width">640.0dip</dimen>
+    <dimen name="material_clock_display_padding">24.0dip</dimen>
+    <dimen name="material_clock_face_margin_top">44.0dip</dimen>
+    <dimen name="material_clock_hand_center_dot_radius">4.0dip</dimen>
+    <dimen name="material_clock_hand_padding">4.0dip</dimen>
+    <dimen name="material_clock_hand_stroke_width">2.0dip</dimen>
+    <dimen name="material_clock_number_text_size">15.0dip</dimen>
+    <dimen name="material_clock_period_toggle_height">96.0dip</dimen>
+    <dimen name="material_clock_period_toggle_margin_left">12.0dip</dimen>
+    <dimen name="material_clock_period_toggle_width">52.0dip</dimen>
+    <dimen name="material_clock_size">256.0dip</dimen>
+    <dimen name="material_cursor_inset_bottom">-6.0dip</dimen>
+    <dimen name="material_cursor_inset_top">-12.0dip</dimen>
+    <dimen name="material_cursor_width">2.0dip</dimen>
+    <item type="dimen" name="material_emphasis_disabled">0.38</item>
+    <item type="dimen" name="material_emphasis_high_type">0.87</item>
+    <item type="dimen" name="material_emphasis_medium">0.6</item>
+    <dimen name="material_filled_edittext_font_1_3_padding_bottom">12.0dip</dimen>
+    <dimen name="material_filled_edittext_font_1_3_padding_top">23.0dip</dimen>
+    <dimen name="material_filled_edittext_font_2_0_padding_bottom">8.0dip</dimen>
+    <dimen name="material_filled_edittext_font_2_0_padding_top">32.0dip</dimen>
+    <dimen name="material_font_1_3_box_collapsed_padding_top">4.0dip</dimen>
+    <dimen name="material_font_2_0_box_collapsed_padding_top">8.0dip</dimen>
+    <dimen name="material_helper_text_default_padding_top">4.0dip</dimen>
+    <dimen name="material_helper_text_font_1_3_padding_horizontal">12.0dip</dimen>
+    <dimen name="material_helper_text_font_1_3_padding_top">8.0dip</dimen>
+    <dimen name="material_input_text_to_prefix_suffix_padding">2.0dip</dimen>
+    <dimen name="material_textinput_max_width">488.0dip</dimen>
+    <dimen name="material_textinput_min_width">56.0dip</dimen>
+    <dimen name="material_time_picker_minimum_screen_height">560.0dip</dimen>
+    <dimen name="material_time_picker_minimum_screen_width">340.0dip</dimen>
+    <dimen name="material_timepicker_dialog_buttons_margin_top">24.0dip</dimen>
+    <dimen name="mcv_arrow_margin">4.0dip</dimen>
+    <dimen name="mcv_arrow_padding">4.0dip</dimen>
+    <dimen name="media_slider_add_media_button_border_radius">2.0dip</dimen>
+    <dimen name="media_slider_add_media_button_border_width">1.0dip</dimen>
+    <dimen name="media_slider_thumbnail_border_radius">8.0dip</dimen>
+    <dimen name="media_slider_thumbnail_border_thickness">1.0dip</dimen>
+    <dimen name="media_slider_thumbnail_close_button_margin_end">0.0dip</dimen>
+    <dimen name="media_slider_thumbnail_close_button_margin_top">2.0dip</dimen>
+    <dimen name="media_slider_thumbnail_radius">4.0dip</dimen>
+    <dimen name="media_slider_thumbnail_size">120.0dip</dimen>
+    <dimen name="media_slider_thumbnail_video_icon_size">28.0dip</dimen>
+    <dimen name="media_upload_gallery_button_background_bg_stroke_width">2.0dip</dimen>
+    <dimen name="media_upload_gallery_column_width">150.0dip</dimen>
+    <dimen name="media_upload_gallery_grid_padding">4.0dip</dimen>
+    <dimen name="media_upload_gallery_grid_padding_half">2.0dip</dimen>
+    <dimen name="medium_photo_size">52.0dip</dimen>
+    <dimen name="menu_item_carousel_title_width">184.0dip</dimen>
+    <dimen name="menu_item_detail_bottom_padding">100.0dip</dimen>
+    <dimen name="menu_item_detail_bottom_padding_preorder">132.0dip</dimen>
+    <dimen name="menu_items_caption_text_height">200.0dip</dimen>
+    <dimen name="message_attachment_thumbnail">100.0dip</dimen>
+    <dimen name="message_composer_action_size">44.0dip</dimen>
+    <dimen name="message_edge_margin">40.0dip</dimen>
+    <dimen name="message_max_width">300.0dip</dimen>
+    <dimen name="modern_huge_gap_size">20.0dip</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_bottom">80.0dip</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_end">24.0dip</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_start">24.0dip</dimen>
+    <dimen name="mtrl_alert_dialog_background_inset_top">80.0dip</dimen>
+    <dimen name="mtrl_badge_horizontal_edge_offset">4.0dip</dimen>
+    <dimen name="mtrl_badge_long_text_horizontal_padding">4.0dip</dimen>
+    <dimen name="mtrl_badge_radius">4.0dip</dimen>
+    <dimen name="mtrl_badge_text_horizontal_edge_offset">6.0dip</dimen>
+    <dimen name="mtrl_badge_text_size">10.0sp</dimen>
+    <dimen name="mtrl_badge_with_text_radius">8.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_fabOffsetEndMode">60.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_fab_bottom_margin">16.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_fab_cradle_margin">5.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_fab_cradle_rounded_corner_radius">8.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_fab_cradle_vertical_offset">0.0dip</dimen>
+    <dimen name="mtrl_bottomappbar_height">56.0dip</dimen>
+    <dimen name="mtrl_btn_dialog_btn_min_width">64.0dip</dimen>
+    <dimen name="mtrl_btn_disabled_elevation">0.0dip</dimen>
+    <dimen name="mtrl_btn_disabled_z">0.0dip</dimen>
+    <dimen name="mtrl_btn_elevation">2.0dip</dimen>
+    <dimen name="mtrl_btn_focused_z">2.0dip</dimen>
+    <dimen name="mtrl_btn_hovered_z">2.0dip</dimen>
+    <dimen name="mtrl_btn_icon_padding">8.0dip</dimen>
+    <dimen name="mtrl_btn_inset">6.0dip</dimen>
+    <dimen name="mtrl_btn_max_width">320.0dip</dimen>
+    <dimen name="mtrl_btn_padding_bottom">4.0dip</dimen>
+    <dimen name="mtrl_btn_padding_left">16.0dip</dimen>
+    <dimen name="mtrl_btn_padding_right">16.0dip</dimen>
+    <dimen name="mtrl_btn_padding_top">4.0dip</dimen>
+    <dimen name="mtrl_btn_pressed_z">6.0dip</dimen>
+    <dimen name="mtrl_btn_stroke_size">1.0dip</dimen>
+    <dimen name="mtrl_btn_text_btn_icon_padding">4.0dip</dimen>
+    <dimen name="mtrl_btn_text_btn_padding_left">8.0dip</dimen>
+    <dimen name="mtrl_btn_text_btn_padding_right">8.0dip</dimen>
+    <dimen name="mtrl_btn_z">0.0dip</dimen>
+    <dimen name="mtrl_calendar_action_confirm_button_min_width">64.0dip</dimen>
+    <dimen name="mtrl_calendar_action_height">52.0dip</dimen>
+    <dimen name="mtrl_calendar_action_padding">8.0dip</dimen>
+    <dimen name="mtrl_calendar_bottom_padding">0.0dip</dimen>
+    <dimen name="mtrl_calendar_content_padding">12.0dip</dimen>
+    <dimen name="mtrl_calendar_day_corner">15.0dip</dimen>
+    <dimen name="mtrl_calendar_day_height">32.0dip</dimen>
+    <dimen name="mtrl_calendar_day_horizontal_padding">3.0dip</dimen>
+    <dimen name="mtrl_calendar_day_today_stroke">1.0dip</dimen>
+    <dimen name="mtrl_calendar_day_vertical_padding">1.0dip</dimen>
+    <dimen name="mtrl_calendar_day_width">36.0dip</dimen>
+    <dimen name="mtrl_calendar_days_of_week_height">24.0dip</dimen>
+    <dimen name="mtrl_calendar_dialog_background_inset">16.0dip</dimen>
+    <dimen name="mtrl_calendar_header_content_padding">12.0dip</dimen>
+    <dimen name="mtrl_calendar_header_content_padding_fullscreen">4.0dip</dimen>
+    <dimen name="mtrl_calendar_header_divider_thickness">1.0dip</dimen>
+    <dimen name="mtrl_calendar_header_height">120.0dip</dimen>
+    <dimen name="mtrl_calendar_header_height_fullscreen">128.0dip</dimen>
+    <dimen name="mtrl_calendar_header_selection_line_height">32.0dip</dimen>
+    <dimen name="mtrl_calendar_header_text_padding">12.0dip</dimen>
+    <dimen name="mtrl_calendar_header_toggle_margin_bottom">8.0dip</dimen>
+    <dimen name="mtrl_calendar_header_toggle_margin_top">24.0dip</dimen>
+    <dimen name="mtrl_calendar_landscape_header_width">0.0dip</dimen>
+    <dimen name="mtrl_calendar_month_horizontal_padding">2.0dip</dimen>
+    <dimen name="mtrl_calendar_month_vertical_padding">0.0dip</dimen>
+    <dimen name="mtrl_calendar_navigation_bottom_padding">4.0dip</dimen>
+    <dimen name="mtrl_calendar_navigation_height">48.0dip</dimen>
+    <dimen name="mtrl_calendar_navigation_top_padding">4.0dip</dimen>
+    <dimen name="mtrl_calendar_pre_l_text_clip_padding">0.0dip</dimen>
+    <dimen name="mtrl_calendar_selection_baseline_to_top_fullscreen">104.0dip</dimen>
+    <dimen name="mtrl_calendar_selection_text_baseline_to_top">100.0dip</dimen>
+    <dimen name="mtrl_calendar_title_baseline_to_top">28.0dip</dimen>
+    <dimen name="mtrl_calendar_title_baseline_to_top_fullscreen">68.0dip</dimen>
+    <dimen name="mtrl_calendar_year_corner">18.0dip</dimen>
+    <dimen name="mtrl_calendar_year_height">52.0dip</dimen>
+    <dimen name="mtrl_calendar_year_horizontal_padding">8.0dip</dimen>
+    <dimen name="mtrl_calendar_year_vertical_padding">8.0dip</dimen>
+    <dimen name="mtrl_calendar_year_width">88.0dip</dimen>
+    <dimen name="mtrl_card_checked_icon_margin">8.0dip</dimen>
+    <dimen name="mtrl_card_checked_icon_size">24.0dip</dimen>
+    <dimen name="mtrl_card_dragged_z">5.0dip</dimen>
+    <dimen name="mtrl_card_elevation">1.0dip</dimen>
+    <dimen name="mtrl_chip_pressed_translation_z">3.0dip</dimen>
+    <dimen name="mtrl_edittext_rectangle_top_offset">12.0dip</dimen>
+    <dimen name="mtrl_exposed_dropdown_menu_popup_elevation">8.0dip</dimen>
+    <dimen name="mtrl_exposed_dropdown_menu_popup_vertical_padding">8.0dip</dimen>
+    <dimen name="mtrl_extended_fab_bottom_padding">12.0dip</dimen>
+    <dimen name="mtrl_extended_fab_disabled_elevation">0.0dip</dimen>
+    <dimen name="mtrl_extended_fab_disabled_translation_z">0.0dip</dimen>
+    <dimen name="mtrl_extended_fab_elevation">6.0dip</dimen>
+    <dimen name="mtrl_extended_fab_end_padding">20.0dip</dimen>
+    <dimen name="mtrl_extended_fab_end_padding_icon">20.0dip</dimen>
+    <dimen name="mtrl_extended_fab_icon_size">24.0dip</dimen>
+    <dimen name="mtrl_extended_fab_icon_text_spacing">12.0dip</dimen>
+    <dimen name="mtrl_extended_fab_min_height">48.0dip</dimen>
+    <dimen name="mtrl_extended_fab_min_width">120.0dip</dimen>
+    <dimen name="mtrl_extended_fab_start_padding">20.0dip</dimen>
+    <dimen name="mtrl_extended_fab_start_padding_icon">12.0dip</dimen>
+    <dimen name="mtrl_extended_fab_top_padding">12.0dip</dimen>
+    <dimen name="mtrl_extended_fab_translation_z_base">0.0dip</dimen>
+    <dimen name="mtrl_extended_fab_translation_z_hovered_focused">2.0dip</dimen>
+    <dimen name="mtrl_extended_fab_translation_z_pressed">6.0dip</dimen>
+    <dimen name="mtrl_fab_elevation">6.0dip</dimen>
+    <dimen name="mtrl_fab_min_touch_target">48.0dip</dimen>
+    <dimen name="mtrl_fab_translation_z_hovered_focused">2.0dip</dimen>
+    <dimen name="mtrl_fab_translation_z_pressed">6.0dip</dimen>
+    <item type="dimen" name="mtrl_high_ripple_default_alpha">0.24</item>
+    <item type="dimen" name="mtrl_high_ripple_focused_alpha">0.4</item>
+    <item type="dimen" name="mtrl_high_ripple_hovered_alpha">0.4</item>
+    <item type="dimen" name="mtrl_high_ripple_pressed_alpha">0.24</item>
+    <item type="dimen" name="mtrl_low_ripple_default_alpha">0.12</item>
+    <item type="dimen" name="mtrl_low_ripple_focused_alpha">0.2</item>
+    <item type="dimen" name="mtrl_low_ripple_hovered_alpha">0.2</item>
+    <item type="dimen" name="mtrl_low_ripple_pressed_alpha">0.12</item>
+    <dimen name="mtrl_min_touch_target_size">48.0dip</dimen>
+    <dimen name="mtrl_navigation_bar_item_default_icon_size">24.0dip</dimen>
+    <dimen name="mtrl_navigation_bar_item_default_margin">8.0dip</dimen>
+    <dimen name="mtrl_navigation_item_horizontal_padding">22.0dip</dimen>
+    <dimen name="mtrl_navigation_item_icon_padding">14.0dip</dimen>
+    <dimen name="mtrl_navigation_item_icon_size">24.0dip</dimen>
+    <dimen name="mtrl_navigation_item_shape_horizontal_margin">8.0dip</dimen>
+    <dimen name="mtrl_navigation_item_shape_vertical_margin">4.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_active_text_size">14.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_default_width">72.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_elevation">8.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_icon_margin">14.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_icon_size">24.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_margin">8.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_text_bottom_margin">16.0dip</dimen>
+    <dimen name="mtrl_navigation_rail_text_size">12.0dip</dimen>
+    <dimen name="mtrl_progress_circular_inset_medium">4.0dip</dimen>
+    <dimen name="mtrl_progress_circular_size_medium">40.0dip</dimen>
+    <dimen name="mtrl_progress_circular_track_thickness_medium">4.0dip</dimen>
+    <dimen name="mtrl_progress_track_thickness">4.0dip</dimen>
+    <dimen name="mtrl_shape_corner_size_large_component">0.0dip</dimen>
+    <dimen name="mtrl_shape_corner_size_medium_component">4.0dip</dimen>
+    <dimen name="mtrl_shape_corner_size_small_component">4.0dip</dimen>
+    <dimen name="mtrl_slider_halo_radius">24.0dip</dimen>
+    <dimen name="mtrl_slider_label_padding">4.0dip</dimen>
+    <dimen name="mtrl_slider_thumb_elevation">1.0dip</dimen>
+    <dimen name="mtrl_slider_thumb_radius">10.0dip</dimen>
+    <dimen name="mtrl_slider_track_height">4.0dip</dimen>
+    <dimen name="mtrl_slider_track_side_padding">16.0dip</dimen>
+    <dimen name="mtrl_slider_track_top">24.0dip</dimen>
+    <dimen name="mtrl_slider_widget_height">48.0dip</dimen>
+    <item type="dimen" name="mtrl_snackbar_action_text_color_alpha">0.5</item>
+    <dimen name="mtrl_snackbar_background_corner_radius">4.0dip</dimen>
+    <item type="dimen" name="mtrl_snackbar_background_overlay_color_alpha">0.8</item>
+    <dimen name="mtrl_snackbar_margin">8.0dip</dimen>
+    <dimen name="mtrl_snackbar_message_margin_horizontal">8.0dip</dimen>
+    <dimen name="mtrl_snackbar_padding_horizontal">8.0dip</dimen>
+    <dimen name="mtrl_switch_thumb_elevation">4.0dip</dimen>
+    <dimen name="mtrl_textinput_box_corner_radius_small">0.0dip</dimen>
+    <dimen name="mtrl_textinput_box_label_cutout_padding">4.0dip</dimen>
+    <dimen name="mtrl_textinput_box_stroke_width_default">1.0dip</dimen>
+    <dimen name="mtrl_textinput_box_stroke_width_focused">2.0dip</dimen>
+    <dimen name="mtrl_textinput_counter_margin_start">16.0dip</dimen>
+    <dimen name="mtrl_textinput_end_icon_margin_start">4.0dip</dimen>
+    <dimen name="mtrl_textinput_start_icon_margin_end">4.0dip</dimen>
+    <dimen name="mtrl_toolbar_default_height">56.0dip</dimen>
+    <dimen name="mtrl_tooltip_arrowSize">14.0dip</dimen>
+    <dimen name="mtrl_tooltip_minHeight">32.0dip</dimen>
+    <dimen name="mtrl_tooltip_minWidth">32.0dip</dimen>
+    <dimen name="mtrl_tooltip_padding">12.0dip</dimen>
+    <dimen name="native_ordering_delete_button_width">80.0dip</dimen>
+    <dimen name="native_ordering_edittext_bottompadding">20.0dip</dimen>
+    <dimen name="navigation_icon_size">56.0dip</dimen>
+    <dimen name="new_search_error_location_input_box_margin_top">16.0dip</dimen>
+    <dimen name="new_search_error_location_input_box_width">312.0dip</dimen>
+    <dimen name="no_reservations_logo_size">75.0dip</dimen>
+    <dimen name="notification_list_photo_thumb_size">30.0dip</dimen>
+    <dimen name="opportunity_modal_height">240.0dip</dimen>
+    <dimen name="optional_details_size">120.0dip</dimen>
+    <dimen name="order_status_map_height">300.0dip</dimen>
+    <dimen name="ot_ag_img_height">180.0dip</dimen>
+    <dimen name="ot_ag_img_width">372.0dip</dimen>
+    <dimen name="ot_button_layout_padding">25.0dip</dimen>
+    <dimen name="ot_button_minimum_height">44.0dip</dimen>
+    <dimen name="ot_button_text_size">16.0sp</dimen>
+    <dimen name="ot_description_text_size">16.0sp</dimen>
+    <dimen name="ot_divider_height_primary">1.0dip</dimen>
+    <dimen name="ot_divider_height_secondary">0.5dip</dimen>
+    <dimen name="ot_fab_margin">16.0dip</dimen>
+    <dimen name="ot_filter_icon_height">50.0dip</dimen>
+    <dimen name="ot_filter_icon_width">53.0dip</dimen>
+    <dimen name="ot_layout_elevation">10.0dip</dimen>
+    <dimen name="ot_layout_padding">17.0dip</dimen>
+    <dimen name="ot_line_spacing_small">1.0dip</dimen>
+    <dimen name="ot_link_padding">20.0dip</dimen>
+    <dimen name="ot_link_padding_small">10.0dip</dimen>
+    <dimen name="ot_links_text_size">16.0sp</dimen>
+    <dimen name="ot_logo_height">55.0dip</dimen>
+    <dimen name="ot_logo_margin">25.0dip</dimen>
+    <dimen name="ot_logo_width">175.0dip</dimen>
+    <dimen name="ot_margin_medium">15.0dip</dimen>
+    <dimen name="ot_margin_small">10.0dip</dimen>
+    <dimen name="ot_margin_text">20.0dip</dimen>
+    <dimen name="ot_margin_very_small">5.0dip</dimen>
+    <dimen name="ot_pc_always_active_margin">40.0dip</dimen>
+    <dimen name="ot_pc_arrow_margin">15.0dip</dimen>
+    <dimen name="ot_pc_detail_padding_medium">20.0dip</dimen>
+    <dimen name="ot_pc_divider_margin">10.0dip</dimen>
+    <dimen name="ot_pc_group_items_left_margin">20.0dip</dimen>
+    <dimen name="ot_powered_by_logo_padding_vertical">20.0dip</dimen>
+    <dimen name="ot_scrollbar_size">5.0dip</dimen>
+    <dimen name="ot_sdk_button_padding">1.0dip</dimen>
+    <dimen name="ot_sdk_cancel_button_padding">10.0dip</dimen>
+    <dimen name="ot_sdk_search_margin">60.0dip</dimen>
+    <dimen name="ot_sdklist_desc_padding">5.0dip</dimen>
+    <dimen name="ot_search_margin">60.0dip</dimen>
+    <dimen name="ot_subtitle_text_size">18.0sp</dimen>
+    <dimen name="ot_text_padding">8.0dip</dimen>
+    <dimen name="ot_title_large_text_size">22.0sp</dimen>
+    <dimen name="ot_title_padding">10.0dip</dimen>
+    <dimen name="ot_title_text_size">20.0sp</dimen>
+    <dimen name="ot_tv_banner_desc_text_size">14.0sp</dimen>
+    <dimen name="ot_tv_banner_title_padding">30.0dip</dimen>
+    <dimen name="ot_tv_button_layout_margin_large">60.0dip</dimen>
+    <dimen name="ot_tv_button_margin_top">2.0dip</dimen>
+    <dimen name="ot_tv_button_padding">5.0dip</dimen>
+    <dimen name="ot_tv_card_elevation">1.0dip</dimen>
+    <dimen name="ot_tv_card_padding">3.0dip</dimen>
+    <dimen name="ot_tv_description_margin_small">10.0dip</dimen>
+    <dimen name="ot_tv_div_margin_small">5.0dip</dimen>
+    <dimen name="ot_tv_icon_height">22.0dip</dimen>
+    <dimen name="ot_tv_icon_padding">6.0dip</dimen>
+    <dimen name="ot_tv_layout_margin_bottom">30.0dip</dimen>
+    <dimen name="ot_tv_layout_margin_small">10.0dip</dimen>
+    <dimen name="ot_tv_layout_padding">16.0dip</dimen>
+    <dimen name="ot_tv_list_item_text_size">14.0sp</dimen>
+    <dimen name="ot_tv_margin_button">35.0dip</dimen>
+    <dimen name="ot_tv_margin_medium">20.0dip</dimen>
+    <dimen name="ot_tv_margin_primary">40.0dip</dimen>
+    <dimen name="ot_tv_margin_primary_large">45.0dip</dimen>
+    <dimen name="ot_tv_margin_secondary">30.0dip</dimen>
+    <dimen name="ot_tv_qr_code_margin">5.0dip</dimen>
+    <dimen name="ot_tv_qr_code_view_height">240.0dip</dimen>
+    <dimen name="ot_tv_qr_code_view_width">200.0dip</dimen>
+    <dimen name="ot_tv_qr_vendor_vertical_margin">120.0dip</dimen>
+    <dimen name="ot_tv_text_line_spacing">2.0dip</dimen>
+    <dimen name="ot_tv_text_margin_small">8.0dip</dimen>
+    <dimen name="ot_tv_text_margin_very_small">5.0dip</dimen>
+    <dimen name="ot_tv_title_padding">20.0dip</dimen>
+    <dimen name="ot_tv_title_text_size_large">24.0sp</dimen>
+    <dimen name="ot_tv_title_text_size_medium">20.0sp</dimen>
+    <dimen name="ot_tv_toggle_text_padding">5.0dip</dimen>
+    <dimen name="ot_tv_vendor_tab_text_size">13.0sp</dimen>
+    <dimen name="ot_vd_bullet_padding">10.0dip</dimen>
+    <dimen name="ot_vd_filler_view_height">50.0dip</dimen>
+    <dimen name="ot_vd_link_text_size">14.0sp</dimen>
+    <dimen name="ot_vd_purpose_item_margin">25.0dip</dimen>
+    <dimen name="ot_vd_purpose_item_padding">2.0dip</dimen>
+    <dimen name="ot_vl_li_margin">80.0dip</dimen>
+    <dimen name="ot_vl_li_text_margin">100.0dip</dimen>
+    <dimen name="ot_vl_title_padding">10.0dip</dimen>
+    <dimen name="ot_vl_toggle_margin">35.0dip</dimen>
+    <dimen name="ot_vl_toggle_padding_large">10.0dip</dimen>
+    <dimen name="ot_vl_toggle_padding_small">5.0dip</dimen>
+    <dimen name="ot_vl_toggle_text_size">12.0sp</dimen>
+    <dimen name="ot_vl_toggle_title_padding_large">15.0dip</dimen>
+    <dimen name="ot_vl_vendor_name_padding">120.0dip</dimen>
+    <dimen name="ot_width_zero">0.0dip</dimen>
+    <dimen name="pablo_action_button_width">74.0dip</dimen>
+    <dimen name="pablo_add_biz_action_button_width">78.0dip</dimen>
+    <dimen name="pablo_biz_page_verified_license_size">56.0dip</dimen>
+    <dimen name="pablo_business_business_passport_rating_placeholder_width">130.0dip</dimen>
+    <item type="dimen" name="pablo_business_name_shadow_blur_radius">25.0</item>
+    <dimen name="pablo_business_passport_address_placeholder_width">220.0dip</dimen>
+    <dimen name="pablo_business_passport_category_placeholder_width">120.0dip</dimen>
+    <dimen name="pablo_business_passport_distance_placeholder_width">45.0dip</dimen>
+    <dimen name="pablo_business_passport_title_placeholder_width">270.0dip</dimen>
+    <dimen name="pablo_carousel_item_photo_height">185.0dip</dimen>
+    <dimen name="pablo_carousel_item_photo_width">150.0dip</dimen>
+    <dimen name="pablo_consumer_alert_icon_size">56.0dip</dimen>
+    <dimen name="pablo_cookbook_pill_placeholder_default_width">100.0dip</dimen>
+    <dimen name="pablo_cookbook_two_tier_button_label_placeholder_default_width">60.0dip</dimen>
+    <dimen name="pablo_divider_height">0.5dip</dimen>
+    <dimen name="pablo_info_icon_end_padding">20.0dip</dimen>
+    <dimen name="pablo_map_height">197.0dip</dimen>
+    <dimen name="pablo_photo_category_item_margin">6.0dip</dimen>
+    <dimen name="pablo_photo_category_margin">18.0dip</dimen>
+    <dimen name="pablo_preference_survey_end_component_height">264.0dip</dimen>
+    <dimen name="pablo_preference_survey_image_height">150.0dip</dimen>
+    <dimen name="pablo_progress_bar_corner_radius">6.0dip</dimen>
+    <dimen name="pablo_reservation_list_item_padding">6.0dip</dimen>
+    <dimen name="pablo_reservation_list_padding">18.0dip</dimen>
+    <dimen name="pablo_reservation_search_picker_width">100.0dip</dimen>
+    <dimen name="pablo_review_component_media_carousel_item_size">90.0dip</dimen>
+    <dimen name="pablo_search_bar_height">48.0dip</dimen>
+    <dimen name="pablo_sponsored_gem_carousel_item_icon_size">40.0dip</dimen>
+    <dimen name="pablo_sponsored_gem_carousel_item_width">108.0dip</dimen>
+    <dimen name="pablo_sponsored_gem_carousel_modified_start_end_padding">20.0dip</dimen>
+    <dimen name="pablo_sticky_shadow_height">18.0dip</dimen>
+    <dimen name="pablo_top_photo_carousel_header_height">220.0dip</dimen>
+    <dimen name="panel_business_info_window_width">280.0dip</dimen>
+    <dimen name="panel_mapcallout_width">290.0dip</dimen>
+    <dimen name="photo_upload_success_illustration_image_height">181.0dip</dimen>
+    <dimen name="pil_bubble_dimen_with_border">50.0dip</dimen>
+    <dimen name="pil_bubble_separation">12.0dip</dimen>
+    <dimen name="pil_parties_ahead_header_margin">32.0dip</dimen>
+    <dimen name="pil_parties_ahead_index_width">38.0dip</dimen>
+    <dimen name="pil_waitlist_icon_dimension">24.0dip</dimen>
+    <dimen name="pill_cta_elevation">10.0dip</dimen>
+    <dimen name="place_autocomplete_button_padding">16.0dip</dimen>
+    <dimen name="platform_error_image_height">110.0dip</dimen>
+    <dimen name="platform_error_image_width">220.0dip</dimen>
+    <dimen name="platform_error_text_width">260.0dip</dimen>
+    <dimen name="platform_order_feedback_survey_image_height">70.0dip</dimen>
+    <dimen name="platform_order_feedback_survey_image_width">70.0dip</dimen>
+    <dimen name="player_control_text_size_small_tv">20.0sp</dimen>
+    <dimen name="player_control_text_size_tv">28.0sp</dimen>
+    <dimen name="player_live_indicator_size">12.0dip</dimen>
+    <dimen name="player_options_button_margin_left_tv">28.0dip</dimen>
+    <dimen name="player_options_button_margin_right_tv">28.0dip</dimen>
+    <dimen name="player_options_button_padding_tv">8.0dip</dimen>
+    <dimen name="player_options_title_margin_bottom_tv">8.0dip</dimen>
+    <dimen name="player_options_title_margin_left_tv">80.0dip</dimen>
+    <dimen name="player_options_title_margin_top_tv">36.0dip</dimen>
+    <dimen name="player_options_title_text_size_tv">16.0sp</dimen>
+    <dimen name="player_options_width_tv">250.0dip</dimen>
+    <dimen name="player_overscan_margin_bottom_tv">27.0dip</dimen>
+    <dimen name="player_overscan_margin_left_tv">48.0dip</dimen>
+    <dimen name="player_overscan_margin_right_tv">48.0dip</dimen>
+    <dimen name="player_seekbar_stroke_width">4.0dip</dimen>
+    <dimen name="popular_dishes_details_carousel_photo_size">210.0dip</dimen>
+    <dimen name="popular_dishes_photo_carousel_photo_size">210.0dip</dimen>
+    <dimen name="preference_dropdown_padding_start">72.0dip</dimen>
+    <dimen name="preference_icon_minWidth">0.0dip</dimen>
+    <dimen name="preference_seekbar_padding_horizontal">0.0dip</dimen>
+    <dimen name="preference_seekbar_padding_vertical">15.0dip</dimen>
+    <dimen name="preference_seekbar_value_minWidth">36.0dip</dimen>
+    <dimen name="preferences_detail_width">300.0dip</dimen>
+    <dimen name="preferences_header_width">384.0dip</dimen>
+    <dimen name="progress_bar_corner_radius">8.0dip</dimen>
+    <dimen name="progress_bar_height">10.0dip</dimen>
+    <dimen name="progress_bar_margin">4.0dip</dimen>
+    <dimen name="progress_bar_margin_start">25.0dip</dimen>
+    <dimen name="progress_bar_margin_top">10.0dip</dimen>
+    <dimen name="progress_bar_padding">2.0dip</dimen>
+    <dimen name="progressbar_height">180.0dip</dimen>
+    <dimen name="progressbar_width">220.0dip</dimen>
+    <dimen name="quantity_view_button_separation">60.0dip</dimen>
+    <dimen name="raq_button_height">48.0dip</dimen>
+    <dimen name="raq_success_huge_margin">32.0dip</dimen>
+    <dimen name="rating_distribution_progressbar_height_small">5.0dip</dimen>
+    <dimen name="reaction_layout_height">45.0dip</dimen>
+    <dimen name="reaction_layout_width">45.0dip</dimen>
+    <dimen name="reaction_text_font_size">12.0sp</dimen>
+    <dimen name="reaction_text_view_width">70.0dip</dimen>
+    <dimen name="reactions_summary_text_shift_left">-20.0dip</dimen>
+    <dimen name="recipient_box_view_spacing">6.0dip</dimen>
+    <item type="dimen" name="rectangular_container_margin_horizontal">@dimen/sem_spacing_gap_100x</item>
+    <item type="dimen" name="rectangular_container_margin_vertical">@dimen/sem_spacing_gap_300x</item>
+    <dimen name="redo_button_height">50.0dip</dimen>
+    <dimen name="ref_border_radius_100x">4.0dip</dimen>
+    <dimen name="ref_border_radius_200x">8.0dip</dimen>
+    <dimen name="ref_border_radius_25000x">10000.0dip</dimen>
+    <dimen name="ref_border_radius_400x">16.0dip</dimen>
+    <dimen name="ref_border_radius_500x">20.0dip</dimen>
+    <dimen name="ref_border_radius_50x">2.0dip</dimen>
+    <dimen name="ref_border_radius_600x">24.0dip</dimen>
+    <dimen name="ref_border_radius_800x">32.0dip</dimen>
+    <dimen name="ref_border_width_100x">1.0dip</dimen>
+    <dimen name="ref_border_width_200x">2.0dip</dimen>
+    <dimen name="ref_border_width_400x">4.0dip</dimen>
+    <dimen name="ref_divider_width_200x">2.0dip</dimen>
+    <dimen name="ref_font_size_100">10.0sp</dimen>
+    <dimen name="ref_font_size_200">12.0sp</dimen>
+    <dimen name="ref_font_size_300">14.0sp</dimen>
+    <dimen name="ref_font_size_400">16.0sp</dimen>
+    <dimen name="ref_font_size_500">20.0sp</dimen>
+    <dimen name="ref_font_size_600">24.0sp</dimen>
+    <dimen name="ref_font_size_700">28.0sp</dimen>
+    <dimen name="ref_line_height_100">12.0sp</dimen>
+    <dimen name="ref_line_height_200">16.0sp</dimen>
+    <dimen name="ref_line_height_300">20.0sp</dimen>
+    <dimen name="ref_line_height_400">24.0sp</dimen>
+    <dimen name="ref_line_height_500">28.0sp</dimen>
+    <dimen name="ref_line_height_600">32.0sp</dimen>
+    <dimen name="ref_line_height_700">36.0sp</dimen>
+    <dimen name="ref_sizing_0x">0.0dip</dimen>
+    <dimen name="ref_sizing_1000x">40.0dip</dimen>
+    <dimen name="ref_sizing_100x">4.0dip</dimen>
+    <dimen name="ref_sizing_1200x">48.0dip</dimen>
+    <dimen name="ref_sizing_1400x">56.0dip</dimen>
+    <dimen name="ref_sizing_150x">6.0dip</dimen>
+    <dimen name="ref_sizing_1600x">64.0dip</dimen>
+    <dimen name="ref_sizing_1800x">72.0dip</dimen>
+    <dimen name="ref_sizing_2000x">80.0dip</dimen>
+    <dimen name="ref_sizing_200x">8.0dip</dimen>
+    <dimen name="ref_sizing_2400x">96.0dip</dimen>
+    <dimen name="ref_sizing_300x">12.0dip</dimen>
+    <dimen name="ref_sizing_3200x">128.0dip</dimen>
+    <dimen name="ref_sizing_4000x">160.0dip</dimen>
+    <dimen name="ref_sizing_400x">16.0dip</dimen>
+    <dimen name="ref_sizing_450x">18.0dip</dimen>
+    <dimen name="ref_sizing_500x">20.0dip</dimen>
+    <dimen name="ref_sizing_50x">2.0dip</dimen>
+    <dimen name="ref_sizing_5200x">208.0dip</dimen>
+    <dimen name="ref_sizing_600x">24.0dip</dimen>
+    <dimen name="ref_sizing_6400x">256.0dip</dimen>
+    <dimen name="ref_sizing_700x">28.0dip</dimen>
+    <dimen name="ref_sizing_800x">32.0dip</dimen>
+    <dimen name="ref_spacing_0x">0.0dip</dimen>
+    <dimen name="ref_spacing_1000x">40.0dip</dimen>
+    <dimen name="ref_spacing_100x">4.0dip</dimen>
+    <dimen name="ref_spacing_1200x">48.0dip</dimen>
+    <dimen name="ref_spacing_150x">6.0dip</dimen>
+    <dimen name="ref_spacing_1600x">64.0dip</dimen>
+    <dimen name="ref_spacing_200x">8.0dip</dimen>
+    <dimen name="ref_spacing_250x">10.0dip</dimen>
+    <dimen name="ref_spacing_25x">1.0dip</dimen>
+    <dimen name="ref_spacing_300x">12.0dip</dimen>
+    <dimen name="ref_spacing_350x">14.0dip</dimen>
+    <dimen name="ref_spacing_400x">16.0dip</dimen>
+    <dimen name="ref_spacing_500x">20.0dip</dimen>
+    <dimen name="ref_spacing_50x">2.0dip</dimen>
+    <dimen name="ref_spacing_600x">24.0dip</dimen>
+    <dimen name="ref_spacing_800x">32.0dip</dimen>
+    <dimen name="reservation_picker_margin_bottom">24.0dip</dimen>
+    <dimen name="reservation_picker_margin_top">48.0dip</dimen>
+    <dimen name="reservation_widget_time_slot_padding">20.0dip</dimen>
+    <dimen name="reservation_widget_username_icon_size">20.0dip</dimen>
+    <dimen name="respond_to_review_action_button_text_max_width">140.0dip</dimen>
+    <dimen name="respond_to_review_second_button_begin_guideline">190.0dip</dimen>
+    <dimen name="retry_media_upload_adapter_item_thumbnail_size">76.0dip</dimen>
+    <dimen name="review_filter_chip_stroke_width">1.0dip</dimen>
+    <dimen name="review_pager_arrow_height">78.0dip</dimen>
+    <dimen name="review_panel_icon_height">17.0dip</dimen>
+    <dimen name="rewards_default_gap_size_2x">8.0dip</dimen>
+    <dimen name="rewards_default_gap_size_3x">12.0dip</dimen>
+    <item type="dimen" name="right_button_bottom_left_radius_corner">@dimen/sem_border_radius_small</item>
+    <dimen name="right_button_bottom_right_radius_corner">0.0dip</dimen>
+    <dimen name="scheduling_availability_button_margin">-4.0dip</dimen>
+    <dimen name="scheduling_availability_header_height">300.0dip</dimen>
+    <dimen name="scheduling_conversation_header_max_height">450.0dip</dimen>
+    <dimen name="scroll_photo_size">115.0dip</dimen>
+    <dimen name="scroll_photo_space">8.0dip</dimen>
+    <dimen name="search_action_shimmer_height">40.0dip</dimen>
+    <dimen name="search_bar_animation_offset">68.0dip</dimen>
+    <dimen name="search_bar_height">48.0dip</dimen>
+    <dimen name="search_bar_with_progress_bar_height">52.0dip</dimen>
+    <dimen name="search_box_background_padding">8.0dip</dimen>
+    <dimen name="search_drawable_padding">16.0dip</dimen>
+    <dimen name="search_icon_size">56.0dip</dimen>
+    <dimen name="search_photo_size">72.0dip</dimen>
+    <dimen name="search_right_drawable_padding">14.0dip</dimen>
+    <dimen name="search_tag_button_height">40.0dip</dimen>
+    <dimen name="search_tags_detailed_panel_height">57.0dip</dimen>
+    <dimen name="search_tags_placeholder_height">72.0dip</dimen>
+    <dimen name="see_more_button_padding">17.0dip</dimen>
+    <dimen name="segmented_search_view_all_text_size">15.0sp</dimen>
+    <item type="dimen" name="sem_border_radius_full">@dimen/ref_border_radius_25000x</item>
+    <item type="dimen" name="sem_border_radius_sheet">@dimen/ref_border_radius_800x</item>
+    <item type="dimen" name="sem_border_radius_small">@dimen/ref_border_radius_100x</item>
+    <item type="dimen" name="sem_border_radius_xlarge">@dimen/ref_border_radius_400x</item>
+    <item type="dimen" name="sem_border_radius_xxlarge">@dimen/ref_border_radius_500x</item>
+    <item type="dimen" name="sem_border_radius_xxxlarge">@dimen/ref_border_radius_600x</item>
+    <item type="dimen" name="sem_border_width_large">@dimen/ref_border_width_400x</item>
+    <item type="dimen" name="sem_border_width_medium">@dimen/ref_border_width_200x</item>
+    <item type="dimen" name="sem_border_width_small">@dimen/ref_border_width_100x</item>
+    <item type="dimen" name="sem_font_size_body_large">@dimen/ref_font_size_400</item>
+    <item type="dimen" name="sem_font_size_body_medium">@dimen/ref_font_size_300</item>
+    <item type="dimen" name="sem_font_size_body_scale">@dimen/ref_font_size_300</item>
+    <item type="dimen" name="sem_font_size_body_small">@dimen/ref_font_size_200</item>
+    <item type="dimen" name="sem_font_size_heading_hero">@dimen/ref_font_size_700</item>
+    <item type="dimen" name="sem_font_size_heading_page">@dimen/ref_font_size_700</item>
+    <item type="dimen" name="sem_font_size_heading_section">@dimen/ref_font_size_500</item>
+    <item type="dimen" name="sem_font_size_heading_subsection">@dimen/ref_font_size_400</item>
+    <item type="dimen" name="sem_font_size_headline_medium">@dimen/ref_font_size_500</item>
+    <item type="dimen" name="sem_font_size_headline_small">@dimen/ref_font_size_400</item>
+    <item type="dimen" name="sem_font_size_label_brand_medium">@dimen/ref_font_size_300</item>
+    <item type="dimen" name="sem_font_size_label_brand_small">@dimen/ref_font_size_200</item>
+    <item type="dimen" name="sem_font_size_label_large">@dimen/ref_font_size_400</item>
+    <item type="dimen" name="sem_font_size_label_medium">@dimen/ref_font_size_300</item>
+    <item type="dimen" name="sem_font_size_label_small">@dimen/ref_font_size_200</item>
+    <item type="dimen" name="sem_font_size_label_xlarge">@dimen/ref_font_size_400</item>
+    <item type="dimen" name="sem_font_size_label_xsmall">@dimen/ref_font_size_100</item>
+    <item type="dimen" name="sem_font_size_name_small">@dimen/ref_font_size_400</item>
+    <item type="dimen" name="sem_font_size_tag_large">@dimen/ref_font_size_300</item>
+    <item type="dimen" name="sem_font_size_tag_medium">@dimen/ref_font_size_200</item>
+    <item type="dimen" name="sem_font_size_tag_small">@dimen/ref_font_size_100</item>
+    <item type="dimen" name="sem_font_size_title_medium">@dimen/ref_font_size_300</item>
+    <item type="dimen" name="sem_font_size_title_xlarge">@dimen/ref_font_size_600</item>
+    <item type="dimen" name="sem_line_height_body_large">@dimen/ref_line_height_400</item>
+    <item type="dimen" name="sem_line_height_body_medium">@dimen/ref_line_height_300</item>
+    <item type="dimen" name="sem_line_height_body_scale">@dimen/ref_line_height_300</item>
+    <item type="dimen" name="sem_line_height_body_small">@dimen/ref_line_height_200</item>
+    <item type="dimen" name="sem_line_height_heading_hero">@dimen/ref_line_height_700</item>
+    <item type="dimen" name="sem_line_height_heading_page">@dimen/ref_line_height_700</item>
+    <item type="dimen" name="sem_line_height_heading_section">@dimen/ref_line_height_500</item>
+    <item type="dimen" name="sem_line_height_heading_subsection">@dimen/ref_line_height_400</item>
+    <item type="dimen" name="sem_line_height_headline_medium">@dimen/ref_line_height_500</item>
+    <item type="dimen" name="sem_line_height_headline_small">@dimen/ref_line_height_400</item>
+    <item type="dimen" name="sem_line_height_label_brand_medium">@dimen/ref_line_height_300</item>
+    <item type="dimen" name="sem_line_height_label_brand_small">@dimen/ref_line_height_200</item>
+    <item type="dimen" name="sem_line_height_label_large">@dimen/ref_line_height_400</item>
+    <item type="dimen" name="sem_line_height_label_medium">@dimen/ref_line_height_300</item>
+    <item type="dimen" name="sem_line_height_label_small">@dimen/ref_line_height_200</item>
+    <item type="dimen" name="sem_line_height_label_xlarge">@dimen/ref_line_height_400</item>
+    <item type="dimen" name="sem_line_height_label_xsmall">@dimen/ref_line_height_100</item>
+    <item type="dimen" name="sem_line_height_name_small">@dimen/ref_line_height_400</item>
+    <item type="dimen" name="sem_line_height_tag_large">@dimen/ref_line_height_300</item>
+    <item type="dimen" name="sem_line_height_tag_medium">@dimen/ref_line_height_200</item>
+    <item type="dimen" name="sem_line_height_tag_small">@dimen/ref_line_height_100</item>
+    <item type="dimen" name="sem_line_height_title_medium">@dimen/ref_line_height_300</item>
+    <item type="dimen" name="sem_line_height_title_xlarge">@dimen/ref_line_height_600</item>
+    <item type="dimen" name="sem_sizing_caret_height">@dimen/ref_sizing_300x</item>
+    <item type="dimen" name="sem_sizing_caret_width">@dimen/ref_sizing_450x</item>
+    <item type="dimen" name="sem_sizing_counter_xsmall">@dimen/ref_sizing_400x</item>
+    <item type="dimen" name="sem_sizing_graphic_1000x">@dimen/ref_sizing_1000x</item>
+    <item type="dimen" name="sem_sizing_graphic_100x">@dimen/ref_sizing_100x</item>
+    <item type="dimen" name="sem_sizing_graphic_1400x">@dimen/ref_sizing_1400x</item>
+    <item type="dimen" name="sem_sizing_graphic_200x">@dimen/ref_sizing_200x</item>
+    <item type="dimen" name="sem_sizing_graphic_300x">@dimen/ref_sizing_300x</item>
+    <item type="dimen" name="sem_sizing_graphic_400x">@dimen/ref_sizing_400x</item>
+    <item type="dimen" name="sem_sizing_graphic_500x">@dimen/ref_sizing_500x</item>
+    <item type="dimen" name="sem_sizing_graphic_800x">@dimen/ref_sizing_800x</item>
+    <item type="dimen" name="sem_sizing_icon_large">@dimen/ref_sizing_1000x</item>
+    <item type="dimen" name="sem_sizing_icon_medium">@dimen/ref_sizing_600x</item>
+    <item type="dimen" name="sem_sizing_icon_small">@dimen/ref_sizing_400x</item>
+    <item type="dimen" name="sem_sizing_item_default">@dimen/ref_sizing_1000x</item>
+    <item type="dimen" name="sem_sizing_loader_large">@dimen/ref_sizing_1000x</item>
+    <item type="dimen" name="sem_sizing_loader_medium">@dimen/ref_sizing_600x</item>
+    <item type="dimen" name="sem_sizing_loader_small">@dimen/ref_sizing_400x</item>
+    <item type="dimen" name="sem_sizing_loader_xlarge">@dimen/ref_sizing_1600x</item>
+    <item type="dimen" name="sem_sizing_null">@dimen/ref_sizing_0x</item>
+    <item type="dimen" name="sem_sizing_popover_medium">@dimen/ref_sizing_6400x</item>
+    <item type="dimen" name="sem_sizing_side_small">@dimen/ref_sizing_1800x</item>
+    <item type="dimen" name="sem_sizing_thumbnail_large">@dimen/ref_sizing_1600x</item>
+    <item type="dimen" name="sem_sizing_thumbnail_medium">@dimen/ref_sizing_1000x</item>
+    <item type="dimen" name="sem_sizing_thumbnail_small">@dimen/ref_sizing_600x</item>
+    <item type="dimen" name="sem_sizing_thumbnail_xlarge">@dimen/ref_sizing_2000x</item>
+    <item type="dimen" name="sem_spacing_gap_1000x">@dimen/ref_spacing_1000x</item>
+    <item type="dimen" name="sem_spacing_gap_100x">@dimen/ref_spacing_100x</item>
+    <item type="dimen" name="sem_spacing_gap_200x">@dimen/ref_spacing_200x</item>
+    <item type="dimen" name="sem_spacing_gap_300x">@dimen/ref_spacing_300x</item>
+    <item type="dimen" name="sem_spacing_gap_400x">@dimen/ref_spacing_400x</item>
+    <item type="dimen" name="sem_spacing_gap_500x">@dimen/ref_spacing_500x</item>
+    <item type="dimen" name="sem_spacing_gap_50x">@dimen/ref_spacing_50x</item>
+    <item type="dimen" name="sem_spacing_gap_600x">@dimen/ref_spacing_600x</item>
+    <item type="dimen" name="sem_spacing_padding_0x">@dimen/ref_spacing_0x</item>
+    <item type="dimen" name="sem_spacing_padding_100x">@dimen/ref_spacing_100x</item>
+    <item type="dimen" name="sem_spacing_padding_1200x">@dimen/ref_spacing_1200x</item>
+    <item type="dimen" name="sem_spacing_padding_150x">@dimen/ref_spacing_150x</item>
+    <item type="dimen" name="sem_spacing_padding_1600x">@dimen/ref_spacing_1600x</item>
+    <item type="dimen" name="sem_spacing_padding_200x">@dimen/ref_spacing_200x</item>
+    <item type="dimen" name="sem_spacing_padding_300x">@dimen/ref_spacing_300x</item>
+    <item type="dimen" name="sem_spacing_padding_350x">@dimen/ref_spacing_350x</item>
+    <item type="dimen" name="sem_spacing_padding_400x">@dimen/ref_spacing_400x</item>
+    <item type="dimen" name="sem_spacing_padding_500x">@dimen/ref_spacing_500x</item>
+    <item type="dimen" name="sem_spacing_padding_50x">@dimen/ref_spacing_50x</item>
+    <item type="dimen" name="sem_spacing_padding_xlarge">@dimen/sem_spacing_padding_1200x</item>
+    <item type="dimen" name="sem_spacing_target_small">@dimen/ref_spacing_200x</item>
+    <item type="dimen" name="sem_spacing_target_standard">@dimen/ref_spacing_100x</item>
+    <dimen name="send_button_size">44.0dip</dimen>
+    <dimen name="separator_line_width">1.0dip</dimen>
+    <dimen name="serp_error_component_image_height">230.0dip</dimen>
+    <dimen name="serp_error_component_image_width">312.0dip</dimen>
+    <dimen name="serpia_business_passport_medium_photo_size">72.0dip</dimen>
+    <dimen name="shadow_radius">14.0dip</dimen>
+    <dimen name="shimmer_carousel_header_width">148.0dip</dimen>
+    <dimen name="shimmer_carousel_subtitle_width">96.0dip</dimen>
+    <dimen name="shimmer_carousel_title_width">160.0dip</dimen>
+    <dimen name="shimmer_categories_hour_update_width">170.0dip</dimen>
+    <dimen name="shimmer_categories_hours_width">130.0dip</dimen>
+    <dimen name="shimmer_margin_top">4.0dip</dimen>
+    <dimen name="shimmer_menu_header_text_width">52.0dip</dimen>
+    <dimen name="shimmer_popular_dish_stats_width">140.0dip</dimen>
+    <dimen name="shimmer_popular_dishes_title_width">120.0dip</dimen>
+    <dimen name="shimmer_recommend_text_width">270.0dip</dimen>
+    <dimen name="shimmer_survey_questions_answer_width">80.0dip</dimen>
+    <dimen name="shimmer_survey_questions_question_width">200.0dip</dimen>
+    <dimen name="shimmer_text_view_height">18.0dip</dimen>
+    <dimen name="shimmering_passport_address_width">164.0dip</dimen>
+    <dimen name="shimmering_passport_image_size">44.0dip</dimen>
+    <dimen name="shortcut_background_size">44.0dip</dimen>
+    <dimen name="shortcut_icon_size">24.0dip</dimen>
+    <dimen name="sign_border">10.0dip</dimen>
+    <dimen name="sign_padding_horizontal">24.0dip</dimen>
+    <dimen name="sign_padding_vertical">6.0dip</dimen>
+    <dimen name="sign_up_button_padding">16.0dip</dimen>
+    <dimen name="sign_width">300.0dip</dimen>
+    <item type="dimen" name="single_photo_collection_carousel_half_dimen">@dimen/featured_collection_carousel_small_photo_dimen</item>
+    <item type="dimen" name="single_photo_collection_carousel_photo_height">@dimen/featured_collection_carousel_large_photo_height</item>
+    <item type="dimen" name="single_photo_collection_carousel_photo_width">@dimen/featured_collection_carousel_large_photo_height</item>
+    <dimen name="single_photo_height">200.0dip</dimen>
+    <dimen name="sliding_pane_detail_pane_width">300.0dip</dimen>
+    <dimen name="small_gap_minus_one">4.0dip</dimen>
+    <dimen name="small_photo_size">34.0dip</dimen>
+    <dimen name="span_of_photos_photo_size">100.0dip</dimen>
+    <dimen name="sponsored_ads_search_map_info_icon_margin">2.0dip</dimen>
+    <dimen name="sponsored_ads_search_map_info_icon_size">12.0dip</dimen>
+    <dimen name="standard_button_height">44.0dip</dimen>
+    <dimen name="starburst_height">250.0dip</dimen>
+    <dimen name="starburst_width">250.0dip</dimen>
+    <dimen name="status_text_size">12.0sp</dimen>
+    <item type="dimen" name="std_compound_drawable_offset">@dimen/sem_spacing_gap_100x</item>
+    <dimen name="survey_completion_cta_button_top_margin">80.0dip</dimen>
+    <dimen name="survey_modal_bottom_padding">40.0dip</dimen>
+    <dimen name="survey_modal_top_padding">52.0dip</dimen>
+    <dimen name="survey_questions_answers_corner_radius">4.0dip</dimen>
+    <dimen name="survey_questions_bottom_sheet_min_height">356.0dip</dimen>
+    <dimen name="tab_bar_height">48.0dip</dimen>
+    <dimen name="tab_divider">3.0dip</dimen>
+    <dimen name="tab_layout_content_start">36.0dip</dimen>
+    <dimen name="talk_location_button_padding">8.0dip</dimen>
+    <dimen name="talk_read_more_button_height">44.0dip</dimen>
+    <dimen name="text_margin_vertical">24.0dip</dimen>
+    <dimen name="text_size_16">16.0sp</dimen>
+    <dimen name="text_size_22">22.0sp</dimen>
+    <dimen name="text_size_24">24.0sp</dimen>
+    <dimen name="thin_line_width">0.5dip</dimen>
+    <dimen name="thumbnail_icon_size">30.0dip</dimen>
+    <dimen name="thumbnail_photo_size">40.0dip</dimen>
+    <item type="dimen" name="tile_margin">@dimen/legacy_cookbook_size_4</item>
+    <dimen name="tip_percent_button_width">55.0dip</dimen>
+    <dimen name="title_padding_offset">-4.0dip</dimen>
+    <dimen name="title_padding_top">35.0dip</dimen>
+    <dimen name="title_top_padding">52.0dip</dimen>
+    <dimen name="toolbar_elevation">3.0dip</dimen>
+    <dimen name="tooltip_corner_radius">2.0dip</dimen>
+    <dimen name="top_business_header_details_placeholder_size">110.0dip</dimen>
+    <dimen name="top_photo_carousel_gradient_height">100.0dip</dimen>
+    <dimen name="top_photo_carousel_header_height">260.0dip</dimen>
+    <dimen name="top_shadow_height">12.0dip</dimen>
+    <dimen name="tv_banner_desc_margin">3.0dip</dimen>
+    <dimen name="two_level_button_padding">4.0dip</dimen>
+    <dimen name="user_impact_detail_empty_state_top_bottom_padding">56.0dip</dimen>
+    <dimen name="user_impact_detail_empty_state_width">200.0dip</dimen>
+    <dimen name="user_impact_empty_state_vertical_padding">24.0dip</dimen>
+    <dimen name="user_info_elevation">18.0dip</dimen>
+    <dimen name="verified_license_detail_elevation">10.0dip</dimen>
+    <dimen name="video_trimmer_timeline_height">128.0dip</dimen>
+    <dimen name="visits_survey_modal_height">368.0dip</dimen>
+    <dimen name="waitlist_notify_me_picker_width">100.0dip</dimen>
+    <dimen name="waitlist_party_size_picker_width">100.0dip</dimen>
+    <dimen name="waitlist_predicted_wait_times_chart_height">110.0dip</dimen>
+    <dimen name="war_first_review_divider_height">1.0dip</dimen>
+    <dimen name="war_user_photo_success_image_size">200.0dip</dimen>
+    <dimen name="warningInddims">40.0dip</dimen>
+    <dimen name="weekly_recommendation_item_height">200.0dip</dimen>
+    <dimen name="weekly_recommendation_item_size">156.0dip</dimen>
+    <dimen name="weekly_recommendation_rank_badge_size">37.0dip</dimen>
+    <dimen name="width_0">0.0dip</dimen>
+    <dimen name="xx_large_photo_size">148.0dip</dimen>
+    <dimen name="yelp_loading_footer_height">55.0dip</dimen>
+    <dimen name="ynra_biz_thumbnail_size">48.0dip</dimen>
+    <dimen name="ynra_card_corner_radius">2.0dip</dimen>
+    <dimen name="ynra_card_elevation">2.0dip</dimen>
+    <dimen name="zero_dp">0.0dip</dimen>
+</resources>

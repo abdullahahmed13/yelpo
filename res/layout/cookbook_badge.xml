@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:textAppearance="@style/LegacyBody3_Text_Bold" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/legacy_cookbook_size_4" android:layout_marginRight="@dimen/legacy_cookbook_size_4" android:includeFontPadding="false" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toRightOf="@id/icon_left" app:layout_constraintRight_toLeftOf="@id/icon_right" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginLeft="0.0dip" app:layout_goneMarginRight="0.0dip" />
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/icon_left" android:visibility="gone" android:layout_width="@dimen/com_badge_sizing_icon" android:layout_height="@dimen/com_badge_sizing_icon" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/icon_right" android:visibility="gone" android:layout_width="@dimen/com_badge_sizing_icon" android:layout_height="@dimen/com_badge_sizing_icon" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</merge>

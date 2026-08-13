@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:color="@color/red_dark_interface" app:biz_onboard_state_error="true" />
+    <item android:state_focused="true" android:color="@color/blue_regular_interface" />
+    <item android:color="@color/gray_regular_interface" />
+</selector>

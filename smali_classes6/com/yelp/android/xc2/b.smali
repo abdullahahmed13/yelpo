@@ -1,0 +1,179 @@
+.class public final Lcom/yelp/android/xc2/b;
+.super Lorg/intellij/markdown/parser/markerblocks/a;
+.source "BlockQuoteMarkerBlock.kt"
+
+
+# virtual methods
+.method public final a(Lcom/yelp/android/uc2/c$a;)Z
+    .locals 1
+
+    .line 1
+    iget p1, p1, Lcom/yelp/android/uc2/c$a;->b:I
+
+    .line 2
+    .line 3
+    const/4 v0, -0x1
+
+    .line 4
+    if-ne p1, v0, :cond_0
+
+    .line 5
+    .line 6
+    const/4 p1, 0x1
+
+    .line 7
+    return p1
+
+    .line 8
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 9
+    return p1
+.end method
+
+.method public final f()Z
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    return v0
+.end method
+
+.method public final g(Lcom/yelp/android/uc2/c$a;)I
+    .locals 0
+
+    .line 1
+    invoke-virtual {p1}, Lcom/yelp/android/uc2/c$a;->c()Ljava/lang/Integer;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    if-eqz p1, :cond_0
+
+    .line 6
+    .line 7
+    invoke-virtual {p1}, Ljava/lang/Integer;->intValue()I
+
+    .line 8
+    .line 9
+    .line 10
+    move-result p1
+
+    .line 11
+    return p1
+
+    .line 12
+    :cond_0
+    const/4 p1, -0x1
+
+    .line 13
+    return p1
+.end method
+
+.method public final h(Lcom/yelp/android/uc2/c$a;Lcom/yelp/android/vc2/c;)Lorg/intellij/markdown/parser/markerblocks/MarkerBlock$a;
+    .locals 1
+
+    .line 1
+    const-string v0, "currentConstraints"
+
+    .line 2
+    .line 3
+    invoke-static {p2, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    iget p2, p1, Lcom/yelp/android/uc2/c$a;->b:I
+
+    .line 7
+    .line 8
+    const/4 v0, -0x1
+
+    .line 9
+    if-ne p2, v0, :cond_1
+
+    .line 10
+    .line 11
+    iget-object p2, p0, Lorg/intellij/markdown/parser/markerblocks/a;->a:Lcom/yelp/android/vc2/c;
+
+    .line 12
+    .line 13
+    invoke-static {p1, p2}, Lcom/yelp/android/vc2/d;->a(Lcom/yelp/android/uc2/c$a;Lcom/yelp/android/vc2/c;)Lcom/yelp/android/vc2/c;
+
+    .line 14
+    .line 15
+    .line 16
+    move-result-object p1
+
+    .line 17
+    invoke-static {p1, p2}, Lcom/yelp/android/vc2/d;->c(Lcom/yelp/android/vc2/c;Lcom/yelp/android/vc2/c;)Z
+
+    .line 18
+    .line 19
+    .line 20
+    move-result p1
+
+    .line 21
+    if-nez p1, :cond_0
+
+    .line 22
+    .line 23
+    sget-object p1, Lorg/intellij/markdown/parser/markerblocks/MarkerBlock$a;->f:Lorg/intellij/markdown/parser/markerblocks/MarkerBlock$a;
+
+    .line 24
+    .line 25
+    return-object p1
+
+    .line 26
+    :cond_0
+    sget-object p1, Lorg/intellij/markdown/parser/markerblocks/MarkerBlock$a;->d:Lorg/intellij/markdown/parser/markerblocks/MarkerBlock$a;
+
+    .line 27
+    .line 28
+    return-object p1
+
+    .line 29
+    :cond_1
+    new-instance p1, Lorg/intellij/markdown/MarkdownParsingException;
+
+    .line 30
+    .line 31
+    const-string p2, ""
+
+    .line 32
+    .line 33
+    invoke-direct {p1, p2}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    throw p1
+.end method
+
+.method public final i()Lorg/intellij/markdown/parser/markerblocks/MarkerBlock$ClosingAction;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lorg/intellij/markdown/parser/markerblocks/MarkerBlock$ClosingAction;->DONE:Lorg/intellij/markdown/parser/markerblocks/MarkerBlock$ClosingAction;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public final j()Lcom/yelp/android/lc2/a;
+    .locals 1
+
+    .line 1
+    sget-object v0, Lcom/yelp/android/lc2/c;->e:Lcom/yelp/android/lc2/b;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

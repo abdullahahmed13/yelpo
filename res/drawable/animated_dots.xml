@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:id="@id/animated_dots" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="250" android:drawable="@drawable/animated_dots_frame_1" />
+    <item android:duration="250" android:drawable="@drawable/animated_dots_frame_2" />
+    <item android:duration="250" android:drawable="@drawable/animated_dots_frame_3" />
+</animation-list>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookIcon android:id="@id/icon" android:layout_width="@dimen/legacy_cookbook_size_32" android:layout_height="@dimen/legacy_cookbook_size_32" android:layout_marginTop="@dimen/legacy_cookbook_size_16" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.Icon.Secondary" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/header" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_12" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/icon" app:layout_constraintTop_toTopOf="@id/icon" style="@style/Cookbook.TextView.Body2_Bold" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/description" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legacy_cookbook_size_16" android:minHeight="@dimen/ref_sizing_1200x" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="@id/header" app:layout_constraintTop_toBottomOf="@id/header" style="@style/Cookbook.TextView.Body2_Regular" />
+</androidx.constraintlayout.widget.ConstraintLayout>

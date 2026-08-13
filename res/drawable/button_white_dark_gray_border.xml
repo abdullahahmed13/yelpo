@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_selected="true">
+        <shape>
+            <corners android:radius="@dimen/sem_border_radius_small" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_regular_interface" android:angle="@integer/gradient_start_bottom" />
+            <stroke android:width="@dimen/border" android:color="@color/black_regular_interface" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape>
+            <corners android:radius="@dimen/sem_border_radius_small" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_regular_interface" android:angle="@integer/gradient_start_bottom" />
+            <stroke android:width="@dimen/border" android:color="@color/black_regular_interface" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners android:radius="@dimen/sem_border_radius_small" />
+            <gradient android:startColor="@color/gray_extra_light_interface" android:endColor="@color/white_interface" android:angle="@integer/gradient_start_bottom" />
+            <stroke android:width="@dimen/border" android:color="@color/black_regular_interface" />
+        </shape>
+    </item>
+</selector>

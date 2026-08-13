@@ -1,0 +1,142 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.image",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "ImageV3-scale-aspect-fill",
+                            "ImageV3-scale-aspect-fit",
+                            "ImageV3-scale-to-fill",
+                            "ImageV3-circular",
+                            "ImageV3-gradient-bottom",
+                            "ImageV3-gradient-top",
+                            "ImageV3-gradient-top-and-bottom",
+                            "ImageV3-max-100-width",
+                            "ImageV3-max-100-height",
+                            "ImageV2-scale-aspect-fill",
+                            "ImageV2-scale-aspect-fit",
+                            "ImageV2-scale-to-fill",
+                            "ImageV2-circular",
+                            "ImageV2-gradient-bottom",
+                            "ImageV2-gradient-top",
+                            "ImageV2-gradient-top-and-bottom"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV3-scale-aspect-fill",
+                    "type": "chaos.experimental.image.v3",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 150, \"height\": 100}, \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV3-scale-aspect-fit",
+                    "type": "chaos.experimental.image.v3",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fit\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 150, \"height\": 100}, \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV3-scale-to-fill",
+                    "type": "chaos.experimental.image.v3",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-to-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV3-circular",
+                    "type": "chaos.experimental.image.v3",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"circular\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV3-gradient-bottom",
+                    "type": "chaos.experimental.image.v3",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"gradientStyle\": \"bottom\", \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV3-gradient-top",
+                    "type": "chaos.experimental.image.v3",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"gradientStyle\": \"top\", \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV3-gradient-top-and-bottom",
+                    "type": "chaos.experimental.image.v3",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"gradientStyle\": \"top-and-bottom\", \"altText\": \"Profile Picture\", \"cacheKey\": \"ImageV3-gradient-top-and-bottom\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV3-max-100-width",
+                    "type": "chaos.experimental.image.v3",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"maxDimensions\": {\"width\": 100}, \"gradientStyle\": \"top-and-bottom\", \"altText\": \"Profile Picture\", \"cacheKey\": \"ImageV3-gradient-top-and-bottom\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV3-max-100-height",
+                    "type": "chaos.experimental.image.v3",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"maxDimensions\": {\"height\": 100}, \"gradientStyle\": \"top-and-bottom\", \"altText\": \"Profile Picture\", \"cacheKey\": \"ImageV3-gradient-top-and-bottom\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV2-scale-aspect-fill",
+                    "type": "chaos.experimental.image.v2",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 150, \"height\": 100}, \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV2-scale-aspect-fit",
+                    "type": "chaos.experimental.image.v2",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fit\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 150, \"height\": 100}, \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV2-scale-to-fill",
+                    "type": "chaos.experimental.image.v2",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-to-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV2-circular",
+                    "type": "chaos.experimental.image.v2",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"circular\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV2-gradient-bottom",
+                    "type": "chaos.experimental.image.v2",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"gradientStyle\": \"bottom\", \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV2-gradient-top",
+                    "type": "chaos.experimental.image.v2",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"gradientStyle\": \"top\", \"altText\": \"Profile Picture\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ImageV2-gradient-top-and-bottom",
+                    "type": "chaos.experimental.image.v2",
+                    "parameters": "{\"data\": {\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"contentMode\": \"scale-aspect-fill\", \"borderStyle\": \"standard\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"gradientStyle\": \"top-and-bottom\", \"altText\": \"Profile Picture\", \"cacheKey\": \"ImageV2-gradient-top-and-bottom\"}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.image",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

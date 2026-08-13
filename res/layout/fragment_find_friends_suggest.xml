@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/find_friends_in_contacts" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/find_in_your_contacts" android:drawableLeft="@null" yelp:layout_constraintLeft_toLeftOf="parent" yelp:layout_constraintRight_toRightOf="parent" yelp:layout_constraintTop_toTopOf="parent" style="@style/Sublist.FullBleed.SpannedTextView" />
+    <TextView android:textAppearance="@style/CaptionGreyText" android:gravity="center" android:id="@id/find_friends_dont_worry" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_300x" android:text="@string/find_friends_dont_worry" yelp:layout_constraintLeft_toLeftOf="parent" yelp:layout_constraintRight_toRightOf="parent" yelp:layout_constraintTop_toBottomOf="@id/find_friends_in_contacts" />
+</androidx.constraintlayout.widget.ConstraintLayout>

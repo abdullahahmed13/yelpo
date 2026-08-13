@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.shared.featurelib.unifiedvideoplayer.controls.ContentDetailController android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/play_button" android:layout_width="@dimen/ref_sizing_1000x" android:layout_height="@dimen/ref_sizing_1000x" android:src="@drawable/video_play_v2_40x40" android:contentDescription="@string/play" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/ref_color_white_100" />
+</com.yelp.android.shared.featurelib.unifiedvideoplayer.controls.ContentDetailController>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/user_profile_image" android:layout_width="@dimen/legacy_cookbook_size_40" android:layout_height="@dimen/legacy_cookbook_size_40" android:src="@drawable/default_user_avatar_40x40_v2" android:scaleType="fitXY" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:shapeAppearanceOverlay="@style/Cookbook.Shapes.Circle" />
+    <com.yelp.android.cookbook.CookbookTextView android:ellipsize="end" android:id="@id/user_is_in" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginStart="@dimen/legacy_cookbook_size_12" app:layout_constraintBottom_toBottomOf="@id/user_profile_image" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/user_profile_image" app:layout_constraintTop_toTopOf="@id/user_profile_image" style="@style/Cookbook.TextView.Body1_Regular" />
+</com.yelp.android.cookbook.CookbookConstraintLayout>

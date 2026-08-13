@@ -1,0 +1,137 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.dynamic-component",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "mock-uuid-2"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [
+                        "mock-uuid-3"
+                    ],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.dynamic-component.v1",
+                    "parameters": "{\"staticComponentType\": \"chaos.experimental.button.v1\", \"parametersExpressionId\": \"mock-uuid-4\"}"
+                }
+            ],
+            "expressionsJson": [
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.experimental.map.v1",
+                    "parameters": "{\"keyToExpressionId\": {\"data\": \"mock-uuid-5\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.experimental.map.v1",
+                    "parameters": "{\"keyToExpressionId\": {\"text\": \"mock-uuid-6\", \"type\": \"mock-uuid-7\", \"onClick\": \"mock-uuid-8\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$client.chaos.properties.ephemeral.mock_counter_property\", \"type\": \"integer\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"primary\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-8",
+                    "type": "chaos.experimental.array.v1",
+                    "parameters": "{\"elementExpressionIds\": [\"mock-uuid-9\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-9",
+                    "type": "chaos.experimental.map.v1",
+                    "parameters": "{\"keyToExpressionId\": {\"action_type\": \"mock-uuid-10\", \"parameters\": \"mock-uuid-11\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-10",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"chaos.experimental.set-property-value.v2\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-11",
+                    "type": "chaos.experimental.json-string-format.v1",
+                    "parameters": "{\"expressionId\": \"mock-uuid-12\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-12",
+                    "type": "chaos.experimental.map.v1",
+                    "parameters": "{\"keyToExpressionId\": {\"property\": \"mock-uuid-13\", \"value\": \"mock-uuid-14\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-13",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"map\", \"data\": \"{\\\"name\\\": {\\\"dataType\\\": \\\"string\\\", \\\"data\\\": \\\"$client.chaos.properties.ephemeral.mock_counter_property\\\"}, \\\"type\\\": {\\\"dataType\\\": \\\"string\\\", \\\"data\\\": \\\"integer\\\"}}\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-14",
+                    "type": "chaos.experimental.map.v1",
+                    "parameters": "{\"keyToExpressionId\": {\"dataType\": \"mock-uuid-15\", \"data\": \"mock-uuid-16\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-15",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"string\", \"data\": \"integer\"}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-16",
+                    "type": "chaos.experimental.operation.v2",
+                    "parameters": "{\"operation\": \"plus\", \"argumentIds\": [\"mock-uuid-17\", \"mock-uuid-18\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-17",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$client.chaos.properties.ephemeral.mock_counter_property\", \"type\": \"integer\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-18",
+                    "type": "chaos.experimental.data.v2",
+                    "parameters": "{\"dataType\": \"integer\", \"data\": \"1\"}"
+                }
+            ],
+            "actionsJson": [
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.experimental.set-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$client.chaos.properties.ephemeral.mock_counter_property\", \"type\": \"integer\"}, \"value\": {\"dataType\": \"integer\", \"data\": \"0\"}}"
+                }
+            ],
+            "initialViewId": "common.public.internal.mocks.chaos.component.dynamic-component",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

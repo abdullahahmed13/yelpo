@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/sem_color_bg_default" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/gray_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+    <include layout="@layout/panel_activity_feed_user_profile_header" />
+    <TextView android:textAppearance="@style/BodyText" android:id="@id/feed_description" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/FeedItemBorder">
+        <include layout="@layout/panel_activity_feed_business_fullcontent_segment" />
+        <include layout="@layout/panel_activity_feed_review_segment" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:baselineAligned="false">
+        <com.yelp.android.cookbook.CookbookPill android:id="@id/useful_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" yelp:pillLeftIcon="@drawable/useful_v2_16x16" yelp:pillShape="square" yelp:pillText="@string/useful_vote" />
+        <Space android:layout_width="@dimen/sem_spacing_gap_200x" android:layout_height="fill_parent" />
+        <com.yelp.android.cookbook.CookbookPill android:id="@id/funny_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" yelp:pillLeftIcon="@drawable/funny_v2_16x16" yelp:pillShape="square" yelp:pillText="@string/funny_vote" />
+        <Space android:layout_width="@dimen/sem_spacing_gap_200x" android:layout_height="fill_parent" />
+        <com.yelp.android.cookbook.CookbookPill android:id="@id/cool_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" yelp:pillLeftIcon="@drawable/cool_v2_16x16" yelp:pillShape="square" yelp:pillText="@string/cool_vote" />
+    </LinearLayout>
+    <View android:background="@color/gray_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginTop="@dimen/sem_spacing_padding_200x" />
+</LinearLayout>

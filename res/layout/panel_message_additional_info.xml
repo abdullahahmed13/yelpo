@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.textfield.TextInputLayout android:id="@id/additional_info_field" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.textfield.TextInputEditText android:textSize="14.0sp" android:id="@id/value" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+</com.google.android.material.textfield.TextInputLayout>

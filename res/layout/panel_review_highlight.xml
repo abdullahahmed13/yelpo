@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_400x" android:layout_marginRight="@dimen/sem_spacing_padding_400x"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.ui.widgets.SpannableRelativeLayout android:id="@id/review_highlight_panel" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/Wide.Sublist">
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/profile_image" android:layout_width="?passportUserPhotoSize" android:layout_height="?passportUserPhotoSize" android:layout_marginEnd="@dimen/default_image_gap_size" app:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+        <ImageView android:id="@id/arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_centerVertical="true" android:contentDescription="@null" android:layout_marginStart="@dimen/sem_spacing_padding_100x" android:layout_alignParentEnd="true" />
+        <TextView android:textAppearance="@style/BodyText" android:id="@id/review_highlight_contents" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignTop="@id/profile_image" android:layout_toStartOf="@id/arrow" android:layout_toEndOf="@id/profile_image" />
+        <TextView android:textAppearance="@style/CaptionBlackExtraLightText" android:id="@id/review_highlight_origin" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/review_highlight_contents" android:layout_toStartOf="@id/arrow" android:layout_toEndOf="@id/profile_image" />
+    </com.yelp.android.ui.widgets.SpannableRelativeLayout>
+    <View android:layout_gravity="bottom" android:id="@id/divider" android:background="@drawable/divider_line" android:layout_width="fill_parent" android:layout_height="@dimen/thin_line_width" />
+</FrameLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/legacy_cookbook_size_32" android:layout_width="fill_parent" android:layout_height="fill_parent" android:paddingStart="@dimen/legacy_cookbook_size_24" android:paddingEnd="@dimen/legacy_cookbook_size_24"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Cookbook.TextView.Body1_Display_Bold" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/body" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_12" style="@style/Cookbook.TextView.Body1_Regular" />
+</LinearLayout>

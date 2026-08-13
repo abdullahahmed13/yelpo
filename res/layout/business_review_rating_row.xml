@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/stars_text" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body3_Semibold" />
+    <ProgressBar android:id="@id/progress_bar" android:layout_width="0.0dip" android:layout_height="@dimen/legacy_cookbook_size_8" android:max="100" android:progress="0" android:indeterminate="false" android:indeterminateOnly="false" android:progressDrawable="@drawable/progressbar_thin_red_dark" android:layout_marginStart="@dimen/legacy_cookbook_size_8" app:layout_constraintBottom_toBottomOf="@id/stars_text" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/stars_text" app:layout_constraintTop_toTopOf="@id/stars_text" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:padding="@dimen/sem_spacing_padding_50x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="0.0dip" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/media_grid_ad" />
+    <include android:id="@id/gallery_media_item" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintDimensionRatio="1:1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" layout="@layout/single_media_item" />
+    <include android:id="@id/lower_gallery_media_item" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/sem_spacing_padding_100x" app:layout_constraintDimensionRatio="1:1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/gallery_media_item" layout="@layout/single_media_item" />
+    <com.yelp.android.ui.util.SquareRelativeLayout android:id="@id/add_media_cell_button" android:background="@drawable/button_add_media_cell" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintDimensionRatio="1:1" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="?android:buttonStyle">
+        <TextView android:textAppearance="@style/BodyBlackExtraLightText" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/add" android:includeFontPadding="false" android:drawablePadding="@dimen/sem_spacing_padding_200x" app:drawableTopCompat="@null" />
+    </com.yelp.android.ui.util.SquareRelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

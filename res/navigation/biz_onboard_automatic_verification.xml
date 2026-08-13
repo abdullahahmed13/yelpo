@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/verification" app:startDestination="@id/automaticVerification"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="@string/biz_onboard_verify_your_business" android:name="com.yelp.android.bizonboard.verification.ui.AutomaticVerificationFragment" android:id="@id/automaticVerification">
+        <argument android:name="businessId" app:argType="string" />
+        <argument android:name="businessName" app:argType="string" />
+        <argument android:name="claimId" app:argType="string" />
+        <argument android:name="email" app:argType="string" app:nullable="true" />
+    </fragment>
+</navigation>

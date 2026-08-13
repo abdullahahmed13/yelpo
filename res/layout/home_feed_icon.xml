@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookImageView android:id="@id/icon_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/yelp_guaranteed_18x18" android:importantForAccessibility="yes"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item app:item_viewed_state="true">
+        <shape android:shape="oval">
+            <stroke android:width="@dimen/business_story_carousel_item_border_thickness" android:color="@color/ref_color_gray_200" />
+            <solid android:color="@color/transparent" />
+            <size android:height="@dimen/business_story_carousel_item_border_size" android:width="@dimen/business_story_carousel_item_border_size" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <stroke android:width="@dimen/business_story_carousel_item_border_thickness" android:color="@color/ref_color_red_500" />
+            <solid android:color="@color/transparent" />
+            <size android:height="@dimen/business_story_carousel_item_border_size" android:width="@dimen/business_story_carousel_item_border_size" />
+        </shape>
+    </item>
+</selector>

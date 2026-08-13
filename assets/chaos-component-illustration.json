@@ -1,0 +1,37 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.illustration",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "IllustrationV1-basic"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "IllustrationV1-basic",
+                    "type": "chaos.experimental.illustration.v1",
+                    "parameters": "{\"data\": {\"name\": \"svg_illustrations_page_upgrades\", \"dimensions\": {\"width\": 300, \"height\": 300}, \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/yelp_design_cdn/4853c0f527bb/assets/img/svg_illustrations/page_upgrades_300x300_v2_drawable-mdpi.png\", \"altText\": \"some alt text\"}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.illustration",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

@@ -1,0 +1,479 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="a11y_items_in_the_cart">
+        <item quantity="other">%d items in the cart</item>
+        <item quantity="one">%d item in the cart</item>
+    </plurals>
+    <plurals name="add_guests">
+        <item quantity="other">Add up to %1$d Guests</item>
+        <item quantity="one">Add %1$d Guest</item>
+    </plurals>
+    <plurals name="answers_with_count">
+        <item quantity="other">%1$d answers</item>
+        <item quantity="one">%1$d answer</item>
+    </plurals>
+    <plurals name="attachment_count_label">
+        <item quantity="other">%d attachments</item>
+        <item quantity="one">%d attachment</item>
+    </plurals>
+    <plurals name="bidders">
+        <item quantity="other">%1$s and %2$d more</item>
+        <item quantity="one">%1$s</item>
+    </plurals>
+    <plurals name="biz_responded">
+        <item quantity="other">%1$s and %2$d more responded to your request</item>
+        <item quantity="one">%1$s responded to your request</item>
+    </plurals>
+    <plurals name="biz_reviewing_request">
+        <item quantity="other">&lt;b>%1$s&lt;/b> and a few others are reviewing your project details. Most businesses reply within 24 hours.</item>
+        <item quantity="one">&lt;b>%1$s&lt;/b> is reviewing your project details. Most businesses reply within 24 hours.</item>
+    </plurals>
+    <plurals name="bizes_are_reviewing">
+        <item quantity="other">%1$s and a few others are reviewing your project details.</item>
+        <item quantity="one">%1$s is reviewing your project details.</item>
+    </plurals>
+    <plurals name="brand_screen_location_count">
+        <item quantity="other">based on %1$s locations</item>
+        <item quantity="one">based on %1$s location</item>
+    </plurals>
+    <plurals name="brand_screen_review_count">
+        <item quantity="other">%1$s reviews</item>
+        <item quantity="one">%1$s review</item>
+    </plurals>
+    <plurals name="broadcasting_checkbox_label">
+        <item quantity="other">Also share with all other pros in this project</item>
+        <item quantity="zero">Save to my project details</item>
+        <item quantity="one">Save to my project details</item>
+    </plurals>
+    <plurals name="business_hours_closes_in">
+        <item quantity="other">Closes in %1$d min</item>
+        <item quantity="one">Closes in %1$d min</item>
+    </plurals>
+    <plurals name="business_hours_opens_in">
+        <item quantity="other">Opens in %1$d min</item>
+        <item quantity="one">Opens in %1$d min</item>
+    </plurals>
+    <plurals name="checkin_count">
+        <item quantity="other">%1$d Check-Ins</item>
+        <item quantity="one">%1$d Check-In</item>
+    </plurals>
+    <plurals name="checkins_here_textFormat">
+        <item quantity="other">&lt;b>%1$d&lt;/b> check-ins here</item>
+        <item quantity="one">&lt;b>%1$d&lt;/b> check-in here</item>
+    </plurals>
+    <plurals name="checkins_remaining_to_unlock_offer">
+        <item quantity="other">%1$d more check-ins here to unlock this offer</item>
+        <item quantity="one">%1$d more check-in here to unlock this offer</item>
+    </plurals>
+    <plurals name="checkins_this_week">
+        <item quantity="other">&lt;b>%1$d&lt;/b> check-ins this week</item>
+        <item quantity="one">&lt;b>%1$d&lt;/b> check-in this week</item>
+    </plurals>
+    <plurals name="checkins_to_unlock_offer">
+        <item quantity="other">%1$d check-ins here to unlock this offer</item>
+        <item quantity="one">Check in here to unlock this offer</item>
+    </plurals>
+    <plurals name="collapse_number_of_filters">
+        <item quantity="other">Collapse %1$d filters</item>
+        <item quantity="one">Collapse %1$d filter</item>
+    </plurals>
+    <plurals name="collection_card_follower_count">
+        <item quantity="other">%1$d followers</item>
+        <item quantity="one">%1$d follower</item>
+    </plurals>
+    <plurals name="contacted_days_ago">
+        <item quantity="other">You contacted %2$s %1$d days ago</item>
+        <item quantity="one">You contacted %2$s %1$d day ago</item>
+    </plurals>
+    <plurals name="days">
+        <item quantity="other">%1$s days</item>
+        <item quantity="one">%1$s day</item>
+    </plurals>
+    <plurals name="discuss_this_event">
+        <item quantity="other">%1$d Yelpers are discussing this event</item>
+        <item quantity="one">A Yelper started to discuss this event</item>
+    </plurals>
+    <plurals name="distance">
+        <item quantity="other">%1$.1f miles away</item>
+        <item quantity="one">%1$.1f mile away</item>
+    </plurals>
+    <plurals name="dollar_signs">
+        <item quantity="other">%1$s %2$s signs</item>
+        <item quantity="one">%1$d %2$s sign</item>
+    </plurals>
+    <plurals name="edit_pref_header_body_text">
+        <item quantity="other">"We'll personalize your Yelp experience based on the &lt;b>%1$d interests&lt;/b> you selected below. You can change them at any time."</item>
+        <item quantity="one">"We'll personalize your Yelp experience based on the &lt;b>%1$d interest&lt;/b> you selected below. You can change them at any time."</item>
+    </plurals>
+    <plurals name="elite_n_years_sentence_case">
+        <item quantity="other">Elite %1$d years</item>
+        <item quantity="one">Elite %1$d year</item>
+    </plurals>
+    <plurals name="embedded_formula_for_deals">
+        <item quantity="other">deals x &lt;large>&lt;b>%2$s&lt;/b>&lt;/large> each = &lt;large>&lt;b>%3$s&lt;/b>&lt;/large> total</item>
+        <item quantity="one">deal x &lt;large>&lt;b>%2$s&lt;/b>&lt;/large> each = &lt;large>&lt;b>%3$s&lt;/b>&lt;/large> total</item>
+    </plurals>
+    <plurals name="exo_controls_fastforward_by_amount_description">
+        <item quantity="other">Fast forward %d seconds</item>
+        <item quantity="one">Fast forward %d second</item>
+    </plurals>
+    <plurals name="exo_controls_rewind_by_amount_description">
+        <item quantity="other">Rewind %d seconds</item>
+        <item quantity="one">Rewind %d second</item>
+    </plurals>
+    <plurals name="followers_count">
+        <item quantity="other">%1$d Followers</item>
+        <item quantity="one">%1$d Follower</item>
+    </plurals>
+    <plurals name="formula_for_deals">
+        <item quantity="other">&lt;large>&lt;b>%1$s&lt;/b>&lt;/large> deals x &lt;large>&lt;b>%2$s&lt;/b>&lt;/large> each = &lt;large>&lt;b>%3$s&lt;/b>&lt;/large> total</item>
+        <item quantity="one">&lt;large>&lt;b>%1$s&lt;/b>&lt;/large> deal x &lt;large>&lt;b>%2$s&lt;/b>&lt;/large> each = &lt;large>&lt;b>%3$s&lt;/b>&lt;/large> total</item>
+    </plurals>
+    <plurals name="guests">
+        <item quantity="other">Guests</item>
+        <item quantity="one">Guest</item>
+    </plurals>
+    <plurals name="health_score_alert_violations_format">
+        <item quantity="other">%1$d Violations: %2$s</item>
+        <item quantity="one">%1$d Violation: %2$s</item>
+    </plurals>
+    <plurals name="health_score_info_alert_violations_format">
+        <item quantity="other">%1$d Violations: %2$s</item>
+        <item quantity="one">%1$d Violation: %2$s</item>
+    </plurals>
+    <plurals name="health_score_info_no_alert_violations_format">
+        <item quantity="other">%d Violations</item>
+        <item quantity="one">%d Violation</item>
+    </plurals>
+    <plurals name="item_dot_total">
+        <item quantity="other">%1$d items • %2$s total</item>
+        <item quantity="one">%1$d item • %2$s total</item>
+    </plurals>
+    <plurals name="item_option_choose">
+        <item quantity="other">Choose %1$d options</item>
+        <item quantity="one">Choose %1$d option</item>
+    </plurals>
+    <plurals name="item_option_choose_at_least">
+        <item quantity="other">Choose at least %1$d</item>
+        <item quantity="one">Choose at least %1$d</item>
+    </plurals>
+    <plurals name="item_option_choose_between">
+        <item quantity="other">Choose %1$d-%2$d options</item>
+        <item quantity="one">Choose %1$d-%2$d options</item>
+    </plurals>
+    <plurals name="item_option_choose_up_to">
+        <item quantity="other">Choose up to %1$d</item>
+        <item quantity="one">Choose up to %1$d</item>
+    </plurals>
+    <plurals name="media_success">
+        <item quantity="other">Your photos/videos will be ready soon.</item>
+        <item quantity="one">Your photo/video will be ready soon.</item>
+    </plurals>
+    <plurals name="media_success_title">
+        <item quantity="other">Nice shots!</item>
+        <item quantity="one">Nice shot!</item>
+    </plurals>
+    <plurals name="more_answers_with_count">
+        <item quantity="other">%1$d more answers</item>
+        <item quantity="one">%1$d more answer</item>
+    </plurals>
+    <plurals name="more_highlights_count">
+        <item quantity="other">%1$d more highlights</item>
+        <item quantity="one">%1$d more highlight</item>
+    </plurals>
+    <plurals name="more_questions_count">
+        <item quantity="other">%1$d more questions</item>
+        <item quantity="one">%1$d more question</item>
+    </plurals>
+    <plurals name="more_questions_count_none_displayed">
+        <item quantity="other">View %1$d questions</item>
+        <item quantity="one">View %1$d question</item>
+    </plurals>
+    <plurals name="more_reviews_count">
+        <item quantity="other">%1$d more reviews</item>
+        <item quantity="one">%1$d more review</item>
+    </plurals>
+    <plurals name="more_services_count">
+        <item quantity="other">%1$d more services</item>
+        <item quantity="one">%1$d more service</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="other">%d new notifications</item>
+        <item quantity="one">%d new notification</item>
+    </plurals>
+    <plurals name="num_collection_item_updates">
+        <item quantity="other">%1$d Updates</item>
+        <item quantity="one">%1$d Update</item>
+    </plurals>
+    <plurals name="num_collections">
+        <item quantity="other">%1$d Collections</item>
+        <item quantity="one">%1$d Collection</item>
+    </plurals>
+    <plurals name="num_places">
+        <item quantity="other">%1$d Places</item>
+        <item quantity="one">%1$d Place</item>
+    </plurals>
+    <plurals name="number_of_guests">
+        <item quantity="other">%1$s guests</item>
+        <item quantity="one">%1$s guest</item>
+    </plurals>
+    <plurals name="others_previous_reviews_title_sentence_case">
+        <item quantity="other">Previous reviews</item>
+        <item quantity="one">Previous review</item>
+    </plurals>
+    <plurals name="parties_ahead_time_in_line_in_hours">
+        <item quantity="other">Joined %1$d hours ago</item>
+        <item quantity="one">Joined %1$d hour ago</item>
+    </plurals>
+    <plurals name="parties_ahead_time_in_line_in_minutes">
+        <item quantity="other">Joined %1$d minutes ago</item>
+        <item quantity="one">Joined %1$d minute ago</item>
+    </plurals>
+    <plurals name="people">
+        <item quantity="other">%1$d people</item>
+        <item quantity="one">%1$d person</item>
+    </plurals>
+    <plurals name="people_found_helpful_with_count">
+        <item quantity="other">%1$d people found this helpful</item>
+        <item quantity="one">%1$d person found this helpful</item>
+    </plurals>
+    <plurals name="photo_count">
+        <item quantity="other">%1$d Photos</item>
+        <item quantity="one">%1$d Photo</item>
+    </plurals>
+    <plurals name="places_count">
+        <item quantity="other">%1$d Places</item>
+        <item quantity="one">%1$d Place</item>
+    </plurals>
+    <plurals name="quotes_requested">
+        <item quantity="other">%1$d quotes requested</item>
+        <item quantity="one">%1$d quote requested</item>
+    </plurals>
+    <plurals name="redemption_title_count">
+        <item quantity="other">"That's %1$d check-ins at %2$s!"</item>
+        <item quantity="one">"That's %1$d check-in at %2$s!"</item>
+    </plurals>
+    <plurals name="reorder_carousel_days_ago">
+        <item quantity="other">Ordered %d days ago</item>
+        <item quantity="one">Ordered %d day ago</item>
+    </plurals>
+    <plurals name="reorder_carousel_months_ago">
+        <item quantity="other">Ordered %d months ago</item>
+        <item quantity="one">Ordered %d month ago</item>
+    </plurals>
+    <plurals name="reorder_carousel_weeks_ago">
+        <item quantity="other">Ordered %d weeks ago</item>
+        <item quantity="one">Ordered %d week ago</item>
+    </plurals>
+    <plurals name="reorder_carousel_years_ago">
+        <item quantity="other">Ordered %d years ago</item>
+        <item quantity="one">Ordered %d year ago</item>
+    </plurals>
+    <plurals name="review_count">
+        <item quantity="other">%1$d reviews</item>
+        <item quantity="one">%1$d review</item>
+    </plurals>
+    <plurals name="review_count_lower_case">
+        <item quantity="other">%1$s reviews</item>
+        <item quantity="one">%1$s review</item>
+    </plurals>
+    <plurals name="review_count_str">
+        <item quantity="other">%1$s reviews</item>
+        <item quantity="one">%1$s review</item>
+    </plurals>
+    <plurals name="review_plurals">
+        <item quantity="other">reviews</item>
+        <item quantity="one">review</item>
+    </plurals>
+    <plurals name="reviews">
+        <item quantity="other">%1$s reviews</item>
+        <item quantity="one">%1$s review</item>
+    </plurals>
+    <plurals name="sadly_for_this_deal_you_are_only_allowed_x_deals">
+        <item quantity="other">Sadly for this deal you are only allowed to purchase %1$d deals</item>
+        <item quantity="one">Sadly for this deal you are only allowed to purchase %1$d deal</item>
+    </plurals>
+    <plurals name="sadly_for_this_deal_you_are_only_allowed_x_deals_for_yourself">
+        <item quantity="other">Sadly for this deal you are only allowed to purchase %1$d deals for yourself</item>
+        <item quantity="one">Sadly for this deal you are only allowed to purchase %1$d deal for yourself</item>
+    </plurals>
+    <plurals name="sadly_for_this_deal_you_are_only_allowed_x_gifts">
+        <item quantity="other">Sadly for this deal you are only allowed to give away %1$d gifts</item>
+        <item quantity="one">Sadly for this deal you are only allowed to give away %1$d gift</item>
+    </plurals>
+    <plurals name="section_label_reviews_search">
+        <item quantity="other">%1$d reviews mention &lt;b>%2$s&lt;/b></item>
+        <item quantity="one">%1$d review mentions &lt;b>%2$s&lt;/b></item>
+    </plurals>
+    <plurals name="section_not_recommended_reviews_title">
+        <item quantity="other">%1$d reviews that are not currently recommended</item>
+        <item quantity="one">%1$d review that is not currently recommended</item>
+    </plurals>
+    <plurals name="see_filters_button_cd">
+        <item quantity="other">%d filters selected - See all filters</item>
+        <item quantity="zero">See all filters</item>
+        <item quantity="one">%d filter selected - See all filters</item>
+    </plurals>
+    <plurals name="see_more_answers_with_count">
+        <item quantity="other">See %1$d more answers</item>
+        <item quantity="one">See %1$d more answer</item>
+    </plurals>
+    <plurals name="see_number_of_filters">
+        <item quantity="other">See %1$d filters</item>
+        <item quantity="one">See %1$d filter</item>
+    </plurals>
+    <plurals name="send_requests">
+        <item quantity="other">Send %1$d Requests</item>
+        <item quantity="one">Send %1$d Request</item>
+    </plurals>
+    <plurals name="show_more_events">
+        <item quantity="other">Show %1$d more</item>
+        <item quantity="one">Show %1$d more</item>
+    </plurals>
+    <plurals name="someone_sent_photo_attachments">
+        <item quantity="other">&lt;b>%1$s sent photos.&lt;/b></item>
+        <item quantity="one">&lt;b>%1$s sent a photo.&lt;/b></item>
+    </plurals>
+    <plurals name="someone_sent_video_attachments">
+        <item quantity="other">&lt;b>%1$s sent videos.&lt;/b></item>
+        <item quantity="one">&lt;b>%1$s sent a video.&lt;/b></item>
+    </plurals>
+    <plurals name="tagging_friends_with_number">
+        <item quantity="other">— with &lt;b>%2$s&lt;/b> and &lt;b>%1$d others&lt;/b></item>
+        <item quantity="one">— with &lt;b>%2$s&lt;/b> and &lt;b>%1$d other&lt;/b></item>
+    </plurals>
+    <plurals name="tagging_friends_with_number_others_only">
+        <item quantity="other">— with &lt;b>%1$d others&lt;/b></item>
+        <item quantity="one">— with &lt;b>%1$d other&lt;/b></item>
+    </plurals>
+    <plurals name="these_and_others">
+        <item quantity="other">%1$s and %2$s Others</item>
+        <item quantity="one">%1$s and %2$d Other</item>
+    </plurals>
+    <plurals name="this_character_isnt_allowed">
+        <item quantity="other">"These characters aren't allowed: %1$s 
+Please remove them to post."</item>
+        <item quantity="one">"This character isn't allowed: %1$s 
+Please remove it to post review."</item>
+    </plurals>
+    <plurals name="total_reviews">
+        <item quantity="other">%1$s total reviews</item>
+        <item quantity="one">%1$s total review</item>
+    </plurals>
+    <plurals name="translated_reviews_title">
+        <item quantity="other">Translated Reviews</item>
+        <item quantity="one">Translated Review</item>
+    </plurals>
+    <plurals name="users_previous_reviews_title_sentence_case">
+        <item quantity="other">Your previous reviews</item>
+        <item quantity="one">Your previous review</item>
+    </plurals>
+    <plurals name="using_machine_translation">
+        <item quantity="other">"We're using machine translation to interpret these reviews. Please excuse us if the result is less than perfect."</item>
+        <item quantity="one">"We're using machine translation to interpret this review. Please excuse us if the result is less than perfect."</item>
+    </plurals>
+    <plurals name="waiting_for_reply">
+        <item quantity="other">Waiting for replies from %1$s and others</item>
+        <item quantity="one">Waiting for reply from %1$s</item>
+    </plurals>
+    <plurals name="weekly_recommendation_review_count">
+        <item quantity="other">(%1$d reviews)</item>
+        <item quantity="one">(%1$d review)</item>
+    </plurals>
+    <plurals name="x_and_x_others_like_this">
+        <item quantity="other">&lt;b>%2$s&lt;/b> and %1$d others like this</item>
+        <item quantity="one">&lt;b>%2$s&lt;/b> and %1$d other like this</item>
+    </plurals>
+    <plurals name="x_comments">
+        <item quantity="other">%1$d comments</item>
+        <item quantity="one">%1$d comment</item>
+    </plurals>
+    <plurals name="x_comments_caps">
+        <item quantity="other">%1$d Comments</item>
+        <item quantity="one">%1$d Comment</item>
+    </plurals>
+    <plurals name="x_feet">
+        <item quantity="other">%1$s feet</item>
+        <item quantity="one">%1$s foot</item>
+    </plurals>
+    <plurals name="x_feet_away">
+        <item quantity="other">%1$s feet away</item>
+        <item quantity="one">%1$s foot away</item>
+    </plurals>
+    <plurals name="x_feet_short">
+        <item quantity="other">%1$s ft</item>
+    </plurals>
+    <plurals name="x_kilometers">
+        <item quantity="other">%1$s kilometers</item>
+        <item quantity="one">%1$s kilometer</item>
+    </plurals>
+    <plurals name="x_kilometers_away">
+        <item quantity="other">%1$s kilometers away</item>
+        <item quantity="one">%1$s kilometer away</item>
+    </plurals>
+    <plurals name="x_kilometers_short">
+        <item quantity="other">%1$s km</item>
+    </plurals>
+    <plurals name="x_likes">
+        <item quantity="other">%1$d likes</item>
+        <item quantity="one">%1$d like</item>
+    </plurals>
+    <plurals name="x_likes_caps">
+        <item quantity="other">%1$d Likes</item>
+        <item quantity="one">%1$d Like</item>
+    </plurals>
+    <plurals name="x_meters">
+        <item quantity="other">%1$s meters</item>
+        <item quantity="one">%1$s meter</item>
+    </plurals>
+    <plurals name="x_meters_away">
+        <item quantity="other">%1$s meters away</item>
+        <item quantity="one">%1$s meter away</item>
+    </plurals>
+    <plurals name="x_meters_short">
+        <item quantity="other">%1$s m</item>
+    </plurals>
+    <plurals name="x_miles">
+        <item quantity="other">%1$s miles</item>
+        <item quantity="one">%1$s mile</item>
+    </plurals>
+    <plurals name="x_miles_away">
+        <item quantity="other">%1$s miles away</item>
+        <item quantity="one">%1$s mile away</item>
+    </plurals>
+    <plurals name="x_miles_short">
+        <item quantity="other">%1$s mi</item>
+    </plurals>
+    <plurals name="x_more_community_reply">
+        <item quantity="other">%1$s more community replies</item>
+        <item quantity="one">%1$s more community reply</item>
+    </plurals>
+    <plurals name="x_more_replies">
+        <item quantity="other">%1$d more replies</item>
+        <item quantity="one">%1$d more reply</item>
+    </plurals>
+    <plurals name="x_others_voted_for_this_review">
+        <item quantity="other">%1$d other people voted for this review</item>
+        <item quantity="one">%1$d other person voted for this review</item>
+    </plurals>
+    <plurals name="x_people_like_this">
+        <item quantity="other">%1$d people like this</item>
+        <item quantity="one">%1$d person likes this</item>
+    </plurals>
+    <plurals name="x_replies">
+        <item quantity="other">%1$d replies</item>
+        <item quantity="one">%1$d reply</item>
+    </plurals>
+    <plurals name="you_and_x_others_like_this">
+        <item quantity="other">&lt;b>You&lt;/b> and %1$d others like this</item>
+        <item quantity="one">&lt;b>You&lt;/b> and %1$d other like this</item>
+    </plurals>
+    <plurals name="you_sent_photo_attachments">
+        <item quantity="other">&lt;b>You sent photos.&lt;/b></item>
+        <item quantity="one">&lt;b>You sent a photo.&lt;/b></item>
+    </plurals>
+    <plurals name="you_sent_video_attachments">
+        <item quantity="other">&lt;b>You sent videos.&lt;/b></item>
+        <item quantity="one">&lt;b>You sent a video.&lt;/b></item>
+    </plurals>
+</resources>

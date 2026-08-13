@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/yelp_fragment_container" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.Toolbar android:id="@id/feed_toolbar" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="@dimen/actionbar_height" android:elevation="0.0dip" app:theme="@style/WhiteToolbar" />
+    <include layout="@layout/feed_tabs" />
+    <FrameLayout android:id="@id/feed_fragment_wrapper" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.yelp.android.ui.util.ScrollToLoadListView android:id="@android:id/list" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="fill_parent" android:listSelector="@color/transparent" android:divider="@null" android:dividerHeight="0.0dip" style="?listViewStyle" />
+    </FrameLayout>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingTop="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <TextView android:gravity="center_vertical" android:id="@id/number_of_answers" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="?leftGapSize" android:layout_toLeftOf="@id/question_answer_sort" android:layout_alignTop="@id/question_answer_sort" android:layout_alignBottom="@id/question_answer_sort" android:layout_alignParentLeft="true" android:textAllCaps="true" />
+    <Spinner android:gravity="right" android:id="@id/question_answer_sort" android:background="@null" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="?rightGapSize" android:popupBackground="@color/gray_extra_light_interface" android:layout_alignParentRight="true" android:spinnerMode="dropdown" />
+    <com.yelp.android.ui.widgets.SpannableRelativeLayout android:id="@id/no_answers_section" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" yelp:position="left|right" style="?sublistCell">
+        <TextView android:textAppearance="@style/BodyText" android:gravity="center" android:id="@id/no_answers_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/no_answers_text" android:layout_alignParentLeft="true" />
+    </com.yelp.android.ui.widgets.SpannableRelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_400x" android:layout_marginRight="@dimen/sem_spacing_padding_400x"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/login_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/login_sentence_case" yelp:layout_constraintEnd_toStartOf="@id/sign_up_button" yelp:layout_constraintStart_toStartOf="parent" yelp:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.Button.Core.Secondary" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/sign_up_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:text="@string/sign_up_lower_case" yelp:layout_constraintEnd_toEndOf="parent" yelp:layout_constraintStart_toEndOf="@id/login_button" yelp:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.Button.Core.Primary" />
+</androidx.constraintlayout.widget.ConstraintLayout>

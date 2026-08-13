@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/SectionBlackExtraLightText" android:id="@id/party_index" android:paddingTop="@dimen/sem_spacing_padding_400x" android:paddingBottom="@dimen/sem_spacing_padding_400x" android:layout_width="@dimen/pil_parties_ahead_index_width" android:layout_height="wrap_content" android:paddingEnd="@dimen/sem_spacing_padding_400x" android:layout_marginStart="@dimen/sem_spacing_padding_400x" />
+    <TextView android:textAppearance="@style/SectionBlackExtraLightText" android:id="@id/display_text" android:padding="@dimen/sem_spacing_padding_400x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sem_spacing_padding_400x" />
+</LinearLayout>

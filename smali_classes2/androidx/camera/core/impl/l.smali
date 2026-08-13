@@ -1,0 +1,16 @@
+.class public interface abstract Landroidx/camera/core/impl/l;
+.super Ljava/lang/Object;
+.source "CaptureStage.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Landroidx/camera/core/impl/l$a;
+    }
+.end annotation
+
+
+# virtual methods
+.method public abstract a()Landroidx/camera/core/impl/k;
+.end method

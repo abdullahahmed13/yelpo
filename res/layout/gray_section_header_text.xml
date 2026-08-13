@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textAppearance="@style/TitleText" android:textColor="@color/gray_dark_interface" android:id="@id/header_text" android:background="@color/gray_extra_light_interface" android:paddingLeft="@dimen/rewards_default_gap_size_2x" android:paddingTop="@dimen/sem_spacing_padding_300x" android:paddingRight="@dimen/rewards_default_gap_size_2x" android:paddingBottom="@dimen/rewards_default_gap_size_2x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

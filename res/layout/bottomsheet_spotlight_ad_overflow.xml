@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ref_spacing_1200x"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/spotlight_ad_overflow_dislike" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/spotlight_ad_overflow_option_dislike" android:layout_marginStart="@dimen/ref_spacing_600x" android:layout_marginEnd="@dimen/ref_spacing_600x" style="@style/Cookbook.Button.Core.Secondary" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/spotlight_ad_overflow_irrelevant" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/ref_spacing_300x" android:text="@string/spotlight_ad_overflow_option_irrelevant" android:layout_marginStart="@dimen/ref_spacing_600x" android:layout_marginEnd="@dimen/ref_spacing_600x" style="@style/Cookbook.Button.Core.Secondary" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/cancel_action_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/cancel_button" android:layout_marginStart="@dimen/ref_spacing_600x" android:layout_marginEnd="@dimen/ref_spacing_600x" style="@style/Cookbook.Button.Core.Secondary" />
+</LinearLayout>

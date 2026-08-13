@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/popular_dishes_coordinator" android:background="@color/ref_color_white_100" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:layout_gravity="top" android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:layout_collapseMode="pin">
+        <androidx.appcompat.widget.Toolbar android:id="@id/security_settings_toolbar" android:background="@color/ref_color_white_100" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="@dimen/toolbar_elevation">
+            <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_black_100" android:gravity="start" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/security_settings_activity" style="@style/Cookbook.TextView.Body1_Bold" />
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/yelp_fragment_container" android:layout_width="fill_parent" android:layout_height="fill_parent" yelp:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <include layout="@layout/security_settings_loading" />
+        <com.yelp.android.ui.util.ScrollToLoadListView android:id="@id/list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:dividerHeight="0.0px" />
+        <ViewStub android:id="@id/empty_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

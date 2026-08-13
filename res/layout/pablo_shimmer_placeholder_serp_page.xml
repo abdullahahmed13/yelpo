@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/legacy_cookbook_size_8" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <include android:id="@id/search_tag_carousel_placeholder" layout="@layout/pablo_shimmer_placeholder_serp_filters_carousel" />
+        <View android:id="@id/search_list_header_divider_placeholder" android:tag="@string/pablo_shimmer" android:layout_width="fill_parent" android:layout_height="@dimen/pablo_divider_height" />
+        <include android:id="@id/category_button_carousel_placeholder" layout="@layout/pablo_shimmer_placeholder_serp_categories_carousel" />
+        <include layout="@layout/pablo_shimmer_placeholder_business_panel" />
+        <include layout="@layout/pablo_shimmer_placeholder_business_panel" />
+        <include layout="@layout/pablo_shimmer_placeholder_business_panel" />
+        <include layout="@layout/pablo_shimmer_placeholder_business_panel" />
+        <include layout="@layout/pablo_shimmer_placeholder_business_panel" />
+        <include layout="@layout/pablo_shimmer_placeholder_business_panel" />
+        <include layout="@layout/pablo_shimmer_placeholder_business_panel" />
+        <include layout="@layout/pablo_shimmer_placeholder_business_panel" />
+        <include layout="@layout/pablo_shimmer_placeholder_business_panel" />
+    </LinearLayout>
+</ScrollView>

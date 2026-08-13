@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:id="@id/bottom_sheet_root" android:clickable="false" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/bottom_sheet_container" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior" />
+    <View android:id="@id/bottom_sheet_chat_scrim" android:background="@color/transparent_fading_photo_top" android:visibility="gone" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent" android:elevation="28.0dip" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/bottom_sheet_chat_host" android:layout_width="fill_parent" android:layout_height="fill_parent" android:translationZ="30.0dip" android:elevation="30.0dip" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

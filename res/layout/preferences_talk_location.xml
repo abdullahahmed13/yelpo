@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge yelp:preferenceTitleText="@string/notifications"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.ui.activities.settings.PreferenceArrowView android:id="@id/foreground_location" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:preferenceDefault="false" yelp:preferenceKey="@string/key_foreground_location" yelp:preferenceRequireLogin="false" yelp:preferenceTitleText="@string/while_using_yelp" />
+    <com.yelp.android.ui.activities.settings.PreferenceToggleView android:id="@id/background_location" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:preferenceDefault="false" yelp:preferenceKey="@string/key_background_location" yelp:preferenceRequireLogin="false" yelp:preferenceTitleText="@string/background_location" />
+    <com.yelp.android.ui.activities.settings.PreferenceTextView android:id="@id/location_explanatory" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:preferenceDefault="false" yelp:preferenceKey="@string/key_location_explanatory" yelp:preferenceRequireLogin="false" />
+</merge>

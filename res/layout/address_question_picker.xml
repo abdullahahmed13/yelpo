@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookTextInput android:id="@id/address_picker_text_input" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_gap_200x" app:icon="@drawable/chevron_down_24x24" style="@style/Cookbook.TextInput"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

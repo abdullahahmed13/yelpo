@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sem_spacing_gap_400x" android:paddingEnd="@dimen/sem_spacing_gap_400x"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/sem_typography_heading_section" android:gravity="center_vertical" android:id="@id/panel_title" android:layout_width="fill_parent" android:layout_height="@dimen/standard_button_height" android:layout_marginTop="@dimen/component_title_top_margin" />
+    <View android:id="@id/divider" android:background="@color/gray_divider" android:layout_width="fill_parent" android:layout_height="1.0dip" android:layout_marginTop="@dimen/sem_spacing_gap_100x" android:layout_marginBottom="@dimen/sem_spacing_gap_100x" />
+</LinearLayout>

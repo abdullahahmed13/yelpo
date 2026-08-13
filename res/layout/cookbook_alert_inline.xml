@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:id="@id/cookbookAlertInline" android:background="@drawable/cookbook_alert_background_standard_width"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookImageView android:layout_gravity="top" android:id="@id/icon_inline" android:paddingTop="@dimen/com_alert_inline_spacing_padding_top_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="center" />
+    <com.yelp.android.cookbook.CookbookTextView android:layout_gravity="center_vertical" android:id="@id/text_primary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/com_alert_inline_spacing_gap_vertical" android:layout_marginEnd="@dimen/legacy_cookbook_size_4" style="@style/Cookbook.TextView.Body2_Bold" />
+</merge>

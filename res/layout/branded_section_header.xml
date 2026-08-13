@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/TitleText" android:textColor="@color/black_extra_light_interface" android:id="@id/header_text" android:paddingLeft="@dimen/sem_spacing_padding_300x" android:paddingTop="@dimen/sem_spacing_padding_300x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentStart="true" />
+    <LinearLayout android:gravity="end" android:orientation="horizontal" android:id="@id/fulfilled_by_panel" android:paddingRight="@dimen/sem_spacing_padding_300x" android:layout_width="fill_parent" android:layout_height="@dimen/standard_button_height" android:layout_toEndOf="@id/header_text" android:layout_alignParentEnd="true">
+        <TextView android:gravity="center_vertical" android:paddingRight="@dimen/sem_spacing_padding_100x" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/fulfilled_by" />
+        <ImageView android:id="@id/brand_logo" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@drawable/ghlogo" android:contentDescription="@null" />
+    </LinearLayout>
+</RelativeLayout>

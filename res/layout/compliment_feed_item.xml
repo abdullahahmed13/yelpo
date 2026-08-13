@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="?selectableItemBackground" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sem_spacing_padding_200x" android:paddingEnd="@dimen/sem_spacing_padding_200x"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/primary_photo" android:layout_width="@dimen/small_photo_size" android:layout_height="@dimen/small_photo_size" android:scaleType="centerCrop" android:contentDescription="@null" app:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+    <ImageView android:id="@id/secondary_photo" android:layout_width="@dimen/small_photo_size" android:layout_height="@dimen/small_photo_size" android:scaleType="centerCrop" android:contentDescription="@null" android:layout_alignParentEnd="true" />
+    <TextView android:textAppearance="@style/BodyText" android:ellipsize="end" android:id="@id/content_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginStart="@dimen/sem_spacing_padding_200x" android:layout_marginEnd="@dimen/sem_spacing_padding_200x" android:layout_toStartOf="@id/secondary_photo" android:layout_toEndOf="@id/primary_photo" />
+    <TextView android:textAppearance="@style/CaptionGrayDarkText" android:id="@id/time_ago" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/content_text" android:layout_alignStart="@id/content_text" />
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/gray_light_rounded_rect" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_below="@id/time_ago" android:layout_alignStart="@id/content_text">
+        <ImageView android:id="@id/compliment_icon" android:layout_width="12.0dip" android:layout_height="12.0dip" android:layout_marginTop="8.0dip" android:src="@null" android:contentDescription="@null" android:layout_marginStart="4.0dip" android:layout_marginEnd="1.0dip" />
+        <TextView android:id="@id/compliment_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="4.0dip" />
+    </LinearLayout>
+</RelativeLayout>

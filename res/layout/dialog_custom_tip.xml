@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:padding="@dimen/sem_spacing_padding_400x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/enter_tip_title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/enter_tip_amount" style="@style/TitleText" />
+    <EditText android:id="@id/tip_input" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_300x" android:text="@string/zero_dot_zero_zero" android:lines="1" android:layout_below="@id/enter_tip_title" android:inputType="numberDecimal" android:imeOptions="actionDone" />
+</RelativeLayout>

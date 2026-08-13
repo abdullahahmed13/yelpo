@@ -1,0 +1,58 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.icon",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "IconV1-green",
+                            "IconV1-16",
+                            "IconV1-24",
+                            "IconV1-40"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "IconV1-green",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"checkmark\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/8e866dfe5da2/android/drawable-mdpi/checkmark_v2_16x16.png\", \"color\": \"ui-green-regular\", \"altText\": \"IconV1-Green\"}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: IconV1-Green\\\"}\", \"identifier\": \"mock-uuid-2\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "IconV1-16",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"checkmark\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/8e866dfe5da2/android/drawable-mdpi/checkmark_v2_16x16.png\", \"altText\": \"IconV1-16\"}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: IconV1-16\\\"}\", \"identifier\": \"mock-uuid-3\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "IconV1-24",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"checkmark\", \"size\": \"24\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/bc055027ecfe/android/drawable-mdpi/checkmark_v2_24x24.png\", \"altText\": \"IconV1-24\"}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: IconV1-24\\\"}\", \"identifier\": \"mock-uuid-4\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "IconV1-40",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"checkmark\", \"size\": \"40\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/yelp_design_cdn/7068ba0e88e2/assets/img/svg_illustrations/40x40_checkmark_v2_drawable-mdpi.png\", \"altText\": \"IconV1-40\"}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: IconV1-40\\\"}\", \"identifier\": \"mock-uuid-5\"}]}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.icon",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

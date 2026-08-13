@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:id="@id/container_layout" android:background="@color/sem_color_bg_default" android:paddingTop="@dimen/ref_spacing_50x" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <com.yelp.android.cookbook.CookbookSearchBox android:id="@id/search_box" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legacy_cookbook_size_8" android:layout_marginHorizontal="@dimen/legacy_cookbook_size_16" app:searchBox_HintText="@string/search_photos_hint" app:searchBox_Icon="@drawable/search_v2_24x24" />
+    </LinearLayout>
+    <View android:id="@id/background_overlay" android:background="@color/transparent_tint" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/container_layout" />
+</androidx.constraintlayout.widget.ConstraintLayout>

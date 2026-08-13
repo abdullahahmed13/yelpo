@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?listCellRectStyle">
+        <com.yelp.android.panels.media.SpanOfPhotosView android:id="@id/photos" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:emptyPhotoRes="@null" yelp:minPhotos="1" yelp:photoSizeSquare="@dimen/scroll_photo_size" yelp:photoSpacing="@dimen/scroll_photo_space" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_100x" android:layout_marginRight="@dimen/sem_spacing_padding_100x" android:layout_below="@id/photos">
+            <Button android:textAppearance="@style/ButtonText" android:layout_gravity="center_vertical" android:id="@id/add_photo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/add_photo" android:layout_weight="1.0" />
+            <Button android:textAppearance="@style/ButtonText" android:id="@id/more_photos" android:paddingTop="@dimen/sem_spacing_padding_300x" android:paddingBottom="@dimen/sem_spacing_padding_300x" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/sem_spacing_padding_100x" android:layout_weight="1.0" />
+        </LinearLayout>
+    </RelativeLayout>
+    <View android:layout_gravity="bottom" android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+</FrameLayout>

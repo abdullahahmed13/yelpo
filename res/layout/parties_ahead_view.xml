@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/HeadlineText" android:textStyle="bold" android:id="@id/parties_ahead_header" android:background="@color/sem_color_bg_default" android:paddingTop="@dimen/pil_parties_ahead_header_margin" android:paddingBottom="@dimen/sem_spacing_padding_400x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/pil_full_waitlist" android:layout_alignParentTop="true" android:paddingStart="@dimen/sem_spacing_padding_400x" />
+    <include android:id="@id/header" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/parties_ahead_header" layout="@layout/parties_ahead_user_view" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/parties_ahead_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/parties_ahead_header" />
+    <include android:id="@id/footer" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/parties_ahead_user_view" />
+</RelativeLayout>

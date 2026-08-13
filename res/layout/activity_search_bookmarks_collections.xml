@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/sem_color_bg_subtle_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/bookmarks_search_bar" yelp:layout_constraintEnd_toEndOf="parent" yelp:layout_constraintStart_toStartOf="parent" yelp:layout_constraintTop_toTopOf="parent" layout="@layout/search_bar" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="0.0dip" android:layout_height="0.0dip" yelp:layout_constraintBottom_toBottomOf="parent" yelp:layout_constraintEnd_toEndOf="parent" yelp:layout_constraintStart_toStartOf="parent" yelp:layout_constraintTop_toBottomOf="@id/bookmarks_search_bar" />
+</androidx.constraintlayout.widget.ConstraintLayout>

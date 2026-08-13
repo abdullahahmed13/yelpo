@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/invoiceContainer" android:layout_width="0.0dip" android:layout_height="wrap_content" android:maxWidth="@dimen/message_max_width" android:layout_weight="1.0" style="@style/structured_message_style"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.messaging.view.TransactionHeaderView android:id="@id/messageTransactionHeader" android:layout_width="0.0dip" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yelp.android.cookbook.CookbookButton android:textColor="@color/white" android:id="@id/invoiceButton" android:background="@color/sem_color_bg_brand_primary_strong_default" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_gap_100x" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/messageTransactionHeader" style="@style/Cookbook.Button.Core.Primary" />
+</androidx.constraintlayout.widget.ConstraintLayout>

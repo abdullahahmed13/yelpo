@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/sem_color_bg_default" />
+    <corners android:topLeftRadius="@dimen/legacy_cookbook_size_24" android:topRightRadius="@dimen/legacy_cookbook_size_24" />
+</shape>

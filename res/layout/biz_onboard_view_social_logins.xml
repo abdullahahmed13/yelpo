@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/or" android:background="@color/ref_color_white_100" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/biz_onboard_or" android:paddingHorizontal="@dimen/ref_spacing_600x" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body2_Regular" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/googleButton" android:nextFocusDown="@id/businessAccountPrompt" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ref_spacing_600x" android:text="@string/continue_with_google" android:contentDescription="@string/biz_onboard_google" app:iconGravity="start" app:layout_constraintTop_toBottomOf="@id/or" style="@style/Cookbook.Button.Core.Social.Google" />
+</androidx.constraintlayout.widget.ConstraintLayout>

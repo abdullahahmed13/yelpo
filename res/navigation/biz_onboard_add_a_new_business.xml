@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/add_a_new_business" app:startDestination="@id/businessNameSearch"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="@string/biz_search_title_bar" android:name="com.yelp.android.bizonboard.addnewbusiness.namesearch.BusinessNameSearchFragment" android:id="@id/businessNameSearch">
+        <action android:id="@id/businessNameSearchToPhoneSearch" app:destination="@id/businessPhoneSearch" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/businessNameSearchToBusinessAlreadyClaimed" app:destination="@id/alreadyClaimedBusiness" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/businessNameSearchToLanding" app:destination="@id/landing" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/businessNameSearchToSignUp" app:destination="@id/signUp" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:label="@string/biz_search_title_bar" android:name="com.yelp.android.bizonboard.addnewbusiness.namesearch.treatment.TreatmentBusinessNameSearchFragment" android:id="@id/treatmentBusinessNameSearch">
+        <action android:id="@id/treatmentBusinessNameSearchToPhoneSearch" app:destination="@id/businessPhoneSearch" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/treatmentBusinessNameSearchToBusinessAlreadyClaimed" app:destination="@id/alreadyClaimedBusiness" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/treatmentBusinessNameSearchToLanding" app:destination="@id/landing" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/treatmentBusinessNameSearchToSignUp" app:destination="@id/signUp" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:label="@string/biz_search_title_bar" android:name="com.yelp.android.bizonboard.addnewbusiness.phonenumbersearch.BusinessPhoneSearchFragment" android:id="@id/businessPhoneSearch">
+        <action android:id="@id/phoneSearchToFoundBusiness" app:destination="@id/foundBusiness" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/phoneSearchToWebsiteEntry" app:destination="@id/websiteEntry" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:label="@string/biz_search_title_bar" android:name="com.yelp.android.bizonboard.addnewbusiness.foundbusiness.FoundBusinessFragment" android:id="@id/foundBusiness">
+        <action android:id="@id/foundBusinessToWebsiteEntry" app:destination="@id/websiteEntry" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/foundBusinessToAlreadyClaimedBusiness" app:destination="@id/alreadyClaimedBusiness" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/foundBusinessToLanding" app:destination="@id/landing" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/foundBusinessToSignUp" app:destination="@id/signUp" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <argument android:name="businessId" app:argType="string" app:nullable="false" />
+        <argument android:name="businessName" app:argType="string" app:nullable="false" />
+        <argument android:name="businessAddress" app:argType="string" app:nullable="false" />
+        <argument android:name="imageUri" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="isClaimable" app:argType="boolean" app:nullable="false" />
+    </fragment>
+    <fragment android:label="@string/biz_search_title_bar" android:name="com.yelp.android.bizonboard.addnewbusiness.foundbusiness.BusinessAlreadyClaimedFragment" android:id="@id/alreadyClaimedBusiness">
+        <argument android:name="businessName" app:argType="string" app:nullable="false" />
+    </fragment>
+    <fragment android:label="@string/biz_search_title_bar" android:name="com.yelp.android.bizonboard.addnewbusiness.websiteentry.WebsiteEntryFragment" android:id="@id/websiteEntry">
+        <action android:id="@id/websiteEntryToCategorySearch" app:destination="@id/categorySearch" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:label="@string/biz_search_title_bar" android:name="com.yelp.android.bizonboard.addnewbusiness.categorysearch.CategorySearchFragment" android:id="@id/categorySearch">
+        <action android:id="@id/categorySearchToFixedAddress" app:destination="@id/fixedAddress" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:label="@string/biz_search_title_bar" android:name="com.yelp.android.bizonboard.addnewbusiness.fixedaddress.FixedAddressFragment" android:id="@id/fixedAddress">
+        <action android:id="@id/fixedAddressToPermanentError" app:destination="@id/permanentError" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" app:popUpTo="@id/businessNameSearch" app:popUpToInclusive="true" />
+        <action android:id="@id/fixedAddressToLanding" app:destination="@id/landing" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/fixedAddressToSignUp" app:destination="@id/signUp" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:name="com.yelp.android.bizonboard.auth.ui.LandingFragment" android:id="@id/landing">
+        <action android:id="@id/landingToLogIn" app:destination="@id/logIn" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/landingToSignUp" app:destination="@id/signUp" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <argument android:name="businessId" app:argType="string" app:nullable="true" />
+        <argument android:name="businessName" app:argType="string" app:nullable="true" />
+        <argument android:name="isNewBusiness" app:argType="boolean" />
+        <argument android:name="isAccountDeleted" app:argType="boolean" />
+    </fragment>
+    <fragment android:label="@string/biz_onboard_sign_up" android:name="com.yelp.android.bizonboard.auth.ui.SignUpFragment" android:id="@id/signUp">
+        <action android:id="@id/signUpToLogIn" app:destination="@id/logIn" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/signUpToFinishYourProfile" app:destination="@id/finishYourProfile" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <argument android:name="businessId" app:argType="string" app:nullable="true" />
+        <action android:id="@id/signUpToPermanentError" app:destination="@id/permanentError" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" app:popUpTo="@id/businessNameSearch" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:label="@string/biz_onboard_log_in" android:name="com.yelp.android.bizonboard.auth.ui.LogInFragment" android:id="@id/logIn">
+        <action android:id="@id/logInToForgotPassword" app:destination="@id/forgotPassword" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/logInToSignUp" app:destination="@id/signUp" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" app:popUpTo="@id/signUp" app:popUpToInclusive="true" />
+        <argument android:name="businessId" app:argType="string" app:nullable="true" />
+        <argument android:name="email" app:argType="string" app:nullable="true" />
+        <action android:id="@id/logInToPermanentError" app:destination="@id/permanentError" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" app:popUpTo="@id/businessNameSearch" app:popUpToInclusive="true" />
+        <action android:id="@id/logInToFinishYourProfile" app:destination="@id/finishYourProfile" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:label="@string/biz_onboard_finish_your_profile" android:name="com.yelp.android.bizonboard.auth.ui.FinishYourProfileFragment" android:id="@id/finishYourProfile">
+        <argument android:name="businessId" app:argType="string" app:nullable="true" />
+        <argument android:name="email" app:argType="string" app:nullable="true" />
+        <argument android:name="googleIdToken" app:argType="string" />
+        <argument android:name="firstName" app:argType="string" app:nullable="true" />
+        <argument android:name="lastName" app:argType="string" app:nullable="true" />
+        <argument android:name="interFragmentMviReceiverKey" app:argType="string" />
+    </fragment>
+    <fragment android:label="@string/biz_onboard_forgot_email_or_password" android:name="com.yelp.android.bizonboard.auth.ui.ForgotPasswordFragment" android:id="@id/forgotPassword">
+        <argument android:name="email" app:argType="string" app:nullable="true" />
+    </fragment>
+    <fragment android:label="@string/biz_search_title_bar" android:name="com.yelp.android.bizonboard.addnewbusiness.permanenterror.PermanentErrorFragment" android:id="@id/permanentError">
+        <argument android:name="errorMessage" app:argType="string" app:nullable="true" />
+    </fragment>
+</navigation>

@@ -1,0 +1,111 @@
+.class public final Lcom/yelp/android/dt/f$b;
+.super Ljava/lang/Object;
+.source "PDF417HighLevelEncoder.java"
+
+# interfaces
+.implements Lcom/yelp/android/xs/d;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yelp/android/dt/f;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "b"
+.end annotation
+
+
+# instance fields
+.field public a:Ljava/lang/String;
+
+
+# virtual methods
+.method public final a(I)I
+    .locals 0
+
+    .line 1
+    const/4 p1, -0x1
+
+    .line 2
+    return p1
+.end method
+
+.method public final b(I)Z
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return p1
+.end method
+
+.method public final charAt(I)C
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/yelp/android/dt/f$b;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1}, Ljava/lang/String;->charAt(I)C
+
+    .line 4
+    .line 5
+    .line 6
+    move-result p1
+
+    .line 7
+    return p1
+.end method
+
+.method public final length()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/yelp/android/dt/f$b;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/String;->length()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public final subSequence(II)Ljava/lang/CharSequence;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/yelp/android/dt/f$b;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0, p1, p2}, Ljava/lang/String;->subSequence(II)Ljava/lang/CharSequence;
+
+    .line 4
+    .line 5
+    .line 6
+    move-result-object p1
+
+    .line 7
+    return-object p1
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/yelp/android/dt/f$b;->a:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/top" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_alignParentTop="true" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/single_conversation_fragment_list" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent" android:transcriptMode="normal" android:divider="@null" android:layout_above="@id/attachments_list" android:layout_below="@id/top" yelp:topLoading="true" style="?listViewStyle" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/attachments_list" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_above="@id/message_composer" />
+    <include android:id="@id/message_composer" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/message_input_box" />
+</RelativeLayout>

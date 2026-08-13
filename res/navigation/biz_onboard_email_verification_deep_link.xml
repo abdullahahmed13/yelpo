@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/biz_onboard_email_verification_deep_link" app:startDestination="@id/emailVerificationDeepLinkFragment"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="@string/biz_onboard_verify_your_business" android:name="com.yelp.android.bizonboard.verification.ui.EmailVerificationDeepLinkFragment" android:id="@id/emailVerificationDeepLinkFragment">
+        <argument android:name="claimId" app:argType="string" app:nullable="false" />
+        <argument android:name="passCode" app:argType="string" app:nullable="false" />
+        <argument android:name="encryptedEmailAddress" app:argType="string" app:nullable="true" />
+        <action android:id="@id/emailVerificationDeepLinkToTwoButtonsDialog" app:destination="@id/twoButtonsDialog" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <dialog android:name="com.yelp.android.bizonboard.verification.ui.TwoButtonsDialogFragment" android:id="@id/twoButtonsDialog">
+        <argument android:name="title" app:argType="string" />
+        <argument android:name="subtitle" app:argType="string" />
+        <argument android:name="primaryButton" app:argType="string" />
+        <argument android:name="secondaryButton" app:argType="string" />
+    </dialog>
+</navigation>

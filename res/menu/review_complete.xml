@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:yelp="http://schemas.android.com/apk/res-auto"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:icon="@drawable/share_android_24x24" android:id="@id/review_complete_share" android:visible="false" android:title="@string/share" yelp:showAsAction="always" />
+    <item android:icon="@drawable/close_24x24" android:id="@id/review_complete_close" android:title="@string/done" yelp:showAsAction="ifRoom" />
+</menu>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <shape android:shape="oval" android:useLevel="false">
+            <solid android:color="@color/cookbook_pagination_dot_light_color" />
+            <size android:height="@dimen/ref_spacing_150x" android:width="@dimen/ref_spacing_150x" />
+        </shape>
+    </item>
+</layer-list>

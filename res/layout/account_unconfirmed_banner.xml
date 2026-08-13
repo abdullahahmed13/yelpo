@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookAlert android:id="@id/banner" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" yelp:alertIconLeft="@drawable/envelope_v2_24x24" yelp:alertIconRight="@drawable/close_v2_24x24" yelp:alertTextPrimary="@string/your_account_is_unconfirmed" yelp:alertTextSecondary="@string/tap_here_account_unconfirmed" style="@style/Cookbook.Alert.Priority.Medium.Error" />
+</FrameLayout>

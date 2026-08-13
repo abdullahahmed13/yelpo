@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/user_profile_layout" android:background="@drawable/selector_white_rect" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookUserPassport android:id="@id/user_passport" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" app:showMoreOptions="false" app:showTimeAgo="false" />
+    <TextView android:textAppearance="@style/CaptionGreyText" android:ellipsize="end" android:id="@id/time_ago" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-1.0dip" android:layout_marginBottom="1.0dip" android:lines="1" android:includeFontPadding="false" android:layout_alignParentRight="true" />
+</RelativeLayout>

@@ -1,0 +1,218 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.carousel",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "CarouselV1-plain-carousel",
+                            "CarouselV1-paginated-carousel"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.vertical-stack.v1",
+                    "parameters": "{\"componentIds\": [\"separator_10\", \"mock-uuid-3\", \"separator_10\", \"mock-uuid-4\", \"separator_10\"], \"hasShadow\": true, \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1, \"borderRadius\": 4, \"backgroundColor\": \"grayscale-white\", \"borderColor\": \"grayscale-gray-regular\"}, \"padding\": {\"top\": 0, \"bottom\": 0, \"left\": 8, \"right\": 8}, \"margin\": {\"top\": 12, \"bottom\": 12, \"left\": 12, \"right\": 12}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "separator_10",
+                    "type": "chaos.experimental.separator.v1",
+                    "parameters": "{\"height\": 10}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-5\"], \"horizontalAlignment\": \"center\", \"verticalAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.experimental.illustration.v1",
+                    "parameters": "{\"data\": {\"name\": \"bars_v2\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/yelp_design_cdn/3d68bed09800/assets/img/category_illustrations/40x40_food_v2_drawable-mdpi.png\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-medium\", \"value\": \"1/2 Off Nachos\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.experimental.vertical-stack.v1",
+                    "parameters": "{\"componentIds\": [\"separator_10\", \"mock-uuid-7\", \"separator_10\", \"mock-uuid-8\", \"separator_10\"], \"hasShadow\": true, \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1, \"borderRadius\": 4, \"backgroundColor\": \"grayscale-white\", \"borderColor\": \"grayscale-gray-regular\"}, \"padding\": {\"top\": 0, \"bottom\": 0, \"left\": 8, \"right\": 8}, \"margin\": {\"top\": 12, \"bottom\": 12, \"left\": 12, \"right\": 12}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-9\"], \"horizontalAlignment\": \"center\", \"verticalAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-9",
+                    "type": "chaos.experimental.illustration.v1",
+                    "parameters": "{\"data\": {\"name\": \"bars_v2\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/yelp_design_cdn/3d68bed09800/assets/img/category_illustrations/40x40_food_v2_drawable-mdpi.png\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-8",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-medium\", \"value\": \"1/2 Off Mozzarella sticks\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-10",
+                    "type": "chaos.experimental.vertical-stack.v1",
+                    "parameters": "{\"componentIds\": [\"separator_10\", \"mock-uuid-11\", \"separator_10\", \"mock-uuid-12\", \"separator_10\"], \"hasShadow\": true, \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1, \"borderRadius\": 4, \"backgroundColor\": \"grayscale-white\", \"borderColor\": \"grayscale-gray-regular\"}, \"padding\": {\"top\": 0, \"bottom\": 0, \"left\": 8, \"right\": 8}, \"margin\": {\"top\": 12, \"bottom\": 12, \"left\": 12, \"right\": 12}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-11",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-13\"], \"horizontalAlignment\": \"center\", \"verticalAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-13",
+                    "type": "chaos.experimental.illustration.v1",
+                    "parameters": "{\"data\": {\"name\": \"bars_v2\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/yelp_design_cdn/3d68bed09800/assets/img/category_illustrations/40x40_food_v2_drawable-mdpi.png\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-12",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-medium\", \"value\": \"$2 Off Buffalo Wings\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-14",
+                    "type": "chaos.experimental.vertical-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-15\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-15",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"heading3-bold\", \"value\": \"Plain Carousel\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "CarouselV1-plain-carousel",
+                    "type": "chaos.experimental.carousel.v1",
+                    "parameters": "{\"headerId\": \"mock-uuid-14\", \"cardIds\": [\"mock-uuid-2\", \"mock-uuid-6\", \"mock-uuid-10\"], \"itemSpacing\": 12, \"webConfiguration\": {\"autoProgressionDelay\": 0, \"imageHeight\": 0, \"itemAlign\": \"center\", \"hideControls\": false, \"controlSize\": \"small\", \"controlPosition\": \"centered\", \"isInfinite\": false, \"disableResizeScrolling\": false}, \"mobileStyle\": {\"defaultCardWidth\": 250, \"type\": \"plain-v1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-16",
+                    "type": "chaos.experimental.vertical-stack.v1",
+                    "parameters": "{\"componentIds\": [\"separator_10\", \"mock-uuid-17\", \"separator_10\", \"mock-uuid-18\", \"separator_10\"], \"hasShadow\": true, \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1, \"borderRadius\": 4, \"backgroundColor\": \"grayscale-white\", \"borderColor\": \"grayscale-gray-regular\"}, \"padding\": {\"top\": 0, \"bottom\": 0, \"left\": 8, \"right\": 8}, \"margin\": {\"top\": 12, \"bottom\": 12, \"left\": 12, \"right\": 12}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-17",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-19\"], \"horizontalAlignment\": \"center\", \"verticalAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-19",
+                    "type": "chaos.experimental.illustration.v1",
+                    "parameters": "{\"data\": {\"name\": \"bars_v2\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/yelp_design_cdn/aaebddd60748/assets/img/category_illustrations/40x40_bars_v2_drawable-mdpi.png\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-18",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-medium\", \"value\": \"$2.50 Off Domestic Pints\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-20",
+                    "type": "chaos.experimental.vertical-stack.v1",
+                    "parameters": "{\"componentIds\": [\"separator_10\", \"mock-uuid-21\", \"separator_10\", \"mock-uuid-22\", \"separator_10\"], \"hasShadow\": true, \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1, \"borderRadius\": 4, \"backgroundColor\": \"grayscale-white\", \"borderColor\": \"grayscale-gray-regular\"}, \"padding\": {\"top\": 0, \"bottom\": 0, \"left\": 8, \"right\": 8}, \"margin\": {\"top\": 12, \"bottom\": 12, \"left\": 12, \"right\": 12}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-21",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-23\"], \"horizontalAlignment\": \"center\", \"verticalAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-23",
+                    "type": "chaos.experimental.illustration.v1",
+                    "parameters": "{\"data\": {\"name\": \"bars_v2\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/yelp_design_cdn/aaebddd60748/assets/img/category_illustrations/40x40_bars_v2_drawable-mdpi.png\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-22",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-medium\", \"value\": \"$1 Off Glasses of Wine\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-24",
+                    "type": "chaos.experimental.vertical-stack.v1",
+                    "parameters": "{\"componentIds\": [\"separator_10\", \"mock-uuid-25\", \"separator_10\", \"mock-uuid-26\", \"separator_10\"], \"hasShadow\": true, \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1, \"borderRadius\": 4, \"backgroundColor\": \"grayscale-white\", \"borderColor\": \"grayscale-gray-regular\"}, \"padding\": {\"top\": 0, \"bottom\": 0, \"left\": 8, \"right\": 8}, \"margin\": {\"top\": 12, \"bottom\": 12, \"left\": 12, \"right\": 12}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-25",
+                    "type": "chaos.experimental.horizontal-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-27\"], \"horizontalAlignment\": \"center\", \"verticalAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-27",
+                    "type": "chaos.experimental.illustration.v1",
+                    "parameters": "{\"data\": {\"name\": \"bars_v2\", \"dimensions\": {\"width\": 100, \"height\": 100}, \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/yelp_design_cdn/aaebddd60748/assets/img/category_illustrations/40x40_bars_v2_drawable-mdpi.png\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-26",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-medium\", \"value\": \"$2 Off Margaritas\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-28",
+                    "type": "chaos.experimental.vertical-stack.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-29\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-29",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"heading3-bold\", \"value\": \"Paginated Carousel\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "CarouselV1-paginated-carousel",
+                    "type": "chaos.experimental.carousel.v1",
+                    "parameters": "{\"headerId\": \"mock-uuid-28\", \"cardIds\": [\"mock-uuid-16\", \"mock-uuid-20\", \"mock-uuid-24\"], \"itemSpacing\": 12, \"webConfiguration\": {\"autoProgressionDelay\": 0, \"imageHeight\": 0, \"itemAlign\": \"center\", \"hideControls\": false, \"controlSize\": \"small\", \"controlPosition\": \"centered\", \"isInfinite\": false, \"disableResizeScrolling\": false}, \"mobileStyle\": {\"contentMode\": \"fill\", \"peekWidth\": 48, \"showPageIndicator\": true, \"type\": \"paginated-v1\"}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.carousel",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

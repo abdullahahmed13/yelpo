@@ -1,0 +1,43 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.blurred-container",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "BlurredContainerV1-use-case-1"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.illustration.v1",
+                    "parameters": "{\"data\": {\"name\": \"svg_illustrations_page_upgrades\", \"dimensions\": {\"width\": 300, \"height\": 300}, \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/yelp_design_cdn/4853c0f527bb/assets/img/svg_illustrations/page_upgrades_300x300_v2_drawable-mdpi.png\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BlurredContainerV1-use-case-1",
+                    "type": "chaos.experimental.blurred-container.v1",
+                    "parameters": "{\"wrappedComponentId\": \"mock-uuid-2\"}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.blurred-container",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:id="@id/choose_business_toolbar" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|enterAlways" app:navigationIcon="@drawable/arrow_left_24x24" app:theme="@style/Theme.Yelp.WhiteToolbar" style="@style/Cookbook.Header" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center_horizontal" android:padding="@dimen/sem_spacing_padding_100x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_400x" android:src="@null" android:contentDescription="@null" />
+        <com.yelp.android.cookbook.CookbookTextView android:gravity="center_horizontal" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/whats_your_relationship_with_the_business_youd_like_to_add" style="@style/Cookbook.TextView.Body1_Display_Medium" />
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/im_a_customer_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/im_a_customer" android:layout_marginStart="@dimen/sem_spacing_padding_400x" android:layout_marginEnd="@dimen/sem_spacing_padding_400x" style="@style/Cookbook.Button.Core.Secondary" />
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/i_work_at_the_business_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/i_work_at_the_business" android:layout_marginStart="@dimen/sem_spacing_padding_400x" android:layout_marginEnd="@dimen/sem_spacing_padding_400x" android:layout_marginVertical="@dimen/sem_spacing_padding_200x" style="@style/Cookbook.Button.Core.Secondary" />
+    </LinearLayout>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

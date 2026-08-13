@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/notify_me_day_selector" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_24" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yelp.android.cookbook.CookbookTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/average_wait_times_colon" style="@style/Cookbook.TextView.Body2_Bold" />
+        <com.yelp.android.widgets.DynamicWidthSpinner android:id="@id/day_spinner" android:background="?selectableItemBackground" android:paddingBottom="@dimen/legacy_cookbook_size_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:spinnerMode="dropdown" android:paddingStart="@dimen/legacy_cookbook_size_8" android:paddingEnd="@dimen/legacy_cookbook_size_8" android:popupElevation="@dimen/toolbar_elevation" />
+    </LinearLayout>
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:layout_gravity="center_horizontal" android:id="@id/business_open_hours" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_24" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/notify_me_day_selector" style="@style/Cookbook.TextView.Body2_Regular" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_16" android:layout_marginBottom="@dimen/legacy_cookbook_size_12" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/business_open_hours">
+        <com.github.mikephil.charting.charts.BarChart android:id="@id/chart" android:layout_width="fill_parent" android:layout_height="@dimen/waitlist_predicted_wait_times_chart_height" />
+        <com.yelp.android.cookbook.CookbookTextView android:layout_gravity="center" android:id="@id/overlay_text" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Cookbook.TextView.Body3_Semibold" />
+    </FrameLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

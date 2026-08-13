@@ -1,0 +1,259 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.chart",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "ChartV3-line-not-stacked",
+                            "ChartV3-line-stacked",
+                            "ChartV3-line-no-legend",
+                            "ChartV3-line-no-legend",
+                            "ChartV3-bar-not-stacked",
+                            "ChartV3-bar-stacked",
+                            "ChartV3-simple-legend",
+                            "ChartV3-stats-legend",
+                            "ChartV3-empty-dataset",
+                            "ChartV2-line-not-stacked",
+                            "ChartV2-line-stacked",
+                            "ChartV2-line-no-legend",
+                            "ChartV2-line-no-legend",
+                            "ChartV2-bar-not-stacked",
+                            "ChartV2-bar-stacked",
+                            "ChartV2-simple-legend",
+                            "ChartV2-stats-legend",
+                            "ChartV2-empty-dataset",
+                            "ChartV1-line-not-stacked",
+                            "ChartV1-line-stacked",
+                            "ChartV1-line-no-legend",
+                            "ChartV1-bar-not-stacked",
+                            "ChartV1-bar-stacked"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [
+                        "mock-uuid-2",
+                        "mock-uuid-3",
+                        "mock-uuid-4",
+                        "mock-uuid-5",
+                        "mock-uuid-6"
+                    ],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV3-line-not-stacked",
+                    "type": "chaos.component.chart.v3",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-7\", \"chartStyle\": \"line\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": false, \"showLegend\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV3-line-stacked",
+                    "type": "chaos.component.chart.v3",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-7\", \"chartStyle\": \"line\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV3-line-no-legend",
+                    "type": "chaos.component.chart.v3",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-7\", \"chartStyle\": \"line\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": false}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV3-bar-not-stacked",
+                    "type": "chaos.component.chart.v3",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-7\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": false, \"showLegend\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV3-bar-stacked",
+                    "type": "chaos.component.chart.v3",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-7\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV3-simple-legend",
+                    "type": "chaos.component.chart.v3",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-7\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true, \"legendType\": \"simple\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV3-stats-legend",
+                    "type": "chaos.component.chart.v3",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-7\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true, \"legendType\": \"statistical\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-8",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"CUSTOM EMPTY CHART COMPONENT!\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV3-empty-dataset",
+                    "type": "chaos.component.chart.v3",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-9\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true, \"legendType\": \"statistical\", \"emptyComponentId\": \"mock-uuid-8\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV2-line-not-stacked",
+                    "type": "chaos.experimental.chart.v2",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-10\", \"chartStyle\": \"line\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": false, \"showLegend\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV2-line-stacked",
+                    "type": "chaos.experimental.chart.v2",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-10\", \"chartStyle\": \"line\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV2-line-no-legend",
+                    "type": "chaos.experimental.chart.v2",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-10\", \"chartStyle\": \"line\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": false}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV2-bar-not-stacked",
+                    "type": "chaos.experimental.chart.v2",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-10\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": false, \"showLegend\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV2-bar-stacked",
+                    "type": "chaos.experimental.chart.v2",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-10\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV2-simple-legend",
+                    "type": "chaos.experimental.chart.v2",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-10\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true, \"legendType\": \"simple\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV2-stats-legend",
+                    "type": "chaos.experimental.chart.v2",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-10\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true, \"legendType\": \"statistical\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-11",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"CUSTOM EMPTY CHART COMPONENT!\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV2-empty-dataset",
+                    "type": "chaos.experimental.chart.v2",
+                    "parameters": "{\"datasetExpressionId\": \"mock-uuid-12\", \"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true, \"legendType\": \"statistical\", \"emptyComponentId\": \"mock-uuid-11\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV1-line-not-stacked",
+                    "type": "chaos.experimental.chart.v1",
+                    "parameters": "{\"chartStyle\": \"line\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": false, \"showLegend\": true, \"datasetExpressionId\": \"mock-uuid-13\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV1-line-stacked",
+                    "type": "chaos.experimental.chart.v1",
+                    "parameters": "{\"chartStyle\": \"line\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true, \"datasetExpressionId\": \"mock-uuid-13\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV1-line-no-legend",
+                    "type": "chaos.experimental.chart.v1",
+                    "parameters": "{\"chartStyle\": \"line\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": false, \"datasetExpressionId\": \"mock-uuid-13\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV1-bar-not-stacked",
+                    "type": "chaos.experimental.chart.v1",
+                    "parameters": "{\"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": false, \"showLegend\": true, \"datasetExpressionId\": \"mock-uuid-13\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ChartV1-bar-stacked",
+                    "type": "chaos.experimental.chart.v1",
+                    "parameters": "{\"chartStyle\": \"vertical-bar\", \"yColumnId\": \"views\", \"xColumnId\": \"date\", \"groupByColumnId\": \"attribution\", \"isStacked\": true, \"showLegend\": true, \"datasetExpressionId\": \"mock-uuid-13\"}"
+                }
+            ],
+            "expressionsJson": [
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-dataset-v3\", \"type\": \"dataset\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-9",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-empty-dataset\", \"type\": \"dataset\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-10",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-dataset-v2\", \"type\": \"dataset\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-12",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-empty-dataset\", \"type\": \"dataset\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonExpression",
+                    "identifier": "mock-uuid-13",
+                    "type": "chaos.experimental.property-reference.v1",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-dataset\", \"type\": \"dataset\"}}"
+                }
+            ],
+            "actionsJson": [
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.set-dataset-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-dataset-v3\", \"type\": \"dataset\"}, \"dataset\": {\"datasetType\": \"chaos.ephemeral.v1\", \"columnIds\": [\"views\", \"attribution\", \"date\"], \"columnTypes\": [{\"columnId\": \"views\", \"dataType\": \"integer\"}, {\"columnId\": \"attribution\", \"dataType\": \"string\"}, {\"columnId\": \"organic\", \"dataType\": \"string\"}], \"rows\": [{\"views\": {\"dataType\": \"integer\", \"data\": \"100\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-01\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"200\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-02\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"300\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-03\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"400\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-04\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"500\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-05\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"150\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-01\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"250\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-02\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"350\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-03\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"450\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-04\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"550\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-05\"}}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.experimental.set-dataset-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-empty-dataset\", \"type\": \"dataset\"}, \"dataset\": {\"datasetType\": \"chaos.ephemeral.v1\", \"columnIds\": [\"views\", \"attribution\", \"date\"], \"columnTypes\": [{\"columnId\": \"views\", \"dataType\": \"integer\"}, {\"columnId\": \"attribution\", \"dataType\": \"string\"}, {\"columnId\": \"organic\", \"dataType\": \"string\"}], \"rows\": []}}"
+                },
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.experimental.set-dataset-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-dataset-v2\", \"type\": \"dataset\"}, \"dataset\": {\"datasetType\": \"chaos.ephemeral.v1\", \"columnIds\": [\"views\", \"attribution\", \"date\"], \"columnTypes\": [{\"columnId\": \"views\", \"dataType\": \"integer\"}, {\"columnId\": \"attribution\", \"dataType\": \"string\"}, {\"columnId\": \"organic\", \"dataType\": \"string\"}], \"rows\": [{\"views\": {\"dataType\": \"integer\", \"data\": \"100\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-01\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"200\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-02\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"300\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-03\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"400\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-04\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"500\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-05\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"150\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-01\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"250\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-02\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"350\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-03\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"450\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-04\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"550\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-05\"}}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.experimental.set-dataset-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-empty-dataset\", \"type\": \"dataset\"}, \"dataset\": {\"datasetType\": \"chaos.ephemeral.v1\", \"columnIds\": [\"views\", \"attribution\", \"date\"], \"columnTypes\": [{\"columnId\": \"views\", \"dataType\": \"integer\"}, {\"columnId\": \"attribution\", \"dataType\": \"string\"}, {\"columnId\": \"organic\", \"dataType\": \"string\"}], \"rows\": []}}"
+                },
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.experimental.set-dataset-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.datasets.mocks-example-dataset\", \"type\": \"dataset\"}, \"dataset\": {\"datasetType\": \"chaos.ephemeral.v1\", \"columnIds\": [\"views\", \"attribution\", \"date\"], \"columnTypes\": [{\"columnId\": \"views\", \"dataType\": \"integer\"}, {\"columnId\": \"attribution\", \"dataType\": \"string\"}, {\"columnId\": \"organic\", \"dataType\": \"string\"}], \"rows\": [{\"views\": {\"dataType\": \"integer\", \"data\": \"100\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-01\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"200\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-02\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"300\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-03\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"400\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-04\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"500\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"organic\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-05\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"150\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-01\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"250\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-02\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"350\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-03\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"450\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-04\"}}, {\"views\": {\"dataType\": \"integer\", \"data\": \"550\"}, \"attribution\": {\"dataType\": \"string\", \"data\": \"ads\"}, \"date\": {\"dataType\": \"string\", \"data\": \"2025-01-05\"}}]}}"
+                }
+            ],
+            "initialViewId": "common.public.internal.mocks.chaos.component.chart",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

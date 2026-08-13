@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="?leftGapSize" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingRight="?rightGapSize" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textAppearance="@style/BodyBlackExtraLightText" android:id="@id/details" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        <View android:id="@id/divider" android:background="@color/gray_light_interface" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" />
+        <TextView android:id="@id/website" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:id="@id/tickets_website" android:paddingTop="@dimen/sem_spacing_padding_200x" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</ScrollView>

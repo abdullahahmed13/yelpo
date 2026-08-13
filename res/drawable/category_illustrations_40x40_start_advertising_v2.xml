@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="40.0dip" android:width="40.0dip" android:viewportWidth="40.0" android:viewportHeight="40.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#ffeeeeef" android:pathData="M37,2L19,2C18.448,2 18,2.448 18,3L18,7 30,7 30,13 37,13C37.552,13 38,12.552 38,12L38,3C38,2.448 37.552,2 37,2zM12,32L14,27 4,27 4,37C4,37.552 4.448,38 5,38L18,38C18.552,38 19,37.552 19,37L19,32 12,32z" android:fillType="nonZero" />
+    <path android:fillColor="#ff2b273c" android:pathData="M28,6L5,6C3.343,6 2,7.343 2,9L2,25C2,26.657 3.343,28 5,28L12.63,28L11.08,31.61C10.949,31.919 10.982,32.272 11.167,32.552C11.352,32.831 11.665,33 12,33L21,33C21.335,33 21.648,32.831 21.833,32.552C22.018,32.272 22.051,31.919 21.92,31.61L20.37,28L22.44,28L22.44,26L5,26C4.448,26 4,25.552 4,25L4,24L22.44,24L22.44,22L4,22L4,9C4,8.448 4.448,8 5,8L28,8C28.552,8 29,8.448 29,9L29,16.5L31,16.5L31,9C31,7.343 29.657,6 28,6ZM19.48,31L13.48,31L14.76,28L18.16,28L19.48,31Z" android:fillType="nonZero" />
+    <path android:fillColor="#fff43939" android:pathData="M6.5,15L9.5,15A0.5,0.5 0,0 1,10 15.5L10,19.5A0.5,0.5 0,0 1,9.5 20L6.5,20A0.5,0.5 0,0 1,6 19.5L6,15.5A0.5,0.5 0,0 1,6.5 15z" android:fillType="nonZero" />
+    <path android:fillColor="#fff43939" android:pathData="M12.5,13L15.5,13A0.5,0.5 0,0 1,16 13.5L16,19.5A0.5,0.5 0,0 1,15.5 20L12.5,20A0.5,0.5 0,0 1,12 19.5L12,13.5A0.5,0.5 0,0 1,12.5 13z" android:fillType="nonZero" />
+    <path android:fillColor="#fff43939" android:pathData="M18.5,10L21.5,10A0.5,0.5 0,0 1,22 10.5L22,19.5A0.5,0.5 0,0 1,21.5 20L18.5,20A0.5,0.5 0,0 1,18 19.5L18,10.5A0.5,0.5 0,0 1,18.5 10z" android:fillType="nonZero" />
+    <path android:fillColor="#ff2b273c" android:pathData="M34.94,38L26.94,38C25.283,38 23.94,36.657 23.94,35L23.94,21C23.94,19.343 25.283,18 26.94,18L34.94,18C36.597,18 37.94,19.343 37.94,21L37.94,35C37.94,36.657 36.597,38 34.94,38ZM26.94,20C26.388,20 25.94,20.448 25.94,21L25.94,35C25.94,35.552 26.388,36 26.94,36L34.94,36C35.492,36 35.94,35.552 35.94,35L35.94,21C35.94,20.448 35.492,20 34.94,20L26.94,20Z" android:fillType="nonZero" />
+    <path android:fillColor="#fff43939" android:pathData="M28,22h6v12h-6z" android:fillType="nonZero" />
+</vector>

@@ -1,0 +1,76 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.gradient-container",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "GradientContainerV1-gradient-basic",
+                            "GradientContainerV1-gradient-red-finish",
+                            "GradientContainerV1-gradient-red-start",
+                            "GradientContainerV1-gradient-red-start"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Basic\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "GradientContainerV1-gradient-basic",
+                    "type": "chaos.component.gradient-container.v1",
+                    "parameters": "{\"wrappedComponentId\": \"mock-uuid-2\", \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Red finish\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "GradientContainerV1-gradient-red-finish",
+                    "type": "chaos.component.gradient-container.v1",
+                    "parameters": "{\"wrappedComponentId\": \"mock-uuid-3\", \"endColor\": {\"color\": \"ui-red-regular\", \"alpha\": 1.0}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Red start\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "GradientContainerV1-gradient-red-start",
+                    "type": "chaos.component.gradient-container.v1",
+                    "parameters": "{\"wrappedComponentId\": \"mock-uuid-5\", \"startColor\": {\"color\": \"ui-red-regular\", \"alpha\": 1.0}, \"endColor\": {\"color\": \"ui-red-regular\", \"alpha\": 1.0}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Red start &amp; finish\"}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.gradient-container",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

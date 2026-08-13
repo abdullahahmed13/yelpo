@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/sem_color_bg_default" android:paddingLeft="@dimen/sem_spacing_padding_400x" android:paddingTop="@dimen/sem_spacing_padding_400x" android:paddingRight="@dimen/sem_spacing_padding_400x" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/TitleText" android:gravity="center" android:layout_gravity="center" android:id="@id/raq_after_call_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_400x" android:text="@string/raq_after_call_title" />
+    <TextView android:textAppearance="@style/BodyText" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:text="@string/raq_after_call_info_text" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/raq_action_button" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_400x" android:text="@string/request_a_quote" style="@style/Cookbook.Button.Core.Primary" />
+</LinearLayout>

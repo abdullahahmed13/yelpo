@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/user_reservation_list_no_upcoming" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/header_title" android:background="@color/gray_extra_light_interface" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?minorListSeparatorTextViewStyle" />
+    <com.yelp.android.ui.widgets.SpannableLinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:position="left|right" style="?sublistCell">
+        <ImageView android:layout_width="wrap_content" android:layout_height="@dimen/no_reservations_logo_size" android:contentDescription="@null" yelp:srcCompat="@null" />
+        <TextView android:textAppearance="@style/BodyGreyText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:text="@string/no_upcoming_reservation" />
+        <TextView android:textAppearance="@style/BodyGreyText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:text="@string/book_reservation" />
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/make_reservation" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" android:text="@string/make_a_reservation" style="@style/Cookbook.Button.Core.Ghost" />
+    </com.yelp.android.ui.widgets.SpannableLinearLayout>
+</LinearLayout>

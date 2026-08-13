@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.ui.activities.settings.PreferenceView android:id="@id/clear_history_text_button" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:preferenceDefault="false" yelp:preferenceRequireLogin="false" yelp:preferenceTitleText="@string/clear_history" />
+    <com.yelp.android.ui.activities.settings.PreferenceTextView android:id="@id/clear_history_tos" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:preferenceDefault="false" yelp:preferenceKey="@string/key_clear_history_tos" yelp:preferenceRequireLogin="false" />
+</merge>

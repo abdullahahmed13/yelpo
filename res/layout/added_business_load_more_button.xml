@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/legacy_cookbook_size_24" android:paddingVertical="@dimen/legacy_cookbook_size_12"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/load_more_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/load_more" style="@style/Cookbook.Button.Core.Secondary" />
+</androidx.constraintlayout.widget.ConstraintLayout>

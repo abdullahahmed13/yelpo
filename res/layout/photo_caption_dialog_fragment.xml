@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/dlg_photocaption_llMain" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:paddingLeft="?leftGapSize" android:paddingRight="?rightGapSize" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/photo" android:layout_width="fill_parent" android:layout_height="200.0dip" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:contentDescription="@null" />
+            <EditText android:id="@id/caption" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:hint="@string/dlg_add_photo_caption_hint" android:maxLines="1" android:inputType="textCapSentences|textAutoCorrect" android:imeOptions="actionDone" android:autofillHints="" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:orientation="horizontal" android:id="@id/primary_photo" android:paddingLeft="?leftGapSize" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingRight="?rightGapSize" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@id/primary_photo_checkbox" android:background="@drawable/btn_check" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
+        <TextView android:id="@id/check_box_text" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/make_primary_photo" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/large_gap_minus_one" android:foreground="?selectableItemBackground"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/sem_color_divider_default" android:layout_width="fill_parent" android:layout_height="@dimen/divider_height" android:layout_alignParentTop="true" />
+    <TextView android:textSize="14.0sp" android:id="@id/sort_option_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_300x" android:layout_marginBottom="@dimen/sem_spacing_padding_300x" android:layout_alignParentLeft="true" android:layout_centerVertical="true" android:fontFamily="sans-serif" />
+    <RadioButton android:id="@id/sort_option_radio_button" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_400x" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/RadioButton" />
+</RelativeLayout>

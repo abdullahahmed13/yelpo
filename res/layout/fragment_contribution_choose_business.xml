@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookConstraintLayout android:orientation="vertical" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include app:layout_constraintTop_toTopOf="parent" layout="@layout/toolbar_layout" />
+    <com.yelp.android.cookbook.CookbookSearchBox android:id="@id/search_box" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/legacy_cookbook_size_20" app:layout_constraintTop_toBottomOf="@id/toolbar" app:searchBox_Icon="@drawable/search_v2_24x24" />
+    <View android:id="@id/divider" android:background="@color/ref_color_gray_200" android:layout_width="fill_parent" android:layout_height="@dimen/ref_divider_width_200x" android:layout_marginTop="@dimen/legacy_cookbook_size_16" app:layout_constraintTop_toBottomOf="@id/search_box" />
+    <com.yelp.android.ui.widgets.recyclerview.YelpRecyclerView android:id="@id/recycler_view" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="0.0dip" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/divider" />
+    <com.yelp.android.ui.panels.PanelLoading android:id="@id/loading_overlay" android:background="@color/sem_color_bg_default" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="0.0dip" android:contentDescription="@string/loading_dot_dot_dot" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/divider" />
+</com.yelp.android.cookbook.CookbookConstraintLayout>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookPill android:id="@id/group_pill_item" android:layout_width="wrap_content" android:layout_height="@dimen/legacy_cookbook_size_40" android:layout_marginEnd="@dimen/legacy_cookbook_size_8" android:layout_marginVertical="@dimen/legacy_cookbook_size_8" app:pillText="@string/search_tag_filter_price" style="@style/Cookbook.Pill"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

@@ -1,0 +1,268 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.button",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "ButtonV2-disabled",
+                            "ButtonV2-primary-standard",
+                            "ButtonV2-primary-large",
+                            "ButtonV2-primary-small",
+                            "ButtonV2-primary-header-standard",
+                            "ButtonV2-primary-header-large",
+                            "ButtonV2-primary-header-small",
+                            "ButtonV2-secondary-standard",
+                            "ButtonV2-secondary-large",
+                            "ButtonV2-secondary-small",
+                            "ButtonV2-secondary-biz-standard",
+                            "ButtonV2-secondary-biz-large",
+                            "ButtonV2-secondary-biz-small",
+                            "ButtonV2-tertiary-standard",
+                            "ButtonV2-tertiary-large",
+                            "ButtonV2-tertiary-small",
+                            "ButtonV2-with-icon-leading",
+                            "ButtonV2-with-icon-trailing",
+                            "ButtonV1-disabled",
+                            "ButtonV1-primary-standard",
+                            "ButtonV1-primary-large",
+                            "ButtonV1-primary-small",
+                            "ButtonV1-primary-header-standard",
+                            "ButtonV1-primary-header-large",
+                            "ButtonV1-primary-header-small",
+                            "ButtonV1-secondary-standard",
+                            "ButtonV1-secondary-large",
+                            "ButtonV1-secondary-small",
+                            "ButtonV1-secondary-biz-standard",
+                            "ButtonV1-secondary-biz-large",
+                            "ButtonV1-secondary-biz-small",
+                            "ButtonV1-tertiary-standard",
+                            "ButtonV1-tertiary-large",
+                            "ButtonV1-tertiary-small"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-disabled",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"ButtonV2-Disabled\", \"type\": \"primary\", \"isDisabled\": true, \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"V2 onClick: Disabled Button\\\"}\", \"identifier\": \"mock-uuid-2\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-primary-standard",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"primary-standard\", \"type\": \"primary\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-3\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-primary-large",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"primary-large\", \"type\": \"primary\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-4\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-primary-small",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"primary-small\", \"type\": \"primary\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-5\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-primary-header-standard",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"primary-header-standard\", \"type\": \"primary-header\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-header-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-6\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-primary-header-large",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"primary-header-large\", \"type\": \"primary-header\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-header-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-7\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-primary-header-small",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"primary-header-small\", \"type\": \"primary-header\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-header-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-8\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-secondary-standard",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"secondary-standard\", \"type\": \"secondary\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-9\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-secondary-large",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"secondary-large\", \"type\": \"secondary\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-10\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-secondary-small",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"secondary-small\", \"type\": \"secondary\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-11\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-secondary-biz-standard",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"secondary-biz-standard\", \"type\": \"secondary-biz\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-biz-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-12\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-secondary-biz-large",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"secondary-biz-large\", \"type\": \"secondary-biz\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-biz-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-13\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-secondary-biz-small",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"secondary-biz-small\", \"type\": \"secondary-biz\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-biz-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-14\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-tertiary-standard",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"tertiary-standard\", \"type\": \"tertiary\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: tertiary-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-15\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-tertiary-large",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"tertiary-large\", \"type\": \"tertiary\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: tertiary-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-16\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-tertiary-small",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"tertiary-small\", \"type\": \"tertiary\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: tertiary-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-17\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-with-icon-leading",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"ButtonV2-button-with-icon-leading\", \"type\": \"primary\", \"icon\": {\"data\": {\"name\": \"pencil\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/bbce66d6aad0/android/drawable-mdpi/pencil_v2_16x16.png\"}}, \"iconPosition\": \"leading\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: button-v2-with-icon-leading\\\"}\", \"identifier\": \"mock-uuid-18\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV2-with-icon-trailing",
+                    "type": "chaos.experimental.button.v2",
+                    "parameters": "{\"data\": {\"text\": \"ButtonV2-button-with-icon-trailing\", \"type\": \"primary\", \"icon\": {\"data\": {\"name\": \"pencil\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/bbce66d6aad0/android/drawable-mdpi/pencil_v2_16x16.png\"}}, \"iconPosition\": \"trailing\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: V2-button-with-icon-trailing\\\"}\", \"identifier\": \"mock-uuid-19\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-disabled",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"ButtonV1-Disabled\", \"type\": \"primary\", \"isDisabled\": true, \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"V2 onClick: Disabled Button\\\"}\", \"identifier\": \"mock-uuid-20\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-primary-standard",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"primary-standard\", \"type\": \"primary\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-21\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-primary-large",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"primary-large\", \"type\": \"primary\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-22\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-primary-small",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"primary-small\", \"type\": \"primary\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-23\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-primary-header-standard",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"primary-header-standard\", \"type\": \"primary-header\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-header-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-24\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-primary-header-large",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"primary-header-large\", \"type\": \"primary-header\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-header-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-25\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-primary-header-small",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"primary-header-small\", \"type\": \"primary-header\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: primary-header-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-26\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-secondary-standard",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"secondary-standard\", \"type\": \"secondary\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-27\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-secondary-large",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"secondary-large\", \"type\": \"secondary\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-28\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-secondary-small",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"secondary-small\", \"type\": \"secondary\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-29\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-secondary-biz-standard",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"secondary-biz-standard\", \"type\": \"secondary-biz\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-biz-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-30\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-secondary-biz-large",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"secondary-biz-large\", \"type\": \"secondary-biz\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-biz-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-31\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-secondary-biz-small",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"secondary-biz-small\", \"type\": \"secondary-biz\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: secondary-biz-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-32\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-tertiary-standard",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"tertiary-standard\", \"type\": \"tertiary\", \"size\": \"standard\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: tertiary-ButtonSize.STANDARD\\\"}\", \"identifier\": \"mock-uuid-33\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-tertiary-large",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"tertiary-large\", \"type\": \"tertiary\", \"size\": \"large\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: tertiary-ButtonSize.LARGE\\\"}\", \"identifier\": \"mock-uuid-34\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ButtonV1-tertiary-small",
+                    "type": "chaos.experimental.button.v1",
+                    "parameters": "{\"data\": {\"text\": \"tertiary-small\", \"type\": \"tertiary\", \"size\": \"small\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: tertiary-ButtonSize.SMALL\\\"}\", \"identifier\": \"mock-uuid-35\"}]}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.button",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

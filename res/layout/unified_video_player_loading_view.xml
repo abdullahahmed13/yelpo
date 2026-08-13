@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <View android:id="@id/loading_overlay" android:background="@color/black_alpha_30_interface_v2" android:visibility="gone" android:layout_width="0.0dip" android:layout_height="0.0dip" yelp:layout_constraintBottom_toBottomOf="parent" yelp:layout_constraintEnd_toEndOf="parent" yelp:layout_constraintStart_toStartOf="parent" yelp:layout_constraintTop_toTopOf="parent" />
+    <com.yelp.android.cookbook.CookbookSpinner android:id="@id/loading_spinner" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" yelp:layout_constraintBottom_toBottomOf="@id/loading_overlay" yelp:layout_constraintEnd_toEndOf="@id/loading_overlay" yelp:layout_constraintStart_toStartOf="@id/loading_overlay" yelp:layout_constraintTop_toTopOf="@id/loading_overlay" style="@style/Cookbook.Spinner.White.Medium" />
+</com.yelp.android.cookbook.CookbookConstraintLayout>

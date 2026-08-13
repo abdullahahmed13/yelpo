@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:icon="@null" android:id="@id/talk_refresh" android:title="@string/refresh" app:showAsAction="ifRoom" />
+    <item android:icon="@null" android:id="@id/talk_new_conversation" android:title="@string/start_new_conversation" app:showAsAction="ifRoom" />
+    <item android:icon="@android:drawable/ic_menu_preferences" android:id="@id/talk_settings" android:title="@string/settings_location" />
+</menu>

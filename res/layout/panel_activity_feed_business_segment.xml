@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/business_image" android:layout_width="@dimen/medium_photo_size" android:layout_height="@dimen/medium_photo_size" android:src="@null" android:layout_alignParentLeft="true" yelp:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+    <ImageView android:id="@id/bookmark_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/save_outline_24x24" android:textOn="" android:textOff="" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/action_bookmark" />
+    <LinearLayout android:orientation="vertical" android:id="@id/rating_holder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_toLeftOf="@id/bookmark_button" android:layout_toRightOf="@id/business_image" android:layout_centerVertical="true">
+        <TextView android:textAppearance="@style/TitleText" android:id="@id/business_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.yelp.android.cookbook.CookbookReviewRibbon android:id="@id/business_rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_50x" android:contentDescription="@null" style="@style/Cookbook.ReviewRibbon.Small" />
+            <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/business_rating_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ref_spacing_50x" android:layout_marginStart="@dimen/legacy_cookbook_size_4" style="@style/Cookbook.TextView.Body3_Regular" />
+            <TextView android:textAppearance="@style/CaptionGreyText" android:gravity="center_vertical" android:id="@id/business_review_photo_count" android:paddingTop="1.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_100x" android:lines="1" android:includeFontPadding="false" android:drawableLeft="@drawable/camera_24x24" android:drawablePadding="@dimen/sem_spacing_padding_100x" />
+        </LinearLayout>
+        <TextView android:textAppearance="@style/CaptionGreyText" android:id="@id/neighborhood_and_city" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    </LinearLayout>
+</merge>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/nominee_layout" android:background="@drawable/list_cell_outline_top_and_bottom" android:padding="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:transitionName="sharedButton">
+        <ImageView android:id="@id/nominee_photo" android:layout_width="@dimen/thumbnail_photo_size" android:layout_height="@dimen/thumbnail_photo_size" android:contentDescription="@null" android:layout_alignParentStart="true" android:transitionName="sharedPhoto" />
+        <TextView android:textAppearance="@style/TitleText" android:id="@id/nominee_name" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/yourself" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sem_spacing_padding_300x" android:layout_toEndOf="@id/nominee_photo" android:transitionName="sharedName" />
+        <ImageView android:id="@id/close_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_centerVertical="true" android:contentDescription="@string/cancel" android:layout_marginEnd="@dimen/sem_spacing_padding_200x" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/slide_up_frame" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0">
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/white_cell_with_bottom_border" android:layout_width="fill_parent" android:layout_height="45.0dip">
+            <TextView android:textAppearance="@style/TitleText" android:gravity="center" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="@string/elite_squad" />
+            <Spinner android:textAppearance="@style/BodyText" android:layout_gravity="end" android:id="@id/market_spinner" android:background="@drawable/yelp_holo_spinner_selector" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginEnd="@dimen/sem_spacing_padding_200x" />
+        </LinearLayout>
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <EditText android:textAppearance="@style/BodyText" android:gravity="start|top" android:id="@id/recommendation_text" android:background="@color/sem_color_bg_default" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="@string/elite_material" android:layout_toLeftOf="@id/counter" android:inputType="textCapSentences|textAutoCorrect|textMultiLine" />
+            <TextView android:textAppearance="@style/BodyText" android:id="@id/counter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" android:layout_alignParentTop="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</LinearLayout>

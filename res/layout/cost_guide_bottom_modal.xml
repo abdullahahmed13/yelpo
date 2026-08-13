@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/BottomSheetStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="end" android:id="@id/dismiss_button" android:background="@drawable/close_24x24" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_16" android:contentDescription="@string/close_icon" android:layout_marginEnd="@dimen/legacy_cookbook_size_16" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/legacy_cookbook_size_16" style="@style/Cookbook.TextView.Header3" />
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/desc" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_16" android:layout_marginEnd="@dimen/legacy_cookbook_size_16" style="@style/Cookbook.TextView.Body1_Regular" />
+    <com.yelp.android.cookbook.CookbookButton android:gravity="center" android:id="@id/got_it_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/legacy_cookbook_size_16" android:text="@string/got_it" style="@style/Cookbook.Button.Core.Primary" />
+</LinearLayout>

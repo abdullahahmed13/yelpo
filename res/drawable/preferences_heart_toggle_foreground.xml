@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:drawable="@drawable/personalization_heart_24x24" android:insetLeft="@dimen/heart_toggle_start_end_margin" android:insetRight="@dimen/heart_toggle_start_end_margin" android:insetTop="@dimen/heart_toggle_top_margin" android:insetBottom="@dimen/heart_toggle_bottom_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

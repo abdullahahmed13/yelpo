@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookConstraintLayout android:id="@id/constraint_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.ui.widgets.recyclerview.YelpRecyclerView android:id="@id/recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="@id/constraint_layout" />
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/close_button" android:padding="@dimen/legacy_cookbook_size_20" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/close_v2_24x24" android:contentDescription="@string/close" app:layout_constraintEnd_toEndOf="@id/constraint_layout" app:layout_constraintTop_toTopOf="@id/constraint_layout" />
+</com.yelp.android.cookbook.CookbookConstraintLayout>

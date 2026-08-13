@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/ask_question_appbar_layout" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content" android:translationZ="@dimen/toolbar_elevation" android:elevation="@dimen/toolbar_elevation" app:theme="@style/WhiteToolbar">
+        <androidx.appcompat.widget.Toolbar android:id="@id/ask_question_toolbar" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/actionbar_height" app:theme="@style/WhiteToolbar" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_below="@id/ask_question_appbar_layout">
+        <EditText android:textAppearance="@style/BodyText" android:gravity="top" android:id="@id/question_edit_text" android:background="@drawable/white_cell_with_full_divider" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="0.0dip" android:hint="@string/ask_a_question_hint" android:scrollHorizontally="false" android:layout_weight="1.0" android:inputType="textCapSentences|textMultiLine" />
+        <TextView android:textAppearance="@style/CaptionGreyText" android:id="@id/reminder_message" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" />
+        <RelativeLayout android:id="@id/notify_section" android:background="@drawable/white_cell_with_top_and_bottom_border" android:padding="@dimen/sem_spacing_padding_200x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x">
+            <include layout="@layout/business_question_notify" />
+        </RelativeLayout>
+        <Button android:id="@id/submit_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" android:text="@string/post_question" style="@style/Widget.Button.YoniStyle.Green" />
+    </LinearLayout>
+    <Button android:id="@id/finish_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" android:text="@string/done" android:layout_alignParentBottom="true" />
+</RelativeLayout>

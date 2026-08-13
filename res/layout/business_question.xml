@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.ui.widgets.SpannableRelativeLayout android:id="@id/business_question" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" yelp:position="left|right" style="?sublistCell">
+        <FrameLayout android:id="@id/passport_wrapper" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/yelp_passport" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <com.yelp.android.cookbook.CookbookImageView android:id="@id/logo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/yelp_logo_desktop_default" yelp:layout_constraintStart_toStartOf="parent" yelp:layout_constraintTop_toTopOf="parent" />
+                <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/yelp_passport_date" android:layout_width="wrap_content" android:layout_height="wrap_content" yelp:layout_constraintEnd_toEndOf="parent" yelp:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body3_Regular" />
+                <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/by_line" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/preseed_by_line" android:drawablePadding="@dimen/ref_spacing_150x" android:drawableEnd="@drawable/info_v2_16x16" android:drawableTint="@color/ref_color_gray_600" yelp:layout_constraintStart_toStartOf="parent" yelp:layout_constraintTop_toBottomOf="@id/logo" style="@style/Cookbook.TextView.Body3_Semibold" />
+                <View android:id="@id/divider" android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginTop="@dimen/sem_spacing_padding_200x" yelp:layout_constraintTop_toBottomOf="@id/by_line" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <include layout="@layout/business_question_answer_passport" />
+        </FrameLayout>
+        <TextView android:textAppearance="@style/BodyText" android:textStyle="bold" android:id="@id/question_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_below="@id/passport_wrapper" />
+        <Button android:id="@id/answer_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:text="@string/answer" android:layout_below="@id/question_text" style="@style/Widget.Button" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/question_actions" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_below="@id/question_text">
+            <Button android:id="@id/edit_question" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/edit_question" android:layout_weight="1.0" style="@style/Widget.Button" />
+            <View android:id="@id/button_separator" android:background="@color/transparent" android:layout_width="@dimen/sem_spacing_padding_100x" android:layout_height="wrap_content" />
+            <Button android:id="@id/delete_question" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/remove_question" android:layout_weight="1.0" style="@style/Widget.Button" />
+        </LinearLayout>
+    </com.yelp.android.ui.widgets.SpannableRelativeLayout>
+    <com.yelp.android.ui.widgets.SpannableRelativeLayout android:id="@id/notify_section" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" yelp:position="left|right" style="?sublistCell">
+        <include layout="@layout/business_question_notify" />
+    </com.yelp.android.ui.widgets.SpannableRelativeLayout>
+    <com.yelp.android.ui.widgets.SpannableRelativeLayout android:id="@id/answered" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" yelp:position="left|right" style="?sublistCell">
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/answered_user_photo" android:layout_width="?passportUserPhotoSize" android:layout_height="?passportUserPhotoSize" android:layout_marginRight="@dimen/default_image_gap_size" android:layout_alignParentLeft="true" android:layout_centerVertical="true" yelp:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/arrow" android:layout_toRightOf="@id/answered_user_photo" android:layout_centerVertical="true">
+            <TextView android:textAppearance="@style/BodyText" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/youve_answered_this_question" />
+            <TextView android:textAppearance="@style/CaptionText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/see_your_answer" />
+        </LinearLayout>
+        <ImageView android:id="@id/arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@null" />
+    </com.yelp.android.ui.widgets.SpannableRelativeLayout>
+</LinearLayout>

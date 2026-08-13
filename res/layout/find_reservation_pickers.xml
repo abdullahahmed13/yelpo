@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <EditText android:textAppearance="@style/BodyText" android:id="@id/reservation_party_picker" android:paddingBottom="@dimen/sem_spacing_padding_400x" android:focusable="true" android:focusableInTouchMode="false" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableRight="@drawable/triangle_down_18x18" android:layout_weight="1.0" android:inputType="none" />
+    <EditText android:textAppearance="@style/BodyText" android:id="@id/reservation_calender_picker" android:paddingBottom="@dimen/sem_spacing_padding_400x" android:focusable="true" android:focusableInTouchMode="false" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:drawableRight="@drawable/triangle_down_18x18" android:layout_weight="1.0" android:inputType="none" />
+    <EditText android:textAppearance="@style/BodyText" android:id="@id/reservation_time_picker" android:paddingBottom="@dimen/sem_spacing_padding_400x" android:focusable="true" android:focusableInTouchMode="false" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:drawableRight="@drawable/triangle_down_18x18" android:layout_weight="1.0" android:inputType="none" />
+</merge>

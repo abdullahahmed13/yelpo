@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/single_reaction_linear_layout" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_gravity="center_horizontal" android:id="@id/reaction_pill_frame_layout" android:layout_width="@dimen/reaction_layout_width" android:layout_height="@dimen/reaction_layout_height">
+        <com.google.android.material.imageview.ShapeableImageView android:layout_gravity="center" android:id="@id/reaction_pill_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:adjustViewBounds="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </FrameLayout>
+    <com.yelp.android.cookbook.CookbookTextView android:textSize="@dimen/reaction_text_font_size" android:id="@id/reaction_pill_text_view" android:layout_width="@dimen/reaction_text_view_width" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_4" android:fontFamily="@font/open_sans_regular" style="@style/Cookbook.TextView.Body3_Semibold" />
+</LinearLayout>

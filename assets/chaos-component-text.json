@@ -1,0 +1,359 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.text",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "TextV5-basic-text",
+                            "TextV5-center-text",
+                            "TextV5-right-text",
+                            "TextV5-red",
+                            "TextV5-with-link",
+                            "TextV5-with-link-color",
+                            "TextV5-with-link-underlined",
+                            "TextV5-allow-text-selection",
+                            "TextV5-truncation-end",
+                            "TextV5-truncation-clipped",
+                            "TextV5-with-link-underlined-on-hover",
+                            "TextV5-with-link-underlined-on-hover-red",
+                            "TextV4-basic-text",
+                            "TextV4-center-text",
+                            "TextV4-right-text",
+                            "TextV4-red",
+                            "TextV4-with-link",
+                            "TextV4-with-link-color",
+                            "TextV4-with-link-underlined",
+                            "TextV4-allow-text-selection",
+                            "TextV4-truncation-end",
+                            "TextV4-truncation-clipped",
+                            "TextV4-with-link-underlined-on-hover",
+                            "TextV4-with-link-underlined-on-hover-red",
+                            "TextV3-basic-text",
+                            "TextV3-center-text",
+                            "TextV3-right-text",
+                            "TextV3-red",
+                            "TextV3-with-link",
+                            "TextV3-with-link-color",
+                            "TextV3-with-link-underlined",
+                            "TextV3-allow-text-selection",
+                            "TextV3-truncation-end",
+                            "TextV3-truncation-clipped",
+                            "TextV2-basic-text",
+                            "TextV2-center-text",
+                            "TextV2-right-text",
+                            "TextV2-red",
+                            "TextV2-with-link",
+                            "TextV2-with-link-color",
+                            "TextV2-with-link-underlined",
+                            "TextV2-allow-text-selection",
+                            "TextV1-basic-text",
+                            "TextV1-center-text",
+                            "TextV1-right-text",
+                            "TextV1-red",
+                            "TextV1-with-link"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-basic-text",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Basic Text\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-center-text",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Center Text\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-right-text",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Right Text\", \"textAlignment\": \"right\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-red",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Red Text\", \"color\": \"ui-red-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-with-link",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"<a href=\\\"yelp_link\\\">Link</a><a></a>\", \"autoLinkEnabled\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-2\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-with-link-color",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be red: <a href=\\\"yelp_link\\\">Red Link</a><a></a>\", \"linkColor\": \"ui-red-regular\", \"autoLinkEnabled\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-3\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-with-link-underlined",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be underlined: <a href=\\\"yelp_link\\\">Underline Link</a><a></a>\", \"autoLinkEnabled\": true, \"shouldUnderlineLinks\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-4\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-allow-text-selection",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Text Selection allowed\", \"allowTextSelection\": true}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-truncation-end",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Truncation at the end of 1 line of text. Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent lacus feugiat amet commodo dolor at metus.\", \"truncationConfig\": {\"mobileMaxLines\": 1, \"maxLines\": 1, \"truncationType\": \"end\"}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-truncation-clipped",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Truncation clip after 1 line of text. Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent lacus feugiat amet commodo dolor at metus.\", \"truncationConfig\": {\"mobileMaxLines\": 1, \"maxLines\": 1, \"truncationType\": \"clip\"}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-with-link-underlined-on-hover",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be underlined on hover\", \"autoLinkEnabled\": true, \"webShouldUnderlineOnHover\": true, \"webUnderlineOffset\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV5-with-link-underlined-on-hover-red",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be underlined on hover and red.\", \"autoLinkEnabled\": true, \"webShouldUnderlineOnHover\": true, \"staticTextUnderlineColor\": {\"color\": \"ui-red-regular\", \"alpha\": 1.0}, \"webUnderlineOffset\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-basic-text",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Basic Text\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-center-text",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Center Text\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-right-text",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Right Text\", \"textAlignment\": \"right\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-red",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Red Text\", \"color\": \"ui-red-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-with-link",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"<a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"autoLinkEnabled\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-5\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-with-link-color",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be red: <a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"linkColor\": \"ui-red-regular\", \"autoLinkEnabled\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-6\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-with-link-underlined",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be underlined: <a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"autoLinkEnabled\": true, \"shouldUnderlineLinks\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-7\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-allow-text-selection",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Text Selection allowed\", \"allowTextSelection\": true}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-truncation-end",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Truncation at the end of 1 line of text. Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent lacus feugiat amet commodo dolor at metus.\", \"truncationConfig\": {\"mobileMaxLines\": 1, \"maxLines\": 1, \"truncationType\": \"end\"}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-truncation-clipped",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Truncation clip after 1 line of text. Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent lacus feugiat amet commodo dolor at metus.\", \"truncationConfig\": {\"mobileMaxLines\": 1, \"maxLines\": 1, \"truncationType\": \"clip\"}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-with-link-underlined-on-hover",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be underlined on hover\", \"autoLinkEnabled\": true, \"webShouldUnderlineOnHover\": true, \"webUnderlineOffset\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV4-with-link-underlined-on-hover-red",
+                    "type": "chaos.experimental.text.v4",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be underlined on hover and red.\", \"autoLinkEnabled\": true, \"webShouldUnderlineOnHover\": true, \"staticTextUnderlineColor\": {\"color\": \"ui-red-regular\", \"alpha\": 1.0}, \"webUnderlineOffset\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-basic-text",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Basic Text\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-center-text",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Center Text\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-right-text",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Right Text\", \"textAlignment\": \"right\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-red",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Red Text\", \"color\": \"ui-red-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-with-link",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"<a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"autoLinkEnabled\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-8\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-with-link-color",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be red: <a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"linkColor\": \"ui-red-regular\", \"autoLinkEnabled\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-9\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-with-link-underlined",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be underlined: <a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"autoLinkEnabled\": true, \"shouldUnderlineLinks\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-10\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-allow-text-selection",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Text Selection allowed\", \"allowTextSelection\": true}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-truncation-end",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Truncation at the end of 1 line of text. Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent lacus feugiat amet commodo dolor at metus.\", \"truncationConfig\": {\"mobileMaxLines\": 1, \"maxLines\": 1, \"truncationType\": \"end\"}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV3-truncation-clipped",
+                    "type": "chaos.experimental.text.v3",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Truncation clip after 1 line of text. Lorem ipsum odor amet, consectetuer adipiscing elit. Praesent lacus feugiat amet commodo dolor at metus.\", \"truncationConfig\": {\"mobileMaxLines\": 1, \"maxLines\": 1, \"truncationType\": \"clip\"}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV2-basic-text",
+                    "type": "chaos.experimental.text.v2",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Basic Text\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV2-center-text",
+                    "type": "chaos.experimental.text.v2",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Center Text\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV2-right-text",
+                    "type": "chaos.experimental.text.v2",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Right Text\", \"textAlignment\": \"right\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV2-red",
+                    "type": "chaos.experimental.text.v2",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Red Text\", \"color\": \"ui-red-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV2-with-link",
+                    "type": "chaos.experimental.text.v2",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"<a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"autoLinkEnabled\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-11\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV2-with-link-color",
+                    "type": "chaos.experimental.text.v2",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be red: <a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"linkColor\": \"ui-red-regular\", \"autoLinkEnabled\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-12\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV2-with-link-underlined",
+                    "type": "chaos.experimental.text.v2",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"The following should be underlined: <a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"autoLinkEnabled\": true, \"shouldUnderlineLinks\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-13\"}]}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV2-allow-text-selection",
+                    "type": "chaos.experimental.text.v2",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Text Selection allowed\", \"allowTextSelection\": true}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV1-basic-text",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Basic Text\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV1-center-text",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Center Text\", \"textAlignment\": \"center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV1-right-text",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Right Text\", \"textAlignment\": \"right\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV1-red",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"Red Text\", \"color\": \"ui-red-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextV1-with-link",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"<a href=\\\"yelp_link\\\">Click here to open Yelp</a><a></a>\", \"autoLinkEnabled\": true}, \"linkUrlToOnClickMap\": {\"yelp_link\": [{\"action_type\": \"chaos.experimental.open-url.v1\", \"parameters\": \"{\\\"url\\\": \\\"https://www.yelp.com\\\", \\\"should_clear_stack\\\": false}\", \"identifier\": \"mock-uuid-14\"}]}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.text",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

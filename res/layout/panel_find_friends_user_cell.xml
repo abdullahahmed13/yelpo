@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingTop="@dimen/sem_spacing_padding_100x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?listCellRectStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/badge_layout" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_alignWithParentIfMissing="true">
+        <com.yelp.android.cookbook.CookbookUserPassport android:id="@id/user_passport" android:layout_width="fill_parent" android:layout_height="wrap_content" app:showMoreOptions="false" app:showTimeAgo="false" />
+    </RelativeLayout>
+    <ImageButton android:id="@id/add_friend_button" android:background="@drawable/white_rounded_rect" android:paddingLeft="@dimen/sem_spacing_padding_300x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/add_friend_18x18" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@string/add_friends" style="@style/FullBleedButton" />
+</RelativeLayout>

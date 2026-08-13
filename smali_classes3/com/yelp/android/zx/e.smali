@@ -1,0 +1,30 @@
+.class public final synthetic Lcom/yelp/android/zx/e;
+.super Ljava/lang/Object;
+.source "R8$$SyntheticClass"
+
+
+# direct methods
+.method public static a(FLcom/squareup/moshi/k;Lcom/yelp/android/ow/j;Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    invoke-static {p0}, Ljava/lang/Float;->valueOf(F)Ljava/lang/Float;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p0
+
+    .line 5
+    invoke-virtual {p1, p2, p0}, Lcom/squareup/moshi/k;->e(Lcom/yelp/android/ow/j;Ljava/lang/Object;)V
+
+    .line 6
+    .line 7
+    .line 8
+    invoke-virtual {p2, p3}, Lcom/yelp/android/ow/j;->h(Ljava/lang/String;)Lcom/yelp/android/ow/j;
+
+    .line 9
+    .line 10
+    .line 11
+    return-void
+.end method

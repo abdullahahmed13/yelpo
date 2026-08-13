@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="@dimen/sem_spacing_padding_200x" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?listCellRectStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.widgets.awards.AwardBanner android:id="@id/rotd_banner" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/AwardBannerRotd" />
+    <com.yelp.android.widgets.awards.AwardBanner android:id="@id/hundred_millionth_review_banner" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/AwardBannerHundredMillionthReview" />
+    <com.yelp.android.widgets.awards.AwardBanner android:id="@id/first_to_review_banner" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/AwardBannerFirstToReview" />
+    <include android:id="@id/feed_header" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/feed_entry_header" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x">
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/business_photo" android:layout_width="@dimen/feed_thumbsize" android:layout_height="@dimen/feed_thumbsize" yelp:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_100x">
+            <TextView android:textAppearance="@style/TitleText" android:id="@id/business_name" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/rating_holder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginBottom="@dimen/sem_spacing_padding_100x">
+                <com.yelp.android.cookbook.CookbookReviewRibbon android:id="@id/rating_image" android:layout_width="wrap_content" android:layout_height="wrap_content" android:contentDescription="@null" style="@style/Cookbook.ReviewRibbon.Regular" />
+                <TextView android:textAppearance="@style/CaptionBlackExtraLightText" android:gravity="center_vertical" android:id="@id/review_media_count" android:paddingTop="1.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_100x" android:maxLines="1" android:includeFontPadding="false" android:drawableLeft="@drawable/camera_18x18" android:drawablePadding="2.0dip" />
+                <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/sem_color_icon_info" android:id="@id/online_purchase_badge" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/online_only_business_review_indicator" android:drawablePadding="@dimen/legacy_cookbook_size_4" android:drawableStart="@drawable/globe_v2_16x16" android:layout_marginStart="@dimen/legacy_cookbook_size_8" android:layout_marginEnd="@dimen/legacy_cookbook_size_24" android:drawableTint="@color/sem_color_icon_info" style="@style/Cookbook.TextView.Body3_Regular" />
+            </LinearLayout>
+            <TextView android:textAppearance="@style/BodyBlackExtraLightText" android:ellipsize="end" android:id="@id/content_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxLines="2" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

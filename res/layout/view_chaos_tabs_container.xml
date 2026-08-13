@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.tabs.TabLayout android:id="@id/tab_layout_content" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" app:tabContentStart="@dimen/legacy_cookbook_size_24" app:tabIndicatorColor="@color/red_dark_interface_v2" app:tabIndicatorFullWidth="false" app:tabIndicatorHeight="@dimen/legacy_cookbook_size_4" app:tabMinWidth="@dimen/legacy_cookbook_size_24" app:tabMode="scrollable" app:tabs_Type="section" />
+    <com.yelp.android.featurelib.chaos.ui.components.NonInteractingRecyclerView android:id="@id/tab_recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/tab_layout_content" />
+</androidx.constraintlayout.widget.ConstraintLayout>

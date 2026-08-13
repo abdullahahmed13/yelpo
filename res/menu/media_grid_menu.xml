@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/apk/res-auto">
+    <item android:id="@id/scan_menu_button" android:visible="false" android:title="@string/scan_menu" tools:actionLayout="@layout/menu_item_scan_menu_button" tools:showAsAction="always" />
+    <item android:icon="@drawable/add_v2_24x24" android:id="@id/add_photo_or_video" android:title="@string/add" tools:showAsAction="ifRoom" />
+</menu>

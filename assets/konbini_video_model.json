@@ -1,0 +1,338 @@
+{
+  "components": [
+    {
+      "name": "media.Video",
+      "parameters": {
+        "video_publication": {
+          "name": "media.VideoPublication",
+          "parameters": {
+            "publication_id": "id",
+            "rendition_set": [
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-connect-media.yelpcdn.com/video/fe7e190da419d50dc185ebd41d02bf5161c35318c5d13ee3a91f62eb/video.mp4",
+                  "rendition_id": "progressive_video_medium",
+                  "width": 480,
+                  "height": 854
+                }
+              },
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-photos-devc0.yelpcorp.com/bphoto/pItsCidc96hY61OVKYaOAA/348s.jpg",
+                  "rendition_id": "poster_medium",
+                  "width": 480,
+                  "height": 854
+                }
+              }
+            ]
+          }
+        },
+        "video_player_type": {
+          "name": "media.VideoPlayerType",
+          "parameters": {
+            "video_player_style": "autoplay_card",
+            "coordination_group_id": "coordination-group-id"
+          }
+        },
+        "page": "lightbox",
+        "video_symbol": "video-1",
+        "player_group_id": null,
+        "position_on_page": 0,
+        "background_color": {
+          "name" : "core-color-grayscale-black-regular",
+          "raw_value" : {
+            "r" : 45,
+            "g" : 46,
+            "b" : 47,
+            "a" : 1
+          }
+        },
+        "gradient": null,
+        "margin": null,
+        "on_view": null
+      }
+    },
+    {
+      "name": "media.Video",
+      "parameters": {
+        "video_publication": {
+          "name": "media.VideoPublication",
+          "parameters": {
+            "publication_id": "id",
+            "rendition_set": [
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-connect-media.yelpcdn.com/video/fe7e190da419d50dc185ebd41d02bf5161c35318c5d13ee3a91f62eb/video.mp4",
+                  "rendition_id": "progressive_video_medium",
+                  "width": 480,
+                  "height": 854
+                }
+              },
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-photos-devc0.yelpcorp.com/bphoto/pItsCidc96hY61OVKYaOAA/348s.jpg",
+                  "rendition_id": "poster_medium",
+                  "width": 480,
+                  "height": 854
+                }
+              }
+            ]
+          }
+        },
+        "video_player_type": {
+          "name": "media.VideoPlayerType",
+          "parameters": {
+            "video_player_style": "autoplay_card_mute_controls",
+            "coordination_group_id": "coordination-group-id"
+          }
+        },
+        "page": "lightbox",
+        "video_symbol": "video-2",
+        "player_group_id": null,
+        "position_on_page": 1,
+        "background_color": null,
+        "gradient": {
+          "name": "sem-gradient-overlay-image-top",
+          "raw_value": {
+            "gradient_layers": [
+
+            ]
+          }
+        },
+        "margin": {
+          "name": "cookbook.Margin",
+          "parameters": {
+            "left": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            },
+            "right": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            },
+            "top": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            },
+            "bottom": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            }
+          }
+        },
+        "on_view": null
+      }
+    },
+    {
+      "name": "media.Video",
+      "parameters": {
+        "video_publication": {
+          "name": "media.VideoPublication",
+          "parameters": {
+            "publication_id": "id",
+            "rendition_set": [
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-connect-media.yelpcdn.com/video/fe7e190da419d50dc185ebd41d02bf5161c35318c5d13ee3a91f62eb/video.mp4",
+                  "rendition_id": "progressive_video_medium",
+                  "width": 480,
+                  "height": 854
+                }
+              },
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-photos-devc0.yelpcorp.com/bphoto/pItsCidc96hY61OVKYaOAA/348s.jpg",
+                  "rendition_id": "poster_medium",
+                  "width": 480,
+                  "height": 854
+                }
+              }
+            ]
+          }
+        },
+        "video_player_type": {
+          "name": "media.VideoPlayerType",
+          "parameters": {
+            "video_player_style": "autoplay_fullscreen",
+            "coordination_group_id": "coordination-group-id"
+          }
+        },
+        "page": "lightbox",
+        "video_symbol": "video-3",
+        "player_group_id": null,
+        "position_on_page": 2,
+        "background_color": null,
+        "gradient": {
+          "name": "sem-gradient-overlay-image-bottom",
+          "raw_value": {
+            "gradient_layers": [
+
+            ]
+          }
+        },
+        "margin": null,
+        "on_view": null
+      }
+    },
+    {
+      "name": "media.Video",
+      "parameters": {
+        "video_publication": {
+          "name": "media.VideoPublication",
+          "parameters": {
+            "publication_id": "id",
+            "rendition_set": [
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-connect-media.yelpcdn.com/video/fe7e190da419d50dc185ebd41d02bf5161c35318c5d13ee3a91f62eb/video.mp4",
+                  "rendition_id": "progressive_video_medium",
+                  "width": 480,
+                  "height": 854
+                }
+              },
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-photos-devc0.yelpcorp.com/bphoto/pItsCidc96hY61OVKYaOAA/348s.jpg",
+                  "rendition_id": "poster_medium",
+                  "width": 480,
+                  "height": 854
+                }
+              }
+            ]
+          }
+        },
+        "video_player_type": {
+          "name": "media.VideoPlayerType",
+          "parameters": {
+            "video_player_style": "autoplay_fullscreen_all_controls",
+            "coordination_group_id": "coordination-group-id"
+          }
+        },
+        "page": "lightbox",
+        "video_symbol": "video-4",
+        "player_group_id": null,
+        "position_on_page": 3,
+        "background_color": {
+          "name" : "core-color-grayscale-black-regular",
+          "raw_value" : {
+            "r" : 45,
+            "g" : 46,
+            "b" : 47,
+            "a" : 1
+          }
+        },
+        "gradient": {
+          "name": "sem-gradient-overlay-image-topBottom",
+          "raw_value": {
+            "gradient_layers": [
+
+            ]
+          }
+        },
+        "margin": {
+          "name": "cookbook.Margin",
+          "parameters": {
+            "left": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            },
+            "right": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            },
+            "top": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            },
+            "bottom": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            }
+          }
+        },
+        "on_view": null
+      }
+    },
+    {
+      "name": "media.Video",
+      "parameters": {
+        "video_publication": {
+          "name": "media.VideoPublication",
+          "parameters": {
+            "publication_id": "id",
+            "rendition_set": [
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-connect-media.yelpcdn.com/video/fe7e190da419d50dc185ebd41d02bf5161c35318c5d13ee3a91f62eb/video.mp4",
+                  "rendition_id": "progressive_video_medium",
+                  "width": null,
+                  "height": null
+                }
+              },
+              {
+                "name": "media.Rendition",
+                "parameters": {
+                  "src": "https://yelp-photos-devc0.yelpcorp.com/bphoto/pItsCidc96hY61OVKYaOAA/348s.jpg",
+                  "rendition_id": "poster_medium",
+                  "width": null,
+                  "height": null
+                }
+              }
+            ]
+          }
+        },
+        "video_player_type": {
+          "name": "media.VideoPlayerType",
+          "parameters": {
+            "video_player_style": "autoplay_fullscreen_all_controls",
+            "coordination_group_id": "coordination-group-id"
+          }
+        },
+        "page": "lightbox",
+        "video_symbol": "video-4",
+        "player_group_id": null,
+        "position_on_page": 3,
+        "background_color": null,
+        "gradient": {
+          "name": "sem-gradient-overlay-image-topBottom",
+          "raw_value": {
+            "gradient_layers": [
+
+            ]
+          }
+        },
+        "margin": {
+          "name": "cookbook.Margin",
+          "parameters": {
+            "left": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            },
+            "right": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            },
+            "top": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            },
+            "bottom": {
+              "name": "sem-spacing-padding-500x",
+              "raw_value": 20
+            }
+          }
+        },
+        "on_view": null
+      }
+    }
+  ]
+}

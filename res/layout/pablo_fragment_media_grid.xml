@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/yelp_fragment_container" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.coordinatorlayout.widget.CoordinatorLayout android:orientation="vertical" android:id="@id/media_content" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.google.android.material.appbar.AppBarLayout android:orientation="vertical" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+            <com.google.android.material.appbar.CollapsingToolbarLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|enterAlways">
+                <include android:id="@id/media_grid_search_bar" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/ref_spacing_50x" android:layout_marginBottom="@dimen/legacy_cookbook_size_4" android:layout_marginStart="@dimen/legacy_cookbook_size_16" android:layout_marginEnd="@dimen/legacy_cookbook_size_16" app:layout_collapseMode="parallax" layout="@layout/pablo_photo_search_bar" />
+            </com.google.android.material.appbar.CollapsingToolbarLayout>
+        </com.google.android.material.appbar.AppBarLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+            <com.yelp.android.cookbook.CookbookTabs android:id="@id/media_tabs" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" app:tabContentStart="@dimen/tab_layout_content_start" style="@style/Cookbook.Tabs.Header" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/media_grid" android:padding="@dimen/sem_spacing_padding_50x" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="0.0dip" android:smoothScrollbar="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/media_tabs" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+    <include android:layout_gravity="end|bottom" android:id="@id/bottom_sticky_no_response" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/pablo_sticky_raq_no_response" />
+    <com.yelp.android.cookbook.shimmer.ShimmerFrameLayout android:id="@id/media_grid_shimmer" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <include layout="@layout/media_grid_shimmer_placeholder" />
+    </com.yelp.android.cookbook.shimmer.ShimmerFrameLayout>
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/callVerificationContent" android:padding="@dimen/legacy_cookbook_size_20" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.yelp.android.cookbook.CookbookTextView android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/biz_onboard_ring_ring_were_calling_you_at" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Header2" />
+        <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/black_extra_light_interface_v2" android:id="@id/subtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_24" android:text="@string/biz_onboard_when_asked_please_enter_the_code" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title" style="@style/Cookbook.TextView.Body1_Regular" />
+        <com.yelp.android.bizonboard.widgets.CodeVerificationView android:id="@id/code" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_32" app:layout_constraintEnd_toEndOf="@id/title" app:layout_constraintStart_toStartOf="@id/title" app:layout_constraintTop_toBottomOf="@id/subtitle" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <include layout="@layout/biz_onboard_loading" />
+    <include android:id="@id/error" android:visibility="gone" layout="@layout/biz_onboard_something_went_wrong" />
+</FrameLayout>

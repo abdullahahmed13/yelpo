@@ -1,0 +1,44 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.anchor",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "seperator_v2_vertical_50_transparent",
+                            "AnchorV1-1"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "seperator_v2_vertical_50_transparent",
+                    "type": "chaos.experimental.separator.v2",
+                    "parameters": "{\"axis\": \"vertical\", \"size\": 50, \"webIsAxisFixed\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AnchorV1-1",
+                    "type": "chaos.experimental.anchor.v1",
+                    "parameters": "{\"anchorId\": \"AnchorV1\"}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.anchor",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

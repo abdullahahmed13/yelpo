@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/session_time_layout" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/clock_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/clock_v2_16x16" android:layout_centerVertical="true" />
+    <TextView android:textAppearance="@style/session_time_location" android:textSize="14.0dip" android:gravity="top" android:id="@id/session_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:text="@string/session_time_unknown" android:layout_toRightOf="@id/clock_icon" android:lineSpacingExtra="0.0sp" android:textAlignment="viewStart" />
+</RelativeLayout>

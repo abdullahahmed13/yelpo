@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.shimmer.ShimmerFrameLayout android:id="@id/shimmer_loading_panel" android:background="@color/transparent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/search_result_shimmer_placeholder" />
+</com.yelp.android.cookbook.shimmer.ShimmerFrameLayout>

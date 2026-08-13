@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.ui.widgets.SpannableLinearLayout android:orientation="vertical" android:id="@id/business_question_answer_solicitation" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" yelp:position="left|right" style="?sublistCell"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookBusinessPassport android:id="@id/business_passport" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <View android:id="@id/divider" android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginTop="@dimen/sem_spacing_padding_200x" />
+    <TextView android:textAppearance="@style/TitleText" android:id="@id/question_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" />
+    <Button android:id="@id/answer_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:text="@string/answer" style="@style/Widget.Button" />
+</com.yelp.android.ui.widgets.SpannableLinearLayout>

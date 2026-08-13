@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/confirmed_dialog" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/search_icon" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/icon_border" android:layout_width="@dimen/starburst_width" android:layout_height="@dimen/starburst_height" android:src="@null" android:contentDescription="@null" android:alpha="0.9" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:contentDescription="@null" />
+    </FrameLayout>
+    <TextView android:textAppearance="@style/HeadlineText" android:paddingLeft="@dimen/sem_spacing_padding_300x" android:paddingRight="@dimen/sem_spacing_padding_300x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/account_confirmed" />
+    <TextView android:textAppearance="@style/CaptionText" android:paddingLeft="@dimen/sem_spacing_padding_300x" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_300x" android:paddingBottom="@dimen/sem_spacing_padding_300x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/thats_it_ready_to_resume" />
+    <View android:background="@drawable/divider_line" android:paddingTop="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+    <Button android:id="@id/ok_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_300x" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_300x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:text="@string/ok_got_it" />
+</LinearLayout>

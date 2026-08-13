@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/sem_color_bg_default" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <View android:background="@color/gray_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+    <include layout="@layout/panel_activity_feed_user_profile_header" />
+    <TextView android:textAppearance="@style/BodyText" android:id="@id/feed_description" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <RelativeLayout android:id="@id/business_layout" android:background="@drawable/selector_rounded_cell" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x">
+        <include layout="@layout/panel_activity_feed_business_segment" />
+    </RelativeLayout>
+    <com.yelp.android.widgets.awards.HotNewBusinessAwardBanner android:id="@id/feed_video_hot_new_business_banner" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/AwardBannerHotNewBusiness" />
+    <FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/video_thumbnail" android:layout_width="fill_parent" android:layout_height="@dimen/single_photo_height" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:scaleType="centerCrop" android:contentDescription="@null" yelp:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+        <com.yelp.android.ui.activities.photoviewer.PhotoChrome android:id="@id/video_photo_chrome" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" />
+        <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_300x" android:src="@drawable/video_play_96x96" android:tint="@color/white_interface" android:contentDescription="@null" />
+    </FrameLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_toLeftOf="@id/video_like_button" android:layout_alignParentLeft="true" android:layout_centerVertical="true">
+            <TextView android:textAppearance="@style/ButtonText" android:ellipsize="end" android:id="@id/video_likes_count" android:background="@drawable/selector_rounded_cell" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingTop="@dimen/sem_spacing_padding_100x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_100x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+        <com.yelp.android.cookbook.CookbookPill android:enabled="true" android:id="@id/video_like_button" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" yelp:pillLeftIcon="@drawable/like_v2_24x24" style="@style/Cookbook.Pill.Icon" />
+    </RelativeLayout>
+    <View android:background="@color/gray_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginTop="@dimen/sem_spacing_padding_200x" />
+</LinearLayout>

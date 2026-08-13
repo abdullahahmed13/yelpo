@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="@dimen/sem_spacing_padding_300x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/elite_nomination_text_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/SectionText" android:gravity="center" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/elite_heart_and_voice" />
+    <TextView android:textAppearance="@style/TitleText" android:gravity="center_horizontal" android:id="@id/nomination_message" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/elite_who_nominate" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/yourself_button" android:background="@drawable/selector_white_rect" android:padding="@dimen/separator_line_width" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_400x" android:transitionName="sharedButton">
+        <ImageView android:id="@id/yourself_photo" android:layout_width="@dimen/elite_select_nominee_photo" android:layout_height="@dimen/elite_select_nominee_photo" android:contentDescription="@null" android:layout_alignParentStart="true" android:transitionName="sharedPhoto" />
+        <TextView android:textAppearance="@style/TitleText" android:id="@id/yourself_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/yourself" android:layout_toRightOf="@id/yourself_photo" android:layout_centerVertical="true" android:paddingStart="@dimen/sem_spacing_padding_300x" android:transitionName="sharedName" />
+    </RelativeLayout>
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/friend_button" android:background="@drawable/selector_white_rect" android:padding="@dimen/separator_line_width" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_300x" android:transitionName="sharedFriendButton">
+        <ImageView android:id="@id/friend_photo" android:layout_width="@dimen/elite_select_nominee_photo" android:layout_height="@dimen/elite_select_nominee_photo" android:src="@null" android:contentDescription="@null" android:layout_alignParentStart="true" />
+        <TextView android:textAppearance="@style/TitleText" android:id="@id/friend_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/a_friend" android:layout_toRightOf="@id/friend_photo" android:layout_centerVertical="true" android:paddingStart="@dimen/sem_spacing_padding_300x" />
+    </RelativeLayout>
+</LinearLayout>

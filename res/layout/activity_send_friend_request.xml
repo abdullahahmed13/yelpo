@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <requestFocus />
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/user_badge" android:background="@drawable/gray_section_background" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <com.yelp.android.cookbook.CookbookUserPassport android:id="@id/user_passport" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:showMoreOptions="false" yelp:showTimeAgo="false" />
+        </RelativeLayout>
+        <TextView android:id="@id/greeting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:text="@string/friend_request_greeting" />
+        <EditText android:id="@id/message" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:text="@string/friend_request_base_message" android:maxLines="4" android:selectAllOnFocus="true" android:inputType="textShortMessage|textCapSentences|textAutoCorrect|textMultiLine|textImeMultiLine" android:imeOptions="flagNoExtractUi|flagNoEnterAction" />
+        <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:text="@string/friend_request_informational_text" />
+        <TextView android:id="@id/salutation" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:text="@string/friend_request_salutation" />
+    </LinearLayout>
+</ScrollView>

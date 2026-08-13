@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/talk_push_subscription" android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/BodyGreyText" android:id="@id/text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginBottom="@dimen/sem_spacing_padding_100x" android:text="@string/send_me_reply_notifications" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sem_spacing_padding_200x" android:layout_toStartOf="@id/toggle" />
+    <Switch android:id="@id/toggle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginBottom="@dimen/sem_spacing_padding_100x" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/sem_spacing_padding_200x" />
+</RelativeLayout>

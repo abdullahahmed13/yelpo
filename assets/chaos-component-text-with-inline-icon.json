@@ -1,0 +1,626 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.text-with-inline-icon",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "TextWithInlineIconV3-icon-at-trailing-align-first-baseline",
+                            "TextWithInlineIconV3-icon-at-trailing-align-center",
+                            "TextWithInlineIconV3-icon-at-trailing-align-top",
+                            "TextWithInlineIconV3-icon-at-trailing-align-bottom",
+                            "TextWithInlineIconV3-icon-at-leading-align-first-baseline",
+                            "TextWithInlineIconV3-icon-at-leading-align-center",
+                            "TextWithInlineIconV3-icon-at-leading-align-top",
+                            "TextWithInlineIconV3-icon-at-leading-align-bottom",
+                            "TextWithInlineIconV3-icon-at-trailing-tight-align-first-baseline",
+                            "TextWithInlineIconV3-icon-at-trailing-tight-align-center",
+                            "TextWithInlineIconV3-icon-at-trailing-tight-align-top",
+                            "TextWithInlineIconV3-icon-at-trailing-tight-align-bottom",
+                            "TextWithInlineIconV3-icon-at-leading-tight-align-first-baseline",
+                            "TextWithInlineIconV3-icon-at-leading-tight-align-center",
+                            "TextWithInlineIconV3-icon-at-leading-tight-align-top",
+                            "TextWithInlineIconV3-icon-at-leading-tight-align-bottom",
+                            "TextWithInlineIconV3-icon-at-text-end-align-first-baseline",
+                            "TextWithInlineIconV3-icon-at-text-end-align-center",
+                            "TextWithInlineIconV3-icon-at-text-end-align-top",
+                            "TextWithInlineIconV3-icon-at-text-end-align-bottom",
+                            "TextWithInlineIconV3-icon-at-text-begin-align-first-baseline",
+                            "TextWithInlineIconV3-icon-at-text-begin-align-center",
+                            "TextWithInlineIconV3-icon-at-text-begin-align-top",
+                            "TextWithInlineIconV3-icon-at-text-begin-align-bottom",
+                            "TextWithInlineIconV2-icon-at-trailing-align-first-baseline",
+                            "TextWithInlineIconV2-icon-at-trailing-align-center",
+                            "TextWithInlineIconV2-icon-at-trailing-align-top",
+                            "TextWithInlineIconV2-icon-at-trailing-align-bottom",
+                            "TextWithInlineIconV2-icon-at-leading-align-first-baseline",
+                            "TextWithInlineIconV2-icon-at-leading-align-center",
+                            "TextWithInlineIconV2-icon-at-leading-align-top",
+                            "TextWithInlineIconV2-icon-at-leading-align-bottom",
+                            "TextWithInlineIconV2-icon-at-trailing-tight-align-first-baseline",
+                            "TextWithInlineIconV2-icon-at-trailing-tight-align-center",
+                            "TextWithInlineIconV2-icon-at-trailing-tight-align-top",
+                            "TextWithInlineIconV2-icon-at-trailing-tight-align-bottom",
+                            "TextWithInlineIconV2-icon-at-leading-tight-align-first-baseline",
+                            "TextWithInlineIconV2-icon-at-leading-tight-align-center",
+                            "TextWithInlineIconV2-icon-at-leading-tight-align-top",
+                            "TextWithInlineIconV2-icon-at-leading-tight-align-bottom",
+                            "TextWithInlineIconV1-icon-at-trailing",
+                            "TextWithInlineIconV1-icon-at-leading",
+                            "TextWithInlineIconV1-icon-at-trailing-tight",
+                            "TextWithInlineIconV1-icon-at-leading-tight"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-first-baseline\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-trailing-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-2\", \"iconId\": \"mock-uuid-3\", \"iconPosition\": \"trailing\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-trailing-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-4\", \"iconId\": \"mock-uuid-5\", \"iconPosition\": \"trailing\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-top\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-trailing-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-6\", \"iconId\": \"mock-uuid-7\", \"iconPosition\": \"trailing\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-8",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-bottom\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-9",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-trailing-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-8\", \"iconId\": \"mock-uuid-9\", \"iconPosition\": \"trailing\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-10",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-first-baseline\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-11",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-leading-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-10\", \"iconId\": \"mock-uuid-11\", \"iconPosition\": \"leading\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-12",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-13",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-leading-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-12\", \"iconId\": \"mock-uuid-13\", \"iconPosition\": \"leading\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-14",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-top\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-15",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-leading-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-14\", \"iconId\": \"mock-uuid-15\", \"iconPosition\": \"leading\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-16",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-bottom\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-17",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-leading-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-16\", \"iconId\": \"mock-uuid-17\", \"iconPosition\": \"leading\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-18",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-tight-first-baseline\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-19",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-trailing-tight-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-18\", \"iconId\": \"mock-uuid-19\", \"iconPosition\": \"trailing-tight\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-20",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-tight-center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-21",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-trailing-tight-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-20\", \"iconId\": \"mock-uuid-21\", \"iconPosition\": \"trailing-tight\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-22",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-tight-top\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-23",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-trailing-tight-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-22\", \"iconId\": \"mock-uuid-23\", \"iconPosition\": \"trailing-tight\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-24",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-tight-bottom\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-25",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-trailing-tight-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-24\", \"iconId\": \"mock-uuid-25\", \"iconPosition\": \"trailing-tight\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-26",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-tight-first-baseline\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-27",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-leading-tight-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-26\", \"iconId\": \"mock-uuid-27\", \"iconPosition\": \"leading-tight\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-28",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-tight-center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-29",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-leading-tight-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-28\", \"iconId\": \"mock-uuid-29\", \"iconPosition\": \"leading-tight\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-30",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-tight-top\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-31",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-leading-tight-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-30\", \"iconId\": \"mock-uuid-31\", \"iconPosition\": \"leading-tight\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-32",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-tight-bottom\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-33",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-leading-tight-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-32\", \"iconId\": \"mock-uuid-33\", \"iconPosition\": \"leading-tight\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-34",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"text-end-first-baseline\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-35",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-text-end-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-34\", \"iconId\": \"mock-uuid-35\", \"iconPosition\": \"text-end\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-36",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"text-end-center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-37",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-text-end-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-36\", \"iconId\": \"mock-uuid-37\", \"iconPosition\": \"text-end\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-38",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"text-end-top\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-39",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-text-end-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-38\", \"iconId\": \"mock-uuid-39\", \"iconPosition\": \"text-end\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-40",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"text-end-bottom\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-41",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-text-end-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-40\", \"iconId\": \"mock-uuid-41\", \"iconPosition\": \"text-end\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-42",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"text-begin-first-baseline\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-43",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-text-begin-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-42\", \"iconId\": \"mock-uuid-43\", \"iconPosition\": \"text-begin\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-44",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"text-begin-center\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-45",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-text-begin-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-44\", \"iconId\": \"mock-uuid-45\", \"iconPosition\": \"text-begin\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-46",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"text-begin-top\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-47",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-text-begin-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-46\", \"iconId\": \"mock-uuid-47\", \"iconPosition\": \"text-begin\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-48",
+                    "type": "chaos.experimental.text.v1",
+                    "parameters": "{\"data\": {\"style\": \"body1-display-bold\", \"value\": \"text-begin-bottom\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-49",
+                    "type": "chaos.experimental.icon.v1",
+                    "parameters": "{\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV3-icon-at-text-begin-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v3",
+                    "parameters": "{\"textId\": \"mock-uuid-48\", \"iconId\": \"mock-uuid-49\", \"iconPosition\": \"text-begin\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-trailing-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-first-baseline\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-trailing-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-center\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-trailing-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-top\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-trailing-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-bottom\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-leading-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-first-baseline\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-leading-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-center\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-leading-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-top\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-leading-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-bottom\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-trailing-tight-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-tight-first-baseline\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing-tight\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-trailing-tight-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-tight-center\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing-tight\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-trailing-tight-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-tight-top\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing-tight\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-trailing-tight-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-tight-bottom\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing-tight\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-leading-tight-align-first-baseline",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-tight-first-baseline\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading-tight\", \"iconAlignment\": \"first-baseline\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-leading-tight-align-center",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-tight-center\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading-tight\", \"iconAlignment\": \"center\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-leading-tight-align-top",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-tight-top\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading-tight\", \"iconAlignment\": \"top\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV2-icon-at-leading-tight-align-bottom",
+                    "type": "chaos.experimental.text-with-inline-icon.v2",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-tight-bottom\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading-tight\", \"iconAlignment\": \"bottom\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV1-icon-at-trailing",
+                    "type": "chaos.experimental.text-with-inline-icon.v1",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV1-icon-at-leading",
+                    "type": "chaos.experimental.text-with-inline-icon.v1",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV1-icon-at-trailing-tight",
+                    "type": "chaos.experimental.text-with-inline-icon.v1",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"trailing-tight\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"trailing-tight\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TextWithInlineIconV1-icon-at-leading-tight",
+                    "type": "chaos.experimental.text-with-inline-icon.v1",
+                    "parameters": "{\"text\": {\"data\": {\"style\": \"body1-display-bold\", \"value\": \"leading-tight\"}}, \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"altText\": \"IconV1\"}}, \"iconPosition\": \"leading-tight\"}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.text-with-inline-icon",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

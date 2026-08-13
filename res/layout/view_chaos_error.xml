@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="@dimen/legacy_cookbook_size_24" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/chaos_error_illustration" android:layout_width="fill_parent" android:layout_height="wrap_content" android:src="@drawable/svg_illustrations_large_error_connection" android:contentDescription="@null" />
+    <com.yelp.android.cookbook.CookbookTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/uh_oh_something_went_wrong" style="@style/Cookbook.TextView.Body1_Display_Bold" />
+    <com.yelp.android.cookbook.CookbookTextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_12" android:text="@string/are_you_sure_that_you_are_still_connected" style="@style/Cookbook.TextView.Body1_Regular" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/retry_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_20" android:text="@string/try_again" style="@style/Cookbook.Button.Core.Secondary" />
+</LinearLayout>

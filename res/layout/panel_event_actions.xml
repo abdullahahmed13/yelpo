@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.ui.widgets.WidgetSpan android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.ui.widgets.SpannableLinearLayout android:orientation="horizontal" android:id="@id/directions" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?sublistCell">
+        <ImageView android:layout_width="?passportUserPhotoSize" android:layout_height="?passportUserPhotoSize" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:src="@drawable/directions_24x24" android:scaleType="centerInside" android:contentDescription="@null" />
+        <TextView android:textAppearance="@style/TitleText" android:gravity="left|center" android:paddingRight="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/directions" android:drawableRight="@null" android:drawablePadding="@dimen/sem_spacing_padding_200x" />
+    </com.yelp.android.ui.widgets.SpannableLinearLayout>
+    <com.yelp.android.ui.widgets.SpannableLinearLayout android:orientation="horizontal" android:id="@id/add_to_calendar" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?sublistCell">
+        <ImageView android:layout_width="?passportUserPhotoSize" android:layout_height="?passportUserPhotoSize" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:src="@drawable/add_event_24x24" android:scaleType="centerInside" android:contentDescription="@null" />
+        <TextView android:textAppearance="@style/TitleText" android:gravity="left|center" android:paddingRight="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/add_to_calendar" android:drawableRight="@null" android:drawablePadding="@dimen/sem_spacing_padding_200x" />
+    </com.yelp.android.ui.widgets.SpannableLinearLayout>
+    <com.yelp.android.ui.widgets.SpannableLinearLayout android:orientation="horizontal" android:id="@id/comments" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?sublistCell">
+        <ImageView android:layout_width="?passportUserPhotoSize" android:layout_height="?passportUserPhotoSize" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:src="@drawable/speech_24x24" android:scaleType="centerInside" android:contentDescription="@null" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textAppearance="@style/TitleText" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/discuss_this_event" />
+            <TextView android:textAppearance="@style/BodyBlackExtraLightText" android:id="@id/comments_info" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <ImageView android:paddingRight="@dimen/sem_spacing_padding_100x" android:layout_width="wrap_content" android:layout_height="fill_parent" android:src="@null" android:contentDescription="@null" />
+    </com.yelp.android.ui.widgets.SpannableLinearLayout>
+</com.yelp.android.ui.widgets.WidgetSpan>

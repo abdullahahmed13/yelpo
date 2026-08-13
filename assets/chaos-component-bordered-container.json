@@ -1,0 +1,143 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.bordered-container",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "BorderedContainerV2-no-border",
+                            "BorderedContainerV2-dashed",
+                            "BorderedContainerV2-solid",
+                            "BorderedContainerV2-solid-green",
+                            "BorderedContainerV2-has-shadow",
+                            "BorderedContainerV2-custom-radius",
+                            "BorderedContainerV1-no-border",
+                            "BorderedContainerV1-dashed",
+                            "BorderedContainerV1-solid",
+                            "BorderedContainerV1-solid-green",
+                            "BorderedContainerV1-has-shadow"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"BorderedContainerV2-no-border\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV2-no-border",
+                    "type": "chaos.experimental.bordered-container.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-2\"], \"borderConfig\": {\"borderStyle\": \"none\", \"borderWidth\": 0.0, \"borderRadius\": 0.0, \"borderColor\": {\"color\": \"grayscale-black-dark\", \"alpha\": 1.0}}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"webSupportSeparators\": false}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"BorderedContainerV2-dashed\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV2-dashed",
+                    "type": "chaos.experimental.bordered-container.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-3\"], \"borderConfig\": {\"borderStyle\": \"dashed\", \"borderWidth\": 1.0, \"borderRadius\": 1.0, \"borderColor\": {\"color\": \"grayscale-black-dark\", \"alpha\": 1.0}}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"webSupportSeparators\": false}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"BorderedContainerV2-solid\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV2-solid",
+                    "type": "chaos.experimental.bordered-container.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-4\"], \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1.0, \"borderRadius\": 1.0, \"borderColor\": {\"color\": \"grayscale-black-dark\", \"alpha\": 1.0}}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"webSupportSeparators\": false}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"BorderedContainerV2-solid-green\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV2-solid-green",
+                    "type": "chaos.experimental.bordered-container.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-5\"], \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1.0, \"borderRadius\": 1.0, \"backgroundColor\": {\"color\": \"ui-green-light\", \"alpha\": 1.0}, \"borderColor\": {\"color\": \"ui-green-dark\", \"alpha\": 1.0}}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"webSupportSeparators\": false}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"BorderedContainerV2-has-shadow\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV2-has-shadow",
+                    "type": "chaos.experimental.bordered-container.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-6\"], \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1.0, \"borderRadius\": 1.0, \"borderColor\": {\"color\": \"grayscale-black-dark\", \"alpha\": 1.0}}, \"shadowConfig\": {\"blurRadius\": 5, \"color\": \"grayscale-black-regular\", \"opacity\": 0.8}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"webSupportSeparators\": false}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"BorderedContainerV2-custom-radius\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV2-custom-radius",
+                    "type": "chaos.experimental.bordered-container.v2",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-7\"], \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1.0, \"borderRadius\": 1.0, \"customCornerRadii\": {\"topLeft\": 5.0, \"topRight\": 4.0, \"bottomLeft\": 3.0, \"bottomRight\": 2.0}, \"borderColor\": {\"color\": \"grayscale-black-dark\", \"alpha\": 1.0}}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"webSupportSeparators\": false}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV1-no-border",
+                    "type": "chaos.experimental.bordered-container.v1",
+                    "parameters": "{\"components\": [{\"component_type\": \"chaos.component.text.v5\", \"parameters\": \"{\\\"data\\\": {\\\"style\\\": \\\"body1-text-regular\\\", \\\"value\\\": \\\"BorderedContainerV1-no-border\\\"}}\", \"identifier\": \"mock-uuid-8\"}], \"borderConfig\": {\"borderStyle\": \"none\", \"borderWidth\": 0.0, \"borderRadius\": 0.0, \"borderColor\": \"grayscale-black-regular\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV1-dashed",
+                    "type": "chaos.experimental.bordered-container.v1",
+                    "parameters": "{\"components\": [{\"component_type\": \"chaos.component.text.v5\", \"parameters\": \"{\\\"data\\\": {\\\"style\\\": \\\"body1-text-regular\\\", \\\"value\\\": \\\"BorderedContainerV1-dashed\\\"}}\", \"identifier\": \"mock-uuid-9\"}], \"borderConfig\": {\"borderStyle\": \"dashed\", \"borderWidth\": 1.0, \"borderRadius\": 1.0, \"borderColor\": \"grayscale-black-regular\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV1-solid",
+                    "type": "chaos.experimental.bordered-container.v1",
+                    "parameters": "{\"components\": [{\"component_type\": \"chaos.component.text.v5\", \"parameters\": \"{\\\"data\\\": {\\\"style\\\": \\\"body1-text-regular\\\", \\\"value\\\": \\\"BorderedContainerV1-solid\\\"}}\", \"identifier\": \"mock-uuid-10\"}], \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1.0, \"borderRadius\": 1.0, \"borderColor\": \"grayscale-black-regular\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV1-solid-green",
+                    "type": "chaos.experimental.bordered-container.v1",
+                    "parameters": "{\"components\": [{\"component_type\": \"chaos.component.text.v5\", \"parameters\": \"{\\\"data\\\": {\\\"style\\\": \\\"body1-text-regular\\\", \\\"value\\\": \\\"BorderedContainerV1-solid-green\\\"}}\", \"identifier\": \"mock-uuid-11\"}], \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1.0, \"borderRadius\": 1.0, \"backgroundColor\": \"ui-green-light\", \"borderColor\": \"ui-green-dark\"}, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BorderedContainerV1-has-shadow",
+                    "type": "chaos.experimental.bordered-container.v1",
+                    "parameters": "{\"components\": [{\"component_type\": \"chaos.component.text.v5\", \"parameters\": \"{\\\"data\\\": {\\\"style\\\": \\\"body1-text-regular\\\", \\\"value\\\": \\\"BorderedContainerV1-has-shadow\\\"}}\", \"identifier\": \"mock-uuid-12\"}], \"borderConfig\": {\"borderStyle\": \"solid\", \"borderWidth\": 1.0, \"borderRadius\": 1.0, \"borderColor\": \"grayscale-black-regular\"}, \"hasShadow\": true, \"padding\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}, \"margin\": {\"top\": 5, \"bottom\": 5, \"left\": 5, \"right\": 5}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.bordered-container",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

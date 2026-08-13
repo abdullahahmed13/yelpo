@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" yelp:position="left|right" style="?sublistCell"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/business_question_answer_passport" />
+    <TextView android:textAppearance="@style/BodyText" android:id="@id/answer_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_below="@id/user_passport" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/voting" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:baselineAligned="false" android:layout_below="@id/answer_text">
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/upvote_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_100x" android:text="@string/helpful" android:layout_weight="1.0" android:checkable="true" yelp:icon="@drawable/arrow_up_18x18" style="@style/Cookbook.Button.Core.Secondary.Biz" />
+        <com.yelp.android.cookbook.CookbookButton android:id="@id/downvote_button" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_100x" android:text="@string/not_helpful" android:layout_weight="1.0" android:checkable="true" yelp:icon="@drawable/arrow_down_18x18" style="@style/Cookbook.Button.Core.Secondary.Biz" />
+    </LinearLayout>
+    <TextView android:textAppearance="@style/CaptionText" android:id="@id/helpful_votes_text" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_below="@id/voting" />
+</merge>

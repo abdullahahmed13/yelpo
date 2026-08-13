@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:padding="@dimen/sem_spacing_padding_200x" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?listCellRectStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/panel_checkin_base" />
+    <TextView android:textAppearance="@style/CaptionBlackExtraLightText" android:id="@id/checkin_count_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableLeft="@null" android:drawablePadding="@dimen/std_compound_drawable_offset" android:layout_below="@id/review_count" android:layout_alignLeft="@id/review_count" />
+    <include layout="@layout/panel_checkin_comment_bubble_buttons" />
+    <ImageView android:id="@id/moment_photo" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_below="@id/buttons" android:contentDescription="@string/moment" />
+</RelativeLayout>

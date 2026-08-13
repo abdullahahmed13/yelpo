@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/list_divider_large_left_margin" />
+    <RelativeLayout android:paddingLeft="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x">
+        <TextView android:textAppearance="@style/TitleText" android:id="@id/cart_total_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_100x" android:layout_toLeftOf="@id/cart_total_cost" android:layout_alignParentLeft="true" />
+        <TextView android:textAppearance="@style/TitleText" android:id="@id/cart_total_cost" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_100x" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+</LinearLayout>

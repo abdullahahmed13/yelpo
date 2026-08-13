@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookTextView android:id="@id/seating_policy" android:padding="@dimen/legacy_cookbook_size_4" android:layout_width="fill_parent" android:layout_height="wrap_content" android:drawablePadding="@dimen/legacy_cookbook_size_8" android:drawableStart="@drawable/dot_black_4dp" style="@style/Cookbook.TextView.Body2_Regular"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

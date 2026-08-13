@@ -1,0 +1,65 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.tip",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "TipV1-simple-tip",
+                            "TipV1-simple-tip-with-icon",
+                            "TipV1-simple-with-cta",
+                            "TipV1-with-divider",
+                            "TipV1-read"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TipV1-simple-tip",
+                    "type": "chaos.experimental.tip.v1",
+                    "parameters": "{\"message\": {\"data\": {\"style\": \"body1-text-regular\", \"value\": \"A simple tip\"}}, \"webConfig\": {\"buttonPosition\": \"trailing-preferred\", \"isDismissible\": false}, \"hasDivider\": false, \"state\": \"unread\", \"padding\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TipV1-simple-tip-with-icon",
+                    "type": "chaos.experimental.tip.v1",
+                    "parameters": "{\"message\": {\"data\": {\"style\": \"body1-text-regular\", \"value\": \"Tip with icon\"}}, \"webConfig\": {\"buttonPosition\": \"trailing-preferred\", \"isDismissible\": false}, \"leftIconUrl\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"hasDivider\": false, \"state\": \"unread\", \"padding\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TipV1-simple-with-cta",
+                    "type": "chaos.experimental.tip.v1",
+                    "parameters": "{\"message\": {\"data\": {\"style\": \"body1-text-regular\", \"value\": \"Tip with CTA\"}}, \"webConfig\": {\"buttonPosition\": \"trailing-preferred\", \"isDismissible\": false}, \"primaryCtaText\": \"Primary CTA\", \"secondaryCtaText\": \"Secondary CTA\", \"primaryCtaOnClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Primary CTA Clicked\\\", \\\"secondaryMessageText\\\": \\\"Primary CTA Clicked\\\"}\", \"identifier\": \"mock-uuid-2\"}], \"secondaryCtaOnClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Secondary CTA Clicked\\\", \\\"secondaryMessageText\\\": \\\"Secondary CTA Clicked\\\"}\", \"identifier\": \"mock-uuid-3\"}], \"hasDivider\": false, \"state\": \"unread\", \"padding\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TipV1-with-divider",
+                    "type": "chaos.experimental.tip.v1",
+                    "parameters": "{\"message\": {\"data\": {\"style\": \"body1-text-regular\", \"value\": \"Tip with divider\"}}, \"webConfig\": {\"buttonPosition\": \"trailing-preferred\", \"isDismissible\": false}, \"hasDivider\": true, \"state\": \"unread\", \"padding\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "TipV1-read",
+                    "type": "chaos.experimental.tip.v1",
+                    "parameters": "{\"message\": {\"data\": {\"style\": \"body1-text-regular\", \"value\": \"Tip with 'Read' State\"}}, \"webConfig\": {\"buttonPosition\": \"trailing-preferred\", \"isDismissible\": false}, \"hasDivider\": false, \"state\": \"read\", \"padding\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.tip",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

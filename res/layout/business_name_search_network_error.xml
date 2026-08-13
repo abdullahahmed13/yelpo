@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/ref_spacing_1200x" android:paddingVertical="@dimen/legacy_cookbook_size_24"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookImageView android:layout_width="160.0dip" android:layout_height="160.0dip" android:src="@drawable/svg_illustrations_large_error_connection" />
+    <com.yelp.android.cookbook.CookbookTextView android:textSize="@dimen/ref_font_size_500" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/biz_name_search_network_error_title" style="@style/Cookbook.TextView.Body1_Bold" />
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_12" android:text="@string/biz_name_search_network_error_body" style="@style/Cookbook.TextView.Body2_Regular" />
+</LinearLayout>

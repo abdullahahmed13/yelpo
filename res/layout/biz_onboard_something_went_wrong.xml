@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="@dimen/legacy_cookbook_size_20" android:layout_width="fill_parent" android:layout_height="fill_parent" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/networkError" android:layout_width="fill_parent" android:layout_height="wrap_content" android:contentDescription="@null" app:srcCompat="@drawable/svg_illustrations_large_error_connection" />
+    <com.yelp.android.cookbook.CookbookTextView android:gravity="center_horizontal" android:id="@id/errorTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_24" android:text="@string/biz_onboard_something_went_wrong" style="@style/Cookbook.TextView.Header2" />
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/black_extra_light_interface_v2" android:gravity="center_horizontal" android:id="@id/errorSubtitle" android:paddingBottom="@dimen/legacy_cookbook_size_24" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_24" android:text="@string/biz_onboard_are_you_sure_you_are_still_connected_to" style="@style/Cookbook.TextView.Body1_Regular" />
+    <com.yelp.android.cookbook.CookbookButton android:layout_gravity="center_horizontal" android:id="@id/retryButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/biz_onboard_try_again" style="@style/Cookbook.Button.Core.Primary" />
+</LinearLayout>

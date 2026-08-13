@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="bt_edit_text_icon_padding">31.0dip</dimen>
+    <dimen name="bt_margin">16.0dip</dimen>
+    <dimen name="bt_mobile_number_explanation_padding">60.0dip</dimen>
+    <dimen name="bt_no_edit_text_icon_padding">56.0dip</dimen>
+</resources>

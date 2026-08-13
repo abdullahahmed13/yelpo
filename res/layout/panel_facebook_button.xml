@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookButton android:id="@id/button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_400x" android:layout_marginRight="@dimen/sem_spacing_padding_400x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:text="@string/log_in_with_facebook" style="@style/Cookbook.Button.Core.Social.Facebook"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

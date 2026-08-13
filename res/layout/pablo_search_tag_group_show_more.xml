@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/group_action_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingVertical="@dimen/legacy_cookbook_size_8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/sem_color_text_brand_secondary" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/group_action_text" android:layout_width="fill_parent" android:layout_height="@dimen/legacy_cookbook_size_24" android:text="@string/see_all_count" android:textAlignment="center" style="@style/Cookbook.TextView.Body3_Semibold" />
+</LinearLayout>

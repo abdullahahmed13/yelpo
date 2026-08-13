@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <EditText android:id="@id/address_input" android:layout_width="fill_parent" android:layout_height="@dimen/actionbar_height" android:hint="@string/enter_your_address" android:maxLines="1" android:inputType="textPostalAddress" android:imeOptions="actionDone" />
+        <ImageView android:gravity="center" android:id="@id/clear_text" android:paddingTop="@dimen/search_drawable_padding" android:paddingRight="@dimen/search_right_drawable_padding" android:paddingBottom="@dimen/search_drawable_padding" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_alignParentRight="true" android:contentDescription="@string/close" />
+    </RelativeLayout>
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/suggested_address_list" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    </ScrollView>
+</LinearLayout>

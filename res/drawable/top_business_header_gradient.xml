@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/pablo_business_header_black_transparent_gradient_80" />
+    <item android:drawable="@drawable/pablo_business_header_black_transparent_gradient_60" />
+</layer-list>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/order_tracking_map" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:card_view="http://schemas.android.com/apk/res-auto" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.ui.map.YelpMap android:id="@id/map" android:layout_width="fill_parent" android:layout_height="@dimen/order_status_map_height" />
+    <androidx.cardview.widget.CardView android:id="@id/information_box" android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardElevation="@dimen/legacy_cookbook_size_8">
+        <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:padding="@dimen/legacy_cookbook_size_8" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.yelp.android.cookbook.CookbookTextView android:id="@id/pickup_delivers_to" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/delivers_to" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body2_Regular" />
+            <com.yelp.android.cookbook.CookbookTextView android:id="@id/address1" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/pickup_delivers_to" style="@style/Cookbook.TextView.Body2_Bold" />
+            <com.yelp.android.cookbook.CookbookTextView android:id="@id/address2" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/address1" style="@style/Cookbook.TextView.Body2_Bold" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</FrameLayout>

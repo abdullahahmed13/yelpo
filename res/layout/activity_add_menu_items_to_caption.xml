@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="fill_parent" android:layout_height="@dimen/menu_items_caption_text_height" layout="@layout/media_caption_text_field" />
+    <include android:layout_width="fill_parent" android:layout_height="@dimen/divider_height" android:layout_marginBottom="@dimen/default_huge_gap_size" layout="@layout/modern_divider" />
+    <TextView android:textAppearance="@style/BodyText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/default_huge_gap_size" android:text="@string/tap_items_to_insert_in_photo_caption" android:layout_marginStart="@dimen/default_base_gap_size" android:layout_marginEnd="@dimen/default_base_gap_size" />
+    <com.yelp.android.ui.widgets.recyclerview.YelpRecyclerView android:id="@id/menu_items_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/default_base_gap_size" android:layout_marginEnd="@dimen/default_base_gap_size" app:recyclerDivider="@color/divider_gray" />
+</LinearLayout>

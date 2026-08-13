@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:id="@id/appbar" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.Toolbar android:layout_gravity="top" android:id="@id/anim_toolbar" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:layout_collapseMode="pin" app:theme="@style/PopularDishesReportToolbar">
+            <TextView android:textAppearance="@style/TempTopBizHeaderTitleText" android:gravity="left" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/report_dish_as_title" android:textAllCaps="false" />
+        </androidx.appcompat.widget.Toolbar>
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.yelp.android.cookbook.CookbookTextInput android:gravity="top" android:id="@id/report_text" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="@dimen/sem_spacing_padding_300x" android:hint="@string/report_popular_dish_hint" android:inputType="text" />
+</LinearLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="24.0dip" android:layout_alignParentTop="true" android:layout_alignParentRight="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/logout_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/logout" android:layout_alignParentTop="true" android:textAlignment="center" style="@style/Cookbook.Button.Core.Tertiary.Small" />
+</RelativeLayout>

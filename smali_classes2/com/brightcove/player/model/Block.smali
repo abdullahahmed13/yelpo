@@ -1,0 +1,125 @@
+.class public Lcom/brightcove/player/model/Block;
+.super Lcom/brightcove/player/model/StyledElement;
+.source "Block.java"
+
+
+# instance fields
+.field protected beginTime:Ljava/lang/Integer;
+
+.field protected endTime:Ljava/lang/Integer;
+
+.field protected region:Ljava/lang/String;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Lcom/brightcove/player/model/StyledElement;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    return-void
+.end method
+
+
+# virtual methods
+.method public getBeginTime()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/brightcove/player/model/Block;->beginTime:Ljava/lang/Integer;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public getEndTime()I
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/brightcove/player/model/Block;->endTime:Ljava/lang/Integer;
+
+    .line 2
+    .line 3
+    invoke-virtual {v0}, Ljava/lang/Integer;->intValue()I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    return v0
+.end method
+
+.method public getRegion()Ljava/lang/String;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/brightcove/player/model/Block;->region:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-object v0
+.end method
+
+.method public setBeginTime(I)V
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    iput-object p1, p0, Lcom/brightcove/player/model/Block;->beginTime:Ljava/lang/Integer;
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public setEndTime(I)V
+    .locals 0
+
+    .line 1
+    invoke-static {p1}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
+
+    .line 2
+    .line 3
+    .line 4
+    move-result-object p1
+
+    .line 5
+    iput-object p1, p0, Lcom/brightcove/player/model/Block;->endTime:Ljava/lang/Integer;
+
+    .line 6
+    .line 7
+    return-void
+.end method
+
+.method public setRegion(Ljava/lang/String;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/brightcove/player/model/Block;->region:Ljava/lang/String;
+
+    .line 2
+    .line 3
+    return-void
+.end method

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/legacy_cookbook_size_24" android:paddingVertical="@dimen/legacy_cookbook_size_40"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/content" android:layout_width="fill_parent" android:layout_height="wrap_content" layout="@layout/bottom_sheet_archive_project_content" />
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:id="@id/ll_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.yelp.android.cookbook.CookbookSpinner android:layout_gravity="center_horizontal" android:id="@id/loading_ring" style="@style/Cookbook.Spinner.Red.Large" />
+        <com.yelp.android.cookbook.CookbookTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dip" android:text="@string/loading_dot_dot_dot" style="@style/Cookbook.TextView.Header3" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

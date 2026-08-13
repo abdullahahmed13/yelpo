@@ -1,0 +1,55 @@
+.class public final Lcom/yelp/android/o61/g;
+.super Lcom/yelp/android/e10/i;
+.source "MessagePageLoadingComponent.kt"
+
+
+# virtual methods
+.method public final getCount()I
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    return v0
+.end method
+
+.method public final k5(I)Ljava/lang/Class;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(I)",
+            "Ljava/lang/Class<",
+            "Lcom/yelp/android/messaging/panels/MessagePageLoadingViewHolder;",
+            ">;"
+        }
+    .end annotation
+
+    .line 1
+    const-class p1, Lcom/yelp/android/messaging/panels/MessagePageLoadingViewHolder;
+
+    .line 2
+    .line 3
+    return-object p1
+.end method
+
+.method public final bridge synthetic m5(I)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    sget-object p1, Lcom/yelp/android/v62/b0;->a:Lcom/yelp/android/v62/b0;
+
+    .line 2
+    .line 3
+    return-object p1
+.end method
+
+.method public final bridge synthetic p5(I)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    const/4 p1, 0x0
+
+    .line 2
+    return-object p1
+.end method

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheckedTextView android:textAppearance="@style/ButtonText" android:textColor="@color/selector_opportunity_modal_text" android:gravity="center" android:orientation="vertical" android:id="@id/menu_header_name" android:background="@drawable/selector_opportunity_modal_hot_button_background" android:paddingLeft="@dimen/sem_spacing_padding_400x" android:paddingRight="@dimen/sem_spacing_padding_400x" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="@dimen/clickable_size"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

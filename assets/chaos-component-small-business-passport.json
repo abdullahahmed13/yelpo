@@ -1,0 +1,51 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.small-business-passport",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "SmallBusinessPassportV1-basic",
+                            "SmallBusinessPassportV1-with-details",
+                            "SmallBusinessPassportV1-with-details-2"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SmallBusinessPassportV1-basic",
+                    "type": "chaos.experimental.small-business-passport.v1",
+                    "parameters": "{\"businessName\": \"My Business\", \"rating\": 4.5}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SmallBusinessPassportV1-with-details",
+                    "type": "chaos.experimental.small-business-passport.v1",
+                    "parameters": "{\"businessName\": \"My Business\", \"rating\": 4.5, \"photoSrc\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"reviewCount\": 100, \"address\": \"123 Main St\", \"config\": {\"reviewCountText\": \"100 reviews\", \"decimalRating\": 4.5, \"showVerifiedLicenseBadge\": true}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "SmallBusinessPassportV1-with-details-2",
+                    "type": "chaos.experimental.small-business-passport.v1",
+                    "parameters": "{\"businessName\": \"My Business\", \"rating\": 4.5, \"photoSrc\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"reviewCount\": 100, \"address\": \"123 Main St\", \"config\": {\"reviewCountText\": \"100 reviews\", \"decimalRating\": 4.5, \"showVerifiedLicenseBadge\": false}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.small-business-passport",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

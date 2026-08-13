@@ -1,0 +1,1184 @@
+.class public final Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;
+.super Ljava/lang/Object;
+.source "ConsumerVideo.kt"
+
+
+# annotations
+.annotation runtime Lcom/yelp/android/ow/e;
+    generateAdapter = true
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000$\n\u0002\u0018\u0002\n\u0002\u0010\u0000\n\u0002\u0010\u0007\n\u0000\n\u0002\u0010\u000e\n\u0000\n\u0002\u0010\u0008\n\u0002\u0008\u0008\n\u0002\u0018\u0002\n\u0002\u0008\u0007\u0008\u0087\u0008\u0018\u00002\u00020\u0001B\u0083\u0001\u0012\u0008\u0008\u0001\u0010\u0003\u001a\u00020\u0002\u0012\u0008\u0008\u0001\u0010\u0005\u001a\u00020\u0004\u0012\u0008\u0008\u0001\u0010\u0007\u001a\u00020\u0006\u0012\u0008\u0008\u0001\u0010\u0008\u001a\u00020\u0004\u0012\u0008\u0008\u0001\u0010\t\u001a\u00020\u0006\u0012\u0008\u0008\u0001\u0010\n\u001a\u00020\u0004\u0012\u0008\u0008\u0001\u0010\u000b\u001a\u00020\u0004\u0012\u0008\u0008\u0001\u0010\u000c\u001a\u00020\u0004\u0012\u0008\u0008\u0001\u0010\r\u001a\u00020\u0004\u0012\u0008\u0008\u0001\u0010\u000e\u001a\u00020\u0004\u0012\n\u0008\u0003\u0010\u0010\u001a\u0004\u0018\u00010\u000f\u0012\n\u0008\u0003\u0010\u0011\u001a\u0004\u0018\u00010\u0004\u00a2\u0006\u0004\u0008\u0012\u0010\u0013J\u008c\u0001\u0010\u0014\u001a\u00020\u00002\u0008\u0008\u0003\u0010\u0003\u001a\u00020\u00022\u0008\u0008\u0003\u0010\u0005\u001a\u00020\u00042\u0008\u0008\u0003\u0010\u0007\u001a\u00020\u00062\u0008\u0008\u0003\u0010\u0008\u001a\u00020\u00042\u0008\u0008\u0003\u0010\t\u001a\u00020\u00062\u0008\u0008\u0003\u0010\n\u001a\u00020\u00042\u0008\u0008\u0003\u0010\u000b\u001a\u00020\u00042\u0008\u0008\u0003\u0010\u000c\u001a\u00020\u00042\u0008\u0008\u0003\u0010\r\u001a\u00020\u00042\u0008\u0008\u0003\u0010\u000e\u001a\u00020\u00042\n\u0008\u0003\u0010\u0010\u001a\u0004\u0018\u00010\u000f2\n\u0008\u0003\u0010\u0011\u001a\u0004\u0018\u00010\u0004H\u00c6\u0001\u00a2\u0006\u0004\u0008\u0014\u0010\u0015\u00a8\u0006\u0016"
+    }
+    d2 = {
+        "Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;",
+        "",
+        "",
+        "aspectRatio",
+        "",
+        "businessId",
+        "",
+        "createdTimestamp",
+        "embedCode",
+        "feedbackPositiveCount",
+        "id",
+        "playerCode",
+        "providerAccountId",
+        "thumbnailUrl",
+        "userId",
+        "Lcom/yelp/android/apis/mobileapi/models/VideoPublication;",
+        "videoPublication",
+        "caption",
+        "<init>",
+        "(FLjava/lang/String;ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/yelp/android/apis/mobileapi/models/VideoPublication;Ljava/lang/String;)V",
+        "copy",
+        "(FLjava/lang/String;ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/yelp/android/apis/mobileapi/models/VideoPublication;Ljava/lang/String;)Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;",
+        "moshi-models_prodRelease"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x2,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field public final a:F
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "aspect_ratio"
+    .end annotation
+.end field
+
+.field public final b:Ljava/lang/String;
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "business_id"
+    .end annotation
+.end field
+
+.field public final c:I
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "created_timestamp"
+    .end annotation
+.end field
+
+.field public final d:Ljava/lang/String;
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "embed_code"
+    .end annotation
+.end field
+
+.field public final e:I
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "feedback_positive_count"
+    .end annotation
+.end field
+
+.field public final f:Ljava/lang/String;
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "id"
+    .end annotation
+.end field
+
+.field public final g:Ljava/lang/String;
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "player_code"
+    .end annotation
+.end field
+
+.field public final h:Ljava/lang/String;
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "provider_account_id"
+    .end annotation
+.end field
+
+.field public final i:Ljava/lang/String;
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "thumbnail_url"
+    .end annotation
+.end field
+
+.field public final j:Ljava/lang/String;
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "user_id"
+    .end annotation
+.end field
+
+.field public final k:Lcom/yelp/android/apis/mobileapi/models/VideoPublication;
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "video_publication"
+    .end annotation
+.end field
+
+.field public final l:Ljava/lang/String;
+    .annotation runtime Lcom/yelp/android/ow/c;
+        name = "caption"
+    .end annotation
+.end field
+
+
+# direct methods
+.method public constructor <init>(FLjava/lang/String;ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/yelp/android/apis/mobileapi/models/VideoPublication;Ljava/lang/String;)V
+    .locals 1
+    .param p1    # F
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "aspect_ratio"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "business_id"
+        .end annotation
+    .end param
+    .param p3    # I
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "created_timestamp"
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "embed_code"
+        .end annotation
+    .end param
+    .param p5    # I
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "feedback_positive_count"
+        .end annotation
+    .end param
+    .param p6    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "id"
+        .end annotation
+    .end param
+    .param p7    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "player_code"
+        .end annotation
+    .end param
+    .param p8    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "provider_account_id"
+        .end annotation
+    .end param
+    .param p9    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "thumbnail_url"
+        .end annotation
+    .end param
+    .param p10    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "user_id"
+        .end annotation
+    .end param
+    .param p11    # Lcom/yelp/android/apis/mobileapi/models/VideoPublication;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "video_publication"
+        .end annotation
+    .end param
+    .param p12    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/networking/util/XNullable;
+        .end annotation
+
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "caption"
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "businessId"
+
+    .line 2
+    .line 3
+    invoke-static {p2, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 4
+    .line 5
+    .line 6
+    const-string v0, "embedCode"
+
+    .line 7
+    .line 8
+    invoke-static {p4, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 9
+    .line 10
+    .line 11
+    const-string v0, "id"
+
+    .line 12
+    .line 13
+    invoke-static {p6, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 14
+    .line 15
+    .line 16
+    const-string v0, "playerCode"
+
+    .line 17
+    .line 18
+    invoke-static {p7, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 19
+    .line 20
+    .line 21
+    const-string v0, "providerAccountId"
+
+    .line 22
+    .line 23
+    invoke-static {p8, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 24
+    .line 25
+    .line 26
+    const-string v0, "thumbnailUrl"
+
+    .line 27
+    .line 28
+    invoke-static {p9, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 29
+    .line 30
+    .line 31
+    const-string v0, "userId"
+
+    .line 32
+    .line 33
+    invoke-static {p10, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 37
+    .line 38
+    .line 39
+    iput p1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->a:F
+
+    .line 40
+    .line 41
+    iput-object p2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->b:Ljava/lang/String;
+
+    .line 42
+    .line 43
+    iput p3, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->c:I
+
+    .line 44
+    .line 45
+    iput-object p4, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->d:Ljava/lang/String;
+
+    .line 46
+    .line 47
+    iput p5, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->e:I
+
+    .line 48
+    .line 49
+    iput-object p6, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->f:Ljava/lang/String;
+
+    .line 50
+    .line 51
+    iput-object p7, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->g:Ljava/lang/String;
+
+    .line 52
+    .line 53
+    iput-object p8, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->h:Ljava/lang/String;
+
+    .line 54
+    .line 55
+    iput-object p9, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->i:Ljava/lang/String;
+
+    .line 56
+    .line 57
+    iput-object p10, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->j:Ljava/lang/String;
+
+    .line 58
+    .line 59
+    iput-object p11, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->k:Lcom/yelp/android/apis/mobileapi/models/VideoPublication;
+
+    .line 60
+    .line 61
+    iput-object p12, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->l:Ljava/lang/String;
+
+    .line 62
+    .line 63
+    return-void
+.end method
+
+
+# virtual methods
+.method public final copy(FLjava/lang/String;ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/yelp/android/apis/mobileapi/models/VideoPublication;Ljava/lang/String;)Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;
+    .locals 14
+    .param p1    # F
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "aspect_ratio"
+        .end annotation
+    .end param
+    .param p2    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "business_id"
+        .end annotation
+    .end param
+    .param p3    # I
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "created_timestamp"
+        .end annotation
+    .end param
+    .param p4    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "embed_code"
+        .end annotation
+    .end param
+    .param p5    # I
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "feedback_positive_count"
+        .end annotation
+    .end param
+    .param p6    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "id"
+        .end annotation
+    .end param
+    .param p7    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "player_code"
+        .end annotation
+    .end param
+    .param p8    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "provider_account_id"
+        .end annotation
+    .end param
+    .param p9    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "thumbnail_url"
+        .end annotation
+    .end param
+    .param p10    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "user_id"
+        .end annotation
+    .end param
+    .param p11    # Lcom/yelp/android/apis/mobileapi/models/VideoPublication;
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "video_publication"
+        .end annotation
+    .end param
+    .param p12    # Ljava/lang/String;
+        .annotation runtime Lcom/yelp/android/networking/util/XNullable;
+        .end annotation
+
+        .annotation runtime Lcom/yelp/android/ow/c;
+            name = "caption"
+        .end annotation
+    .end param
+
+    .line 1
+    const-string v0, "businessId"
+
+    .line 2
+    .line 3
+    move-object/from16 v3, p2
+
+    .line 4
+    .line 5
+    invoke-static {v3, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    const-string v0, "embedCode"
+
+    .line 9
+    .line 10
+    move-object/from16 v5, p4
+
+    .line 11
+    .line 12
+    invoke-static {v5, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const-string v0, "id"
+
+    .line 16
+    .line 17
+    move-object/from16 v7, p6
+
+    .line 18
+    .line 19
+    invoke-static {v7, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 20
+    .line 21
+    .line 22
+    const-string v0, "playerCode"
+
+    .line 23
+    .line 24
+    move-object/from16 v8, p7
+
+    .line 25
+    .line 26
+    invoke-static {v8, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 27
+    .line 28
+    .line 29
+    const-string v0, "providerAccountId"
+
+    .line 30
+    .line 31
+    move-object/from16 v9, p8
+
+    .line 32
+    .line 33
+    invoke-static {v9, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 34
+    .line 35
+    .line 36
+    const-string v0, "thumbnailUrl"
+
+    .line 37
+    .line 38
+    move-object/from16 v10, p9
+
+    .line 39
+    .line 40
+    invoke-static {v10, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 41
+    .line 42
+    .line 43
+    const-string v0, "userId"
+
+    .line 44
+    .line 45
+    move-object/from16 v11, p10
+
+    .line 46
+    .line 47
+    invoke-static {v11, v0}, Lcom/yelp/android/j72/l;->h(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 48
+    .line 49
+    .line 50
+    new-instance v1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;
+
+    .line 51
+    .line 52
+    move v2, p1
+
+    .line 53
+    move/from16 v4, p3
+
+    .line 54
+    .line 55
+    move/from16 v6, p5
+
+    .line 56
+    .line 57
+    move-object/from16 v12, p11
+
+    .line 58
+    .line 59
+    move-object/from16 v13, p12
+
+    .line 60
+    .line 61
+    invoke-direct/range {v1 .. v13}, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;-><init>(FLjava/lang/String;ILjava/lang/String;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/yelp/android/apis/mobileapi/models/VideoPublication;Ljava/lang/String;)V
+
+    .line 62
+    .line 63
+    .line 64
+    return-object v1
+.end method
+
+.method public final equals(Ljava/lang/Object;)Z
+    .locals 4
+
+    .line 1
+    const/4 v0, 0x1
+
+    .line 2
+    if-ne p0, p1, :cond_0
+
+    .line 3
+    .line 4
+    return v0
+
+    .line 5
+    :cond_0
+    instance-of v1, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;
+
+    .line 6
+    .line 7
+    const/4 v2, 0x0
+
+    .line 8
+    if-nez v1, :cond_1
+
+    .line 9
+    .line 10
+    return v2
+
+    .line 11
+    :cond_1
+    check-cast p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;
+
+    .line 12
+    .line 13
+    iget v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->a:F
+
+    .line 14
+    .line 15
+    iget v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->a:F
+
+    .line 16
+    .line 17
+    invoke-static {v1, v3}, Ljava/lang/Float;->compare(FF)I
+
+    .line 18
+    .line 19
+    .line 20
+    move-result v1
+
+    .line 21
+    if-eqz v1, :cond_2
+
+    .line 22
+    .line 23
+    return v2
+
+    .line 24
+    :cond_2
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->b:Ljava/lang/String;
+
+    .line 25
+    .line 26
+    iget-object v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->b:Ljava/lang/String;
+
+    .line 27
+    .line 28
+    invoke-static {v1, v3}, Lcom/yelp/android/j72/l;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 29
+    .line 30
+    .line 31
+    move-result v1
+
+    .line 32
+    if-nez v1, :cond_3
+
+    .line 33
+    .line 34
+    return v2
+
+    .line 35
+    :cond_3
+    iget v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->c:I
+
+    .line 36
+    .line 37
+    iget v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->c:I
+
+    .line 38
+    .line 39
+    if-eq v1, v3, :cond_4
+
+    .line 40
+    .line 41
+    return v2
+
+    .line 42
+    :cond_4
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->d:Ljava/lang/String;
+
+    .line 43
+    .line 44
+    iget-object v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->d:Ljava/lang/String;
+
+    .line 45
+    .line 46
+    invoke-static {v1, v3}, Lcom/yelp/android/j72/l;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 47
+    .line 48
+    .line 49
+    move-result v1
+
+    .line 50
+    if-nez v1, :cond_5
+
+    .line 51
+    .line 52
+    return v2
+
+    .line 53
+    :cond_5
+    iget v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->e:I
+
+    .line 54
+    .line 55
+    iget v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->e:I
+
+    .line 56
+    .line 57
+    if-eq v1, v3, :cond_6
+
+    .line 58
+    .line 59
+    return v2
+
+    .line 60
+    :cond_6
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->f:Ljava/lang/String;
+
+    .line 61
+    .line 62
+    iget-object v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->f:Ljava/lang/String;
+
+    .line 63
+    .line 64
+    invoke-static {v1, v3}, Lcom/yelp/android/j72/l;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 65
+    .line 66
+    .line 67
+    move-result v1
+
+    .line 68
+    if-nez v1, :cond_7
+
+    .line 69
+    .line 70
+    return v2
+
+    .line 71
+    :cond_7
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->g:Ljava/lang/String;
+
+    .line 72
+    .line 73
+    iget-object v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->g:Ljava/lang/String;
+
+    .line 74
+    .line 75
+    invoke-static {v1, v3}, Lcom/yelp/android/j72/l;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 76
+    .line 77
+    .line 78
+    move-result v1
+
+    .line 79
+    if-nez v1, :cond_8
+
+    .line 80
+    .line 81
+    return v2
+
+    .line 82
+    :cond_8
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->h:Ljava/lang/String;
+
+    .line 83
+    .line 84
+    iget-object v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->h:Ljava/lang/String;
+
+    .line 85
+    .line 86
+    invoke-static {v1, v3}, Lcom/yelp/android/j72/l;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 87
+    .line 88
+    .line 89
+    move-result v1
+
+    .line 90
+    if-nez v1, :cond_9
+
+    .line 91
+    .line 92
+    return v2
+
+    .line 93
+    :cond_9
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->i:Ljava/lang/String;
+
+    .line 94
+    .line 95
+    iget-object v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->i:Ljava/lang/String;
+
+    .line 96
+    .line 97
+    invoke-static {v1, v3}, Lcom/yelp/android/j72/l;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 98
+    .line 99
+    .line 100
+    move-result v1
+
+    .line 101
+    if-nez v1, :cond_a
+
+    .line 102
+    .line 103
+    return v2
+
+    .line 104
+    :cond_a
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->j:Ljava/lang/String;
+
+    .line 105
+    .line 106
+    iget-object v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->j:Ljava/lang/String;
+
+    .line 107
+    .line 108
+    invoke-static {v1, v3}, Lcom/yelp/android/j72/l;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 109
+    .line 110
+    .line 111
+    move-result v1
+
+    .line 112
+    if-nez v1, :cond_b
+
+    .line 113
+    .line 114
+    return v2
+
+    .line 115
+    :cond_b
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->k:Lcom/yelp/android/apis/mobileapi/models/VideoPublication;
+
+    .line 116
+    .line 117
+    iget-object v3, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->k:Lcom/yelp/android/apis/mobileapi/models/VideoPublication;
+
+    .line 118
+    .line 119
+    invoke-static {v1, v3}, Lcom/yelp/android/j72/l;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 120
+    .line 121
+    .line 122
+    move-result v1
+
+    .line 123
+    if-nez v1, :cond_c
+
+    .line 124
+    .line 125
+    return v2
+
+    .line 126
+    :cond_c
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->l:Ljava/lang/String;
+
+    .line 127
+    .line 128
+    iget-object p1, p1, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->l:Ljava/lang/String;
+
+    .line 129
+    .line 130
+    invoke-static {v1, p1}, Lcom/yelp/android/j72/l;->c(Ljava/lang/Object;Ljava/lang/Object;)Z
+
+    .line 131
+    .line 132
+    .line 133
+    move-result p1
+
+    .line 134
+    if-nez p1, :cond_d
+
+    .line 135
+    .line 136
+    return v2
+
+    .line 137
+    :cond_d
+    return v0
+.end method
+
+.method public final hashCode()I
+    .locals 4
+
+    .line 1
+    iget v0, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->a:F
+
+    .line 2
+    .line 3
+    invoke-static {v0}, Ljava/lang/Float;->hashCode(F)I
+
+    .line 4
+    .line 5
+    .line 6
+    move-result v0
+
+    .line 7
+    const/16 v1, 0x1f
+
+    .line 8
+    .line 9
+    mul-int/2addr v0, v1
+
+    .line 10
+    iget-object v2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->b:Ljava/lang/String;
+
+    .line 11
+    .line 12
+    invoke-static {v0, v1, v2}, Lcom/yelp/android/z2/c0;->a(IILjava/lang/String;)I
+
+    .line 13
+    .line 14
+    .line 15
+    move-result v0
+
+    .line 16
+    iget v2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->c:I
+
+    .line 17
+    .line 18
+    invoke-static {v2, v0, v1}, Lcom/yelp/android/x1/u0;->a(III)I
+
+    .line 19
+    .line 20
+    .line 21
+    move-result v0
+
+    .line 22
+    iget-object v2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->d:Ljava/lang/String;
+
+    .line 23
+    .line 24
+    invoke-static {v0, v1, v2}, Lcom/yelp/android/z2/c0;->a(IILjava/lang/String;)I
+
+    .line 25
+    .line 26
+    .line 27
+    move-result v0
+
+    .line 28
+    iget v2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->e:I
+
+    .line 29
+    .line 30
+    invoke-static {v2, v0, v1}, Lcom/yelp/android/x1/u0;->a(III)I
+
+    .line 31
+    .line 32
+    .line 33
+    move-result v0
+
+    .line 34
+    iget-object v2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->f:Ljava/lang/String;
+
+    .line 35
+    .line 36
+    invoke-static {v0, v1, v2}, Lcom/yelp/android/z2/c0;->a(IILjava/lang/String;)I
+
+    .line 37
+    .line 38
+    .line 39
+    move-result v0
+
+    .line 40
+    iget-object v2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->g:Ljava/lang/String;
+
+    .line 41
+    .line 42
+    invoke-static {v0, v1, v2}, Lcom/yelp/android/z2/c0;->a(IILjava/lang/String;)I
+
+    .line 43
+    .line 44
+    .line 45
+    move-result v0
+
+    .line 46
+    iget-object v2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->h:Ljava/lang/String;
+
+    .line 47
+    .line 48
+    invoke-static {v0, v1, v2}, Lcom/yelp/android/z2/c0;->a(IILjava/lang/String;)I
+
+    .line 49
+    .line 50
+    .line 51
+    move-result v0
+
+    .line 52
+    iget-object v2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->i:Ljava/lang/String;
+
+    .line 53
+    .line 54
+    invoke-static {v0, v1, v2}, Lcom/yelp/android/z2/c0;->a(IILjava/lang/String;)I
+
+    .line 55
+    .line 56
+    .line 57
+    move-result v0
+
+    .line 58
+    iget-object v2, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->j:Ljava/lang/String;
+
+    .line 59
+    .line 60
+    invoke-static {v0, v1, v2}, Lcom/yelp/android/z2/c0;->a(IILjava/lang/String;)I
+
+    .line 61
+    .line 62
+    .line 63
+    move-result v0
+
+    .line 64
+    const/4 v2, 0x0
+
+    .line 65
+    iget-object v3, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->k:Lcom/yelp/android/apis/mobileapi/models/VideoPublication;
+
+    .line 66
+    .line 67
+    if-nez v3, :cond_0
+
+    .line 68
+    .line 69
+    move v3, v2
+
+    .line 70
+    goto :goto_0
+
+    .line 71
+    :cond_0
+    invoke-virtual {v3}, Lcom/yelp/android/apis/mobileapi/models/VideoPublication;->hashCode()I
+
+    .line 72
+    .line 73
+    .line 74
+    move-result v3
+
+    .line 75
+    :goto_0
+    add-int/2addr v0, v3
+
+    .line 76
+    mul-int/2addr v0, v1
+
+    .line 77
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->l:Ljava/lang/String;
+
+    .line 78
+    .line 79
+    if-nez v1, :cond_1
+
+    .line 80
+    .line 81
+    goto :goto_1
+
+    .line 82
+    :cond_1
+    invoke-virtual {v1}, Ljava/lang/String;->hashCode()I
+
+    .line 83
+    .line 84
+    .line 85
+    move-result v2
+
+    .line 86
+    :goto_1
+    add-int/2addr v0, v2
+
+    .line 87
+    return v0
+.end method
+
+.method public final toString()Ljava/lang/String;
+    .locals 5
+
+    .line 1
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    .line 2
+    .line 3
+    const-string v1, "ConsumerVideo(aspectRatio="
+
+    .line 4
+    .line 5
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    .line 6
+    .line 7
+    .line 8
+    iget v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->a:F
+
+    .line 9
+    .line 10
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    .line 11
+    .line 12
+    .line 13
+    const-string v1, ", businessId="
+
+    .line 14
+    .line 15
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 16
+    .line 17
+    .line 18
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->b:Ljava/lang/String;
+
+    .line 19
+    .line 20
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 21
+    .line 22
+    .line 23
+    const-string v1, ", createdTimestamp="
+
+    .line 24
+    .line 25
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 26
+    .line 27
+    .line 28
+    const-string v1, ", embedCode="
+
+    .line 29
+    .line 30
+    const-string v2, ", feedbackPositiveCount="
+
+    .line 31
+    .line 32
+    iget v3, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->c:I
+
+    .line 33
+    .line 34
+    iget-object v4, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->d:Ljava/lang/String;
+
+    .line 35
+    .line 36
+    invoke-static {v3, v1, v4, v2, v0}, Lcom/yelp/android/dj/m;->b(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)V
+
+    .line 37
+    .line 38
+    .line 39
+    const-string v1, ", id="
+
+    .line 40
+    .line 41
+    const-string v2, ", playerCode="
+
+    .line 42
+    .line 43
+    iget v3, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->e:I
+
+    .line 44
+    .line 45
+    iget-object v4, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->f:Ljava/lang/String;
+
+    .line 46
+    .line 47
+    invoke-static {v3, v1, v4, v2, v0}, Lcom/yelp/android/dj/m;->b(ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/StringBuilder;)V
+
+    .line 48
+    .line 49
+    .line 50
+    const-string v1, ", providerAccountId="
+
+    .line 51
+    .line 52
+    const-string v2, ", thumbnailUrl="
+
+    .line 53
+    .line 54
+    iget-object v3, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->g:Ljava/lang/String;
+
+    .line 55
+    .line 56
+    iget-object v4, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->h:Ljava/lang/String;
+
+    .line 57
+    .line 58
+    invoke-static {v0, v3, v1, v4, v2}, Lcom/yelp/android/ac/k0;->a(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 59
+    .line 60
+    .line 61
+    const-string v1, ", userId="
+
+    .line 62
+    .line 63
+    const-string v2, ", videoPublication="
+
+    .line 64
+    .line 65
+    iget-object v3, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->i:Ljava/lang/String;
+
+    .line 66
+    .line 67
+    iget-object v4, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->j:Ljava/lang/String;
+
+    .line 68
+    .line 69
+    invoke-static {v0, v3, v1, v4, v2}, Lcom/yelp/android/ac/k0;->a(Ljava/lang/StringBuilder;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 70
+    .line 71
+    .line 72
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->k:Lcom/yelp/android/apis/mobileapi/models/VideoPublication;
+
+    .line 73
+    .line 74
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/Object;)Ljava/lang/StringBuilder;
+
+    .line 75
+    .line 76
+    .line 77
+    const-string v1, ", caption="
+
+    .line 78
+    .line 79
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 80
+    .line 81
+    .line 82
+    iget-object v1, p0, Lcom/yelp/android/apis/mobileapi/models/ConsumerVideo;->l:Ljava/lang/String;
+
+    .line 83
+    .line 84
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 85
+    .line 86
+    .line 87
+    const-string v1, ")"
+
+    .line 88
+    .line 89
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    .line 90
+    .line 91
+    .line 92
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    .line 93
+    .line 94
+    .line 95
+    move-result-object v0
+
+    .line 96
+    return-object v0
+.end method

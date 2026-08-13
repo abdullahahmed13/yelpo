@@ -1,0 +1,51 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.large-business-passport",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "LargeBusinessPassportV1-simple",
+                            "LargeBusinessPassportV1-with-details",
+                            "LargeBusinessPassportV1-with-detail-2"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "LargeBusinessPassportV1-simple",
+                    "type": "chaos.experimental.large-business-passport.v1",
+                    "parameters": "{\"name\": \"The Business Name\", \"businessPhoto\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "LargeBusinessPassportV1-with-details",
+                    "type": "chaos.experimental.large-business-passport.v1",
+                    "parameters": "{\"name\": \"The Business Name\", \"businessPhoto\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"address\": \"1234 Main St\", \"categories\": [\"Category 1\", \"Category 2\"], \"priceRange\": \"$$\", \"rating\": 4.5, \"config\": {\"distance\": \"1.2 miles\", \"reviewCountText\": \"123 reviews\", \"decimalRating\": 4.5, \"verifiedLicense\": \"in-body\", \"yelpGuaranteed\": \"in-body\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "LargeBusinessPassportV1-with-detail-2",
+                    "type": "chaos.experimental.large-business-passport.v1",
+                    "parameters": "{\"name\": \"The Business Name\", \"businessPhoto\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"address\": \"1234 Main St\", \"categories\": [\"Category 1\", \"Category 2\"], \"priceRange\": \"$$\", \"rating\": 4.5, \"config\": {\"distance\": \"1.2 miles\", \"reviewCountText\": \"123 reviews\", \"decimalRating\": 4.5, \"verifiedLicense\": \"in-title\", \"yelpGuaranteed\": \"in-title\"}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.large-business-passport",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

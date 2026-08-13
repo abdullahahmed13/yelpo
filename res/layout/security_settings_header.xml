@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/security_settings_header_content" android:background="@drawable/layout_filler" android:paddingLeft="20.0dip" android:paddingTop="20.0dip" android:paddingRight="20.0dip" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookTextView android:gravity="top" android:id="@id/your_sessions" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/your_sessions" style="@style/Cookbook.TextView.Header3" />
+    <com.yelp.android.cookbook.CookbookTextView android:gravity="top" android:id="@id/you_are_signed_in" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:text="@string/you_are_signed_in" android:layout_below="@id/your_sessions" style="@style/Cookbook.TextView.Body3_Regular" />
+    <com.yelp.android.cookbook.CookbookButton android:gravity="center|top" android:id="@id/end_all_sessions_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dip" android:text="@string/end_all_sessions" android:layout_below="@id/you_are_signed_in" android:textAlignment="center" style="@style/Cookbook.Button.Core.Secondary" />
+</RelativeLayout>

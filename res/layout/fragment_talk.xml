@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:layout_width="fill_parent" android:layout_height="wrap_content" app:elevation="0.0dip">
+        <androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|enterAlways" app:navigationIcon="@drawable/arrow_left_24x24" app:theme="@style/Theme.Yelp.WhiteToolbar" style="@style/Cookbook.Header" />
+    </com.google.android.material.appbar.AppBarLayout>
+    <com.yelp.android.widgets.YelpTabHost android:id="@android:id/tabhost" android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior">
+        <LinearLayout android:orientation="vertical" android:clipChildren="false" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <HorizontalScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:fillViewport="true">
+                <TabWidget android:orientation="horizontal" android:id="@android:id/tabs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:divider="@color/black_regular_interface_v2" android:elevation="@dimen/toolbar_elevation" style="@style/YelpTabs" />
+            </HorizontalScrollView>
+            <FrameLayout android:id="@android:id/tabcontent" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        </LinearLayout>
+    </com.yelp.android.widgets.YelpTabHost>
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

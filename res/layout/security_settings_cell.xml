@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/frame_4354" android:background="@drawable/layout_filler" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/security_settings_header_content" android:layout_alignParentTop="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/security_settings_divider" />
+    <RelativeLayout android:id="@id/frame_4353" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip" android:layout_alignParentLeft="true" android:layout_alignParentTop="true">
+        <include layout="@layout/security_settings_platform_icon" />
+        <RelativeLayout android:id="@id/frame_4352" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="16.0dip" android:layout_toRightOf="@id/platform_icon_border">
+            <include layout="@layout/security_settings_session_title" />
+            <RelativeLayout android:id="@id/session_location_and_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dip" android:layout_below="@id/session_title">
+                <include layout="@layout/security_settings_session_time" />
+                <include layout="@layout/security_settings_session_location" />
+            </RelativeLayout>
+        </RelativeLayout>
+        <include layout="@layout/security_settings_logout" />
+    </RelativeLayout>
+</RelativeLayout>

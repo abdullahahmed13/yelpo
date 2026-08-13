@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:rowCount="3" android:columnCount="2"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_margin="@dimen/sem_spacing_padding_200x" android:layout_column="0" android:contentDescription="@null" android:layout_row="0" android:layout_rowSpan="1" android:layout_columnSpan="2" android:layout_rowWeight="3.0" />
+    <Space android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_margin="@dimen/sem_spacing_padding_200x" android:layout_column="0" android:layout_row="1" android:layout_rowSpan="1" android:layout_columnSpan="2" android:layout_rowWeight="0.3" />
+    <ImageView android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_margin="@dimen/sem_spacing_padding_200x" android:layout_column="0" android:contentDescription="@null" android:layout_row="2" android:layout_rowWeight="1.0" android:layout_columnWeight="1.0" />
+    <ImageView android:layout_width="0.0dip" android:layout_height="0.0dip" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:layout_column="1" android:contentDescription="@null" android:layout_row="2" android:layout_rowWeight="1.0" android:layout_columnWeight="1.0" />
+</GridLayout>

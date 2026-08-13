@@ -1,0 +1,50 @@
+.class public final synthetic Lcom/google/android/gms/internal/location/zzcf;
+.super Ljava/lang/Object;
+.source "com.google.android.gms:play-services-location@@21.0.1"
+
+# interfaces
+.implements Lcom/yelp/android/ap/h;
+
+
+# instance fields
+.field public final synthetic zza:Lcom/google/android/gms/common/internal/ICancelToken;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/google/android/gms/common/internal/ICancelToken;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lcom/google/android/gms/internal/location/zzcf;->zza:Lcom/google/android/gms/common/internal/ICancelToken;
+
+    .line 5
+    .line 6
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onCanceled()V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/google/android/gms/internal/location/zzcf;->zza:Lcom/google/android/gms/common/internal/ICancelToken;
+
+    .line 2
+    .line 3
+    :try_start_0
+    invoke-interface {v0}, Lcom/google/android/gms/common/internal/ICancelToken;->cancel()V
+    :try_end_0
+    .catch Landroid/os/RemoteException; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 4
+    .line 5
+    .line 6
+    :catch_0
+    return-void
+.end method

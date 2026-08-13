@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/closed_restaurant_error_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="@dimen/sem_spacing_padding_300x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" app:layout_behavior="@string/appbar_scrolling_view_behavior"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/error_image" android:layout_width="@dimen/platform_error_image_width" android:layout_height="@dimen/platform_error_image_height" android:layout_marginBottom="@dimen/sem_spacing_padding_400x" android:src="@null" android:contentDescription="@string/something_funky_with_yelp" />
+    <TextView android:gravity="center" android:id="@id/error_message" android:layout_width="@dimen/platform_error_text_width" android:layout_height="wrap_content" android:text="@string/something_funky_with_yelp" style="@style/TitleText" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/error_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/refresh" style="@style/Cookbook.Button.Core.Ghost" />
+</LinearLayout>

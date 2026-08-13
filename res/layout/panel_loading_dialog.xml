@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingLeft="@dimen/sem_spacing_gap_200x" android:paddingTop="@dimen/sem_spacing_gap_300x" android:paddingRight="@dimen/sem_spacing_gap_200x" android:paddingBottom="@dimen/sem_spacing_gap_300x" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@android:id/progress" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="@dimen/sem_spacing_gap_200x" android:indeterminateDrawable="@drawable/spinner_small" android:layout_marginStart="@dimen/sem_spacing_gap_200x" />
+    <TextView android:textSize="@dimen/abc_text_size_menu_material" android:id="@android:id/message" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_gap_300x" android:layout_marginRight="@dimen/sem_spacing_gap_200x" android:text="@string/loading" android:layout_marginStart="@dimen/sem_spacing_gap_300x" android:layout_marginEnd="@dimen/sem_spacing_gap_200x" />
+</LinearLayout>

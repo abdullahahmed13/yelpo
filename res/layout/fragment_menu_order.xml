@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.ui.widgets.recyclerview.YelpRecyclerView android:id="@id/menu_recycler_view" android:background="@color/sem_color_bg_default" android:paddingBottom="@dimen/tab_bar_height" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <com.yelp.android.widgets.Fab android:id="@id/sections_fab" android:layout_width="@dimen/fab_button_size" android:layout_height="@dimen/fab_button_size" android:layout_marginBottom="@dimen/ref_spacing_1200x" android:src="@drawable/list_24x24" android:tint="@color/blue_dark_interface_v2" android:layout_alignParentBottom="true" android:contentDescription="@string/food_ordering_menu_fab_description" android:layout_marginEnd="@dimen/sem_spacing_padding_300x" android:layout_alignParentEnd="true" app:backgroundTint="@color/white_interface" />
+        <com.gordonwong.materialsheetfab.DimOverlayFrameLayout android:id="@id/fab_overlay" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+        <io.codetail.widget.RevealLinearLayout android:gravity="end|bottom" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <androidx.cardview.widget.CardView android:id="@id/fab_sheet" android:layout_width="@dimen/fab_card_width" android:layout_height="wrap_content" app:backgroundTint="@color/white_interface">
+                <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:id="@id/fab_item_list" android:paddingTop="@dimen/sem_spacing_padding_100x" android:paddingBottom="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                </ScrollView>
+            </androidx.cardview.widget.CardView>
+        </io.codetail.widget.RevealLinearLayout>
+    </RelativeLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

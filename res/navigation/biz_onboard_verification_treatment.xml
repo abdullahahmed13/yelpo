@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/verificationTreatment" app:startDestination="@id/verificationPicker"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:label="@string/biz_onboard_verify_your_business" android:name="com.yelp.android.bizonboard.verification.ui.TreatmentVerificationPickerFragment" android:id="@id/verificationPicker">
+        <argument android:name="businessId" app:argType="string" />
+        <argument android:name="businessName" app:argType="string" />
+        <argument android:name="businessAddress" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="businessPhotoUri" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="localizedPhone" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="extension" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="showEmailWarning" android:defaultValue="false" app:argType="boolean" />
+        <action android:id="@id/verificationPickerToSetBusinessPhoneNumber" app:destination="@id/setBusinessPhoneNumber" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/verificationPickerToSmsVerification" app:destination="@id/smsVerification" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/verificationPickerToCallVerification" app:destination="@id/callVerification" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/verificationPickerToUpdatePhoneNumber" app:destination="@id/updatePhoneNumber" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+        <action android:id="@id/verificationPickerToTwoButtonsDialog" app:destination="@id/twoButtonsDialog" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:label="@string/biz_onboard_verify_your_business" android:name="com.yelp.android.bizonboard.verification.ui.SetBusinessPhoneNumberFragment" android:id="@id/setBusinessPhoneNumber">
+        <argument android:name="businessId" app:argType="string" />
+        <argument android:name="isInvalidPhoneNumber" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="isInvalidPhoneExtension" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="isUpdate" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="isPhoneNumberEditable" android:defaultValue="true" app:argType="boolean" />
+        <argument android:name="isEditPhone" app:argType="boolean" />
+        <action android:id="@id/setBusinessPhoneNumberToVerificationPicker" app:destination="@id/verificationPicker" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" app:popUpTo="@id/verification">
+            <argument android:name="businessId" app:argType="string" />
+        </action>
+    </fragment>
+    <fragment android:label="@string/biz_onboard_verify_your_business" android:name="com.yelp.android.bizonboard.verification.ui.SmsVerificationFragment" android:id="@id/smsVerification">
+        <argument android:name="businessId" app:argType="string" />
+        <argument android:name="claimId" app:argType="string" />
+        <argument android:name="localizedPhone" app:argType="string" app:nullable="true" />
+        <argument android:name="dialablePhone" app:argType="string" app:nullable="true" />
+        <action android:id="@id/smsVerificationToTwoButtonsDialog" app:destination="@id/twoButtonsDialog" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:label="@string/biz_onboard_verify_your_business" android:name="com.yelp.android.bizonboard.verification.ui.CallVerificationFragment" android:id="@id/callVerification">
+        <argument android:name="businessId" app:argType="string" />
+        <argument android:name="claimId" app:argType="string" />
+        <argument android:name="localizedPhone" app:argType="string" />
+        <argument android:name="dialablePhone" app:argType="string" />
+        <argument android:name="phoneExtension" app:argType="string" app:nullable="true" />
+        <argument android:name="isMobilePhone" app:argType="boolean" />
+        <action android:id="@id/callVerificationToTwoButtonsDialog" app:destination="@id/twoButtonsDialog" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <fragment android:label="@string/activation_link_title" android:name="com.yelp.android.bizonboard.verification.ui.ActivationLinkFragment" android:id="@id/activationLink">
+        <argument android:name="businessId" app:argType="string" />
+        <argument android:name="localizedPhone" app:argType="string" app:nullable="true" />
+        <argument android:name="emailAddressDomain" app:argType="string" app:nullable="true" />
+        <action android:id="@id/activationLinkToActivationLinkSuccess" app:destination="@id/activationLinkSuccess" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" app:popUpTo="@id/activationLink" app:popUpToInclusive="true" />
+    </fragment>
+    <fragment android:label="@string/activation_link_success_title" android:name="com.yelp.android.bizonboard.verification.ui.ActivationLinkSuccessFragment" android:id="@id/activationLinkSuccess">
+        <argument android:name="businessId" app:argType="string" />
+    </fragment>
+    <fragment android:label="@string/schedule_a_reminder_title" android:name="com.yelp.android.bizonboard.verification.ui.ScheduleAReminderFragment" android:id="@id/scheduleAReminder">
+        <argument android:name="businessId" app:argType="string" />
+        <argument android:name="localizedPhone" app:argType="string" />
+        <action android:id="@id/scheduleAReminderToActivationLinkSuccess" app:destination="@id/activationLinkSuccess" app:enterAnim="@anim/nav_default_enter_anim" app:exitAnim="@anim/nav_default_exit_anim" app:popEnterAnim="@anim/nav_default_pop_enter_anim" app:popExitAnim="@anim/nav_default_pop_exit_anim" />
+    </fragment>
+    <dialog android:name="com.yelp.android.bizonboard.verification.ui.TwoButtonsDialogFragment" android:id="@id/twoButtonsDialog">
+        <argument android:name="title" app:argType="string" />
+        <argument android:name="subtitle" app:argType="string" />
+        <argument android:name="primaryButton" app:argType="string" />
+        <argument android:name="secondaryButton" app:argType="string" />
+    </dialog>
+</navigation>

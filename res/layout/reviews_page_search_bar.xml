@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:background="@color/sem_color_bg_default" android:paddingBottom="@dimen/legacy_cookbook_size_16" android:layout_width="fill_parent" android:layout_height="wrap_content" android:elevation="@dimen/legacy_cookbook_size_4"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookSearchBox android:id="@id/search_box" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="@dimen/legacy_cookbook_size_20" app:layout_constraintTop_toTopOf="parent" app:searchBox_HintText="@string/search_reviews" app:searchBox_Icon="@drawable/search_v2_24x24" />
+</androidx.constraintlayout.widget.ConstraintLayout>

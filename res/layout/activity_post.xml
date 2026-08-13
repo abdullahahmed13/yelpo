@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@id/scroll_wrapper" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <EditText android:id="@id/post_title_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_300x" android:hint="@string/title" android:maxLines="3" android:inputType="textShortMessage|textCapSentences|textAutoCorrect|textMultiLine" android:imeOptions="actionNext|flagNoExtractUi" />
+        <TextView android:textAppearance="@style/SectionText" android:gravity="center_vertical" android:id="@id/select_category" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_300x" android:text="@string/select_category" style="@style/Widget.AppCompat.Spinner.Underlined" />
+        <EditText android:id="@id/post_message_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="@string/start_typing" android:maxLines="@integer/max_edittext_lines" android:maxLength="@integer/max_talk_post_length" android:inputType="textLongMessage|textCapSentences|textAutoCorrect|textMultiLine" android:imeOptions="flagNoExtractUi" />
+        <Button android:textStyle="bold" android:id="@id/post_button" android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:text="@string/post" android:layout_weight="0.0" />
+    </LinearLayout>
+</ScrollView>

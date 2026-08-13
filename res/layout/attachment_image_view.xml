@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookImageView android:id="@id/imageItem" android:layout_width="@dimen/attachment_image" android:layout_height="@dimen/attachment_image" android:layout_margin="@dimen/sem_spacing_padding_50x" android:layout_marginTop="0.0dip" android:src="@drawable/default_user_avatar_32x32" android:scaleType="centerCrop" android:contentDescription="@null" app:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

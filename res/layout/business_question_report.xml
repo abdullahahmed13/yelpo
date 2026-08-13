@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/report_question" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Button android:textColor="@color/gray_regular_interface" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/report_button" android:background="@color/transparent" android:paddingTop="@dimen/sem_spacing_padding_100x" android:paddingBottom="@dimen/sem_spacing_padding_100x" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:text="@string/report_question" android:drawableLeft="@drawable/flag_18x18" android:drawablePadding="@dimen/sem_spacing_padding_100x" style="@style/Widget.Button" />
+</LinearLayout>

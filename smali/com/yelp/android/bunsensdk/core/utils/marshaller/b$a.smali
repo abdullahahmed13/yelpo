@@ -1,0 +1,17 @@
+.class public final Lcom/yelp/android/bunsensdk/core/utils/marshaller/b$a;
+.super Ljava/lang/Object;
+.source "MainThreadMarshaller.kt"
+
+# interfaces
+.implements Lcom/yelp/android/bunsensdk/core/utils/marshaller/ThreadMarshaller$a;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/yelp/android/bunsensdk/core/utils/marshaller/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation

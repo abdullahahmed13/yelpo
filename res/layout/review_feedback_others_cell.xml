@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView android:textAppearance="@style/CaptionGreyText" android:gravity="center_vertical" android:id="@id/text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" android:maxLines="2" android:paddingStart="@dimen/sem_spacing_padding_200x" android:paddingEnd="@dimen/sem_spacing_padding_200x"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <item android:state_pressed="true" yelp:state_left="true">
+        <shape>
+            <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="0.0dip" android:bottomLeftRadius="@dimen/left_button_bottom_left_radius_corner" android:bottomRightRadius="@dimen/left_button_bottom_right_radius_corner" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_light_interface" android:angle="@integer/gradient_start_bottom" />
+            <stroke android:width="@dimen/border" android:color="@color/gray_dark_interface" />
+        </shape>
+    </item>
+    <item android:state_checked="true" yelp:state_left="true">
+        <shape>
+            <corners android:topLeftRadius="0.0dip" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="@dimen/right_button_bottom_left_radius_corner" android:bottomRightRadius="@dimen/right_button_bottom_right_radius_corner" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_light_interface" android:angle="@integer/gradient_start_bottom" />
+            <stroke android:width="@dimen/border" android:color="@color/gray_dark_interface" />
+        </shape>
+    </item>
+    <item yelp:state_left="true">
+        <shape>
+            <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="0.0dip" android:bottomLeftRadius="@dimen/left_button_bottom_left_radius_corner" android:bottomRightRadius="@dimen/left_button_bottom_right_radius_corner" />
+            <stroke android:width="@dimen/border" android:color="@color/gray_regular_interface" />
+            <gradient android:startColor="@android:color/white" android:endColor="@color/gray_extra_light_interface" android:angle="@integer/gradient_start_top" />
+        </shape>
+    </item>
+    <item android:state_pressed="true" yelp:state_right="true">
+        <shape>
+            <corners android:topLeftRadius="0.0dip" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="@dimen/right_button_bottom_left_radius_corner" android:bottomRightRadius="@dimen/right_button_bottom_right_radius_corner" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_light_interface" android:angle="@integer/gradient_start_bottom" />
+            <stroke android:width="@dimen/border" android:color="@color/gray_dark_interface" />
+        </shape>
+    </item>
+    <item android:state_checked="true" yelp:state_right="true">
+        <shape>
+            <corners android:topLeftRadius="0.0dip" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="@dimen/right_button_bottom_left_radius_corner" android:bottomRightRadius="@dimen/right_button_bottom_right_radius_corner" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_light_interface" android:angle="@integer/gradient_start_bottom" />
+            <stroke android:width="@dimen/border" android:color="@color/gray_dark_interface" />
+        </shape>
+    </item>
+    <item yelp:state_right="true">
+        <shape>
+            <corners android:topLeftRadius="0.0dip" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="@dimen/right_button_bottom_left_radius_corner" android:bottomRightRadius="@dimen/right_button_bottom_right_radius_corner" />
+            <stroke android:width="@dimen/border" android:color="@color/gray_regular_interface" />
+            <gradient android:startColor="@android:color/white" android:endColor="@color/gray_extra_light_interface" android:angle="@integer/gradient_start_top" />
+        </shape>
+    </item>
+    <item android:state_pressed="true" yelp:state_middle="true">
+        <shape>
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_light_interface" android:angle="@integer/gradient_start_bottom" />
+            <stroke android:width="@dimen/border" android:color="@color/gray_dark_interface" />
+        </shape>
+    </item>
+    <item android:state_checked="true" yelp:state_middle="true">
+        <shape>
+            <corners android:topLeftRadius="0.0dip" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="@dimen/right_button_bottom_left_radius_corner" android:bottomRightRadius="@dimen/right_button_bottom_right_radius_corner" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_light_interface" android:angle="@integer/gradient_start_bottom" />
+            <stroke android:width="@dimen/border" android:color="@color/gray_dark_interface" />
+        </shape>
+    </item>
+    <item yelp:state_middle="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <stroke android:width="@dimen/border" android:color="@color/gray_regular_interface" />
+                </shape>
+            </item>
+            <item android:top="@dimen/border" android:bottom="@dimen/border">
+                <shape android:shape="rectangle">
+                    <gradient android:startColor="@android:color/white" android:endColor="@color/gray_extra_light_interface" android:angle="@integer/gradient_start_top" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <stroke android:width="@dimen/border" android:color="@color/gray_dark_interface" />
+            <corners android:radius="@dimen/sem_border_radius_small" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_light_interface" android:angle="@integer/gradient_start_bottom" />
+        </shape>
+    </item>
+    <item android:state_checked="true">
+        <shape android:shape="rectangle">
+            <stroke android:width="@dimen/border" android:color="@color/gray_dark_interface" />
+            <corners android:radius="@dimen/sem_border_radius_small" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_light_interface" android:angle="@integer/gradient_start_bottom" />
+        </shape>
+    </item>
+    <item android:state_focused="true">
+        <shape android:shape="rectangle">
+            <stroke android:width="@dimen/border" android:color="@color/gray_dark_interface" />
+            <corners android:radius="@dimen/sem_border_radius_small" />
+            <gradient android:startColor="@color/gray_light_interface" android:endColor="@color/gray_light_interface" android:angle="@integer/gradient_start_top" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <stroke android:width="@dimen/border" android:color="@color/gray_regular_interface" />
+            <corners android:radius="@dimen/sem_border_radius_small" />
+            <gradient android:startColor="@android:color/white" android:endColor="@color/gray_extra_light_interface" android:angle="@integer/gradient_start_top" />
+        </shape>
+    </item>
+</selector>

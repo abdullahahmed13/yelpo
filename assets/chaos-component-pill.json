@@ -1,0 +1,128 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.pill",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "PillV2-round-small",
+                            "PillV2-round-medium",
+                            "PillV2-square-small",
+                            "PillV2-square-medium",
+                            "PillV2-selected-pill",
+                            "PillV2-disabled-pill",
+                            "PillV2-pill-with-icon-leading",
+                            "PillV2-pill-with-icon-trailing",
+                            "PillV1-round-small",
+                            "PillV1-round-medium",
+                            "PillV1-square-small",
+                            "PillV1-square-medium",
+                            "PillV1-selected-pill",
+                            "PillV1-disabled-pill"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV2-round-small",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"round small\", \"type\": \"round\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV2-round-medium",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"round medium\", \"type\": \"round\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV2-square-small",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"square small\", \"type\": \"square\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV2-square-medium",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"square medium\", \"type\": \"square\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV2-selected-pill",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"Selected Pill\", \"type\": \"round\", \"size\": \"medium\", \"isSelected\": true}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV2-disabled-pill",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"Disabled Pill\", \"type\": \"round\", \"size\": \"medium\", \"isDisabled\": true}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV2-pill-with-icon-leading",
+                    "type": "chaos.component.pill.v2",
+                    "parameters": "{\"data\": {\"text\": \"Pill with leading Icon\", \"type\": \"round\", \"size\": \"medium\", \"icon\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\"}, \"iconPosition\": \"leading\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV2-pill-with-icon-trailing",
+                    "type": "chaos.component.pill.v2",
+                    "parameters": "{\"data\": {\"text\": \"Pill with trailing Icon\", \"type\": \"round\", \"size\": \"medium\", \"icon\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\"}, \"iconPosition\": \"trailing\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV1-round-small",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"round small\", \"type\": \"round\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV1-round-medium",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"round medium\", \"type\": \"round\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV1-square-small",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"square small\", \"type\": \"square\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV1-square-medium",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"square medium\", \"type\": \"square\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV1-selected-pill",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"Selected Pill\", \"type\": \"round\", \"size\": \"small\", \"isSelected\": true}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "PillV1-disabled-pill",
+                    "type": "chaos.experimental.pill.v1",
+                    "parameters": "{\"data\": {\"text\": \"Disabled Pill\", \"type\": \"round\", \"size\": \"medium\", \"isDisabled\": true}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.pill",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

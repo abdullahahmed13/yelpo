@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookButton android:ellipsize="end" android:id="@id/visual_rfn_search_action_button" android:focusable="false" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="32.0dip" android:maxLines="1" android:layout_weight="1.0" android:insetTop="0.0dip" android:insetBottom="0.0dip" style="@style/Cookbook.Button.Core.Secondary.Small"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.ui.widgets.SpannableLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/content" android:background="@drawable/selector_full_bleed" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:position="left|right">
+        <LinearLayout android:gravity="left" android:orientation="vertical" android:paddingLeft="@dimen/sem_spacing_padding_300x" android:paddingTop="@dimen/see_more_button_padding" android:paddingRight="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/see_more_button_padding" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textAppearance="@style/SectionText" android:id="@id/footer_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+            <TextView android:textAppearance="@style/BodyText" android:textColor="@color/black_extra_light_interface" android:id="@id/footer_subtext" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" />
+        </LinearLayout>
+        <ImageView android:paddingRight="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:contentDescription="@null" />
+    </com.yelp.android.ui.widgets.SpannableLinearLayout>
+</FrameLayout>

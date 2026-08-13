@@ -1,0 +1,48 @@
+.class public final Lcom/yelp/android/o82/m;
+.super Ljava/lang/Object;
+.source "ModuleClassResolver.kt"
+
+
+# instance fields
+.field public a:Lcom/yelp/android/g92/b;
+
+
+# virtual methods
+.method public final a(Lcom/yelp/android/s82/d;)Lcom/yelp/android/y72/b;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/yelp/android/o82/m;->a:Lcom/yelp/android/g92/b;
+
+    .line 2
+    .line 3
+    if-eqz v0, :cond_0
+
+    .line 4
+    .line 5
+    invoke-virtual {v0, p1}, Lcom/yelp/android/g92/b;->d(Lcom/yelp/android/s82/d;)Lcom/yelp/android/y72/b;
+
+    .line 6
+    .line 7
+    .line 8
+    move-result-object p1
+
+    .line 9
+    return-object p1
+
+    .line 10
+    :cond_0
+    const-string p1, "resolver"
+
+    .line 11
+    .line 12
+    invoke-static {p1}, Lcom/yelp/android/j72/l;->p(Ljava/lang/String;)V
+
+    .line 13
+    .line 14
+    .line 15
+    const/4 p1, 0x0
+
+    .line 16
+    throw p1
+.end method

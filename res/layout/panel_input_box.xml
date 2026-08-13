@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@drawable/divider_line" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:baselineAligned="false">
+        <EditText android:textAppearance="@style/BodyText" android:layout_gravity="center_vertical" android:id="@id/text_entry" android:background="@color/transparent" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="0.0dip" android:layout_height="wrap_content" android:hint="?inputBoxHint" android:maxLines="?inputBoxMaxLines" android:maxLength="?inputBoxMaxLength" android:layout_weight="1.0" android:inputType="textCapSentences|textAutoCorrect|textMultiLine" />
+        <Button android:textSize="14.0sp" android:textStyle="bold" android:textColor="@drawable/btn_post_comment" android:layout_gravity="bottom" android:id="@id/send_button" android:background="@color/sem_color_bg_default" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="?inputBoxButtonText" android:textAllCaps="true" />
+    </LinearLayout>
+</LinearLayout>

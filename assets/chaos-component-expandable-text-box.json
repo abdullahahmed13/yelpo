@@ -1,0 +1,233 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.expandable-text-box",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "ExpandableTextBoxV2-by-character",
+                            "ExpandableTextBoxV2-by-character-short",
+                            "ExpandableTextBoxV2-by-character-expanded",
+                            "ExpandableTextBoxV2-by-character-invalid-truncation-size",
+                            "ExpandableTextBoxV2-by-line",
+                            "ExpandableTextBoxV2-by-line-short",
+                            "ExpandableTextBoxV2-by-line-expanded",
+                            "ExpandableTextBoxV2-by-line-invalid-truncation-size",
+                            "ExpandableTextBoxV2-by-word",
+                            "ExpandableTextBoxV2-by-word-short",
+                            "ExpandableTextBoxV2-by-word-expanded",
+                            "ExpandableTextBoxV2-by-word-invalid-truncation-size",
+                            "ExpandableTextBoxV2-by-character-html",
+                            "ExpandableTextBoxV2-by-line-html",
+                            "ExpandableTextBoxV2-by-word-html",
+                            "ExpandableTextBoxV2-styled",
+                            "ExpandableTextBoxV2-by-character-alignment-left",
+                            "ExpandableTextBoxV2-by-character-alignment-center",
+                            "ExpandableTextBoxV2-by-character-alignment-right",
+                            "ExpandableTextBoxV2-by-line-alignment-left",
+                            "ExpandableTextBoxV2-by-line-alignment-center",
+                            "ExpandableTextBoxV2-by-line-alignment-right",
+                            "ExpandableTextBoxV2-by-word-alignment-left",
+                            "ExpandableTextBoxV2-by-word-alignment-center",
+                            "ExpandableTextBoxV2-by-word-alignment-right",
+                            "ExpandableTextBoxV2-with-margin",
+                            "ExpandableTextBoxV2-with-padding",
+                            "ExpandableTextBoxV2-with-margin-and-padding",
+                            "ExpandableTextBoxV2-onview-onclick-toast"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-character",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 14, \"truncationCountType\": \"character\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-character-short",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Short Text ignores onClick\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 50, \"truncationCountType\": \"character\"}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"duration\\\": \\\"long\\\", \\\"primaryMessageText\\\": \\\"Short Expandable text on click triggered\\\", \\\"secondaryMessageText\\\": \\\"This is a toast\\\"}\", \"identifier\": \"mock-uuid-2\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-character-expanded",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Start Expanded - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"shouldStartExpanded\": true, \"truncationConfig\": {\"truncationCount\": 30, \"truncationCountType\": \"character\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-character-invalid-truncation-size",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Negative truncationCount - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": -30, \"truncationCountType\": \"character\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-line",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 5, \"truncationCountType\": \"line\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-line-short",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Short Text ignores onClick\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 5, \"truncationCountType\": \"line\"}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"duration\\\": \\\"long\\\", \\\"primaryMessageText\\\": \\\"Short Expandable text on click triggered\\\", \\\"secondaryMessageText\\\": \\\"This is a toast\\\"}\", \"identifier\": \"mock-uuid-3\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-line-expanded",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Start Expanded - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"shouldStartExpanded\": true, \"truncationConfig\": {\"truncationCount\": 2, \"truncationCountType\": \"line\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-line-invalid-truncation-size",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Negative truncationCount - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": -30, \"truncationCountType\": \"line\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-word",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 6, \"truncationCountType\": \"word\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-word-short",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Short Text ignores onClick\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 15, \"truncationCountType\": \"word\"}, \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"duration\\\": \\\"long\\\", \\\"primaryMessageText\\\": \\\"Short Expandable text on click triggered\\\", \\\"secondaryMessageText\\\": \\\"This is a toast\\\"}\", \"identifier\": \"mock-uuid-4\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-word-expanded",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Start Expanded - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"shouldStartExpanded\": true, \"truncationConfig\": {\"truncationCount\": 18, \"truncationCountType\": \"word\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-word-invalid-truncation-size",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Negative truncationCount - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": -30, \"truncationCountType\": \"word\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-character-html",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"HTML formatting support: <b>multiple words of bold</b> <del>del</del> <i>italics</i>\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"<i>show more</i>\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"<del>show less</del>\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 30, \"truncationCountType\": \"character\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-line-html",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"HTML formatting support: <b>multiple words of bold</b> <del>del</del> <i>italics</i>\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"<i>show more</i>\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"<del>show less</del>\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 1, \"truncationCountType\": \"line\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-word-html",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"HTML formatting support: <b>multiple words of bold</b> <del>del</del> <i>italics</i>\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"<i>show more</i>\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"<del>show less</del>\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 4, \"truncationCountType\": \"word\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-styled",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-bold\", \"value\": \"Here is a bold red text\", \"color\": \"ui-red-dark\"}, \"showMoreLabel\": {\"style\": \"body1-text-bold\", \"value\": \"Expand\", \"color\": \"ui-blue-dark\"}, \"showLessLabel\": {\"style\": \"body1-text-bold\", \"value\": \"Collapse\", \"color\": \"ui-green-dark\"}, \"truncationConfig\": {\"truncationCount\": 10, \"truncationCountType\": \"character\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-character-alignment-left",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Expandable: Alignment Left\", \"color\": \"grayscale-black-regular\", \"textAlignment\": \"left\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 15, \"truncationCountType\": \"character\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-character-alignment-center",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Expandable: Alignment Center\", \"color\": \"grayscale-black-regular\", \"textAlignment\": \"center\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 15, \"truncationCountType\": \"character\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-character-alignment-right",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Expandable: Alignment right\", \"color\": \"grayscale-black-regular\", \"textAlignment\": \"right\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 15, \"truncationCountType\": \"character\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-line-alignment-left",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Expandable: Alignment Left - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\", \"textAlignment\": \"left\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 1, \"truncationCountType\": \"line\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-line-alignment-center",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Expandable: Alignment Center - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\", \"textAlignment\": \"center\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 1, \"truncationCountType\": \"line\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-line-alignment-right",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Expandable: Alignment right - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\", \"textAlignment\": \"right\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 1, \"truncationCountType\": \"line\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-word-alignment-left",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Expandable: Alignment Left - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\", \"textAlignment\": \"left\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 4, \"truncationCountType\": \"word\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-word-alignment-center",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Expandable: Alignment Center - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\", \"textAlignment\": \"center\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 4, \"truncationCountType\": \"word\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-by-word-alignment-right",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body3-text-semibold\", \"value\": \"Expandable: Alignment right - Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\", \"textAlignment\": \"right\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"truncationConfig\": {\"truncationCount\": 4, \"truncationCountType\": \"word\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-with-margin",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"shouldStartExpanded\": true, \"truncationConfig\": {\"truncationCount\": 14, \"truncationCountType\": \"word\"}, \"margin\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-with-padding",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"shouldStartExpanded\": true, \"truncationConfig\": {\"truncationCount\": 14, \"truncationCountType\": \"word\"}, \"padding\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-with-margin-and-padding",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"shouldStartExpanded\": true, \"truncationConfig\": {\"truncationCount\": 14, \"truncationCountType\": \"word\"}, \"margin\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}, \"padding\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "ExpandableTextBoxV2-onview-onclick-toast",
+                    "type": "chaos.experimental.expandable-text-box.v2",
+                    "parameters": "{\"content\": {\"style\": \"body1-text-regular\", \"value\": \"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce scelerisque fringilla neque. Morbi vulputate congue vulputate. In fringilla ullamcorper posuere. Morbi euismod, nunc at gravida eleifend, ante quam semper orci, ut eleifend urna ligula eget urna. Vivamus pharetra porttitor dolor, eget feugiat lectus consequat ac. Sed sagittis dolor purus. Maecenas ex neque, dignissim quis rutrum quis, faucibus pretium est. Etiam cursus viverra purus, eget vulputate massa interdum non. Aliquam erat volutpat. Duis bibendum libero bibendum augue sodales pellentesque. Aliquam erat volutpat. In porttitor volutpat justo, eget tempus libero euismod vel. Phasellus ut arcu eros. Sed scelerisque ultricies nunc vitae feugiat. Aenean at bibendum nunc. Suspendisse lorem ante, pulvinar sed fringilla sed, commodo in elit.\", \"color\": \"grayscale-black-regular\"}, \"showMoreLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show More\", \"color\": \"ui-teal-dark\"}, \"showLessLabel\": {\"style\": \"body3-text-semibold\", \"value\": \"Show Less\", \"color\": \"ui-lime-dark\"}, \"shouldStartExpanded\": true, \"truncationConfig\": {\"truncationCount\": 14, \"truncationCountType\": \"word\"}, \"margin\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}, \"padding\": {\"top\": 20, \"bottom\": 20, \"left\": 20, \"right\": 20}, \"onView\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"duration\\\": \\\"long\\\", \\\"primaryMessageText\\\": \\\"Expandable text on view triggered\\\", \\\"secondaryMessageText\\\": \\\"Click on the text to trigger another toast\\\"}\", \"identifier\": \"mock-uuid-5\"}], \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"duration\\\": \\\"long\\\", \\\"primaryMessageText\\\": \\\"Expandable text on click triggered\\\", \\\"secondaryMessageText\\\": \\\"This is a toast\\\"}\", \"identifier\": \"mock-uuid-6\"}]}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.expandable-text-box",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

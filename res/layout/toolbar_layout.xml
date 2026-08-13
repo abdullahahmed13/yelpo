@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.appcompat.widget.Toolbar android:id="@id/toolbar" android:background="?titlebarBackground" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/actionbar_height" android:layout_alignParentTop="true" android:elevation="@dimen/toolbar_elevation" app:theme="?toolbarTheme"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/toolbar_logo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:contentDescription="@null" />
+</androidx.appcompat.widget.Toolbar>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/claim_your_business_container" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_24" android:layout_marginEnd="@dimen/legacy_cookbook_size_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/claim_your_business_page_to_respond_to_reviews_and_customer_messages" android:color="@color/ref_color_black_100" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body2_Regular" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/claim_this_business" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_24" android:layout_marginBottom="@dimen/legacy_cookbook_size_32" android:text="@string/claim_this_business" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/text" style="@style/Cookbook.Button.Core.Secondary" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector android:height="40.0dip" android:width="40.0dip" android:viewportWidth="40.0" android:viewportHeight="40.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <path android:fillColor="#fff43939" android:pathData="M22.5,17.33C22.501,16.081 21.58,15.023 20.343,14.852C19.106,14.681 17.932,15.449 17.594,16.651C17.255,17.853 17.855,19.12 19,19.62L19,25.33L21,25.33L21,19.62C21.912,19.225 22.502,18.324 22.5,17.33Z" android:fillType="nonZero" />
+    <path android:fillColor="#ffeeeeef" android:pathData="M33.69,6.63L31.16,2L28.63,6.63L25.88,8.13C28.042,9.582 29.553,11.821 30.09,14.37L31.16,16.37L33.69,11.74L38.32,9.21L33.69,6.63Z" android:fillType="nonZero" />
+    <path android:fillColor="#ffeeeeef" android:pathData="M6.18,2l1.42,2.59l2.58,1.41l-2.58,1.41l-1.42,2.59l-1.41,-2.59l-2.59,-1.41l2.59,-1.41z" android:fillType="nonZero" />
+    <path android:fillColor="#ffeeeeef" android:pathData="M33.18,25l1.42,2.59l2.58,1.41l-2.58,1.41l-1.42,2.59l-1.41,-2.59l-2.59,-1.41l2.59,-1.41z" android:fillType="nonZero" />
+    <path android:fillColor="#ffeeeeef" android:pathData="M7.08,28l1.77,3.23l3.23,1.77l-3.23,1.77l-1.77,3.23l-1.77,-3.23l-3.23,-1.77l3.23,-1.77z" android:fillType="nonZero" />
+    <path android:fillColor="#ff2b273c" android:pathData="M26.35,7.23C22.957,5.035 18.682,4.715 15,6.38C12.654,7.368 10.773,9.213 9.74,11.54C7.429,16.436 9.024,22.285 13.5,25.33L13.5,30C13.5,32.761 15.739,35 18.5,35L21.5,35C22.826,35 24.098,34.473 25.036,33.536C25.973,32.598 26.5,31.326 26.5,30L26.5,25.33C29.53,23.302 31.337,19.886 31.307,16.24C31.276,12.593 29.414,9.207 26.35,7.23ZM24.5,26L24.5,28L15.5,28L15.5,26L24.5,26ZM21.5,33L18.5,33C16.843,33 15.5,31.657 15.5,30L24.5,30C24.5,31.657 23.157,33 21.5,33ZM25,23.93C24.968,23.951 24.938,23.974 24.91,24L15.11,24C15.082,23.974 15.052,23.951 15.02,23.93C11.065,21.53 9.573,16.523 11.57,12.35C12.413,10.496 13.918,9.023 15.79,8.22C17.12,7.645 18.551,7.342 20,7.33C21.867,7.322 23.694,7.868 25.25,8.9C27.815,10.557 29.341,13.422 29.286,16.475C29.231,19.528 27.603,22.336 24.98,23.9L25,23.93Z" android:fillType="nonZero" />
+</vector>

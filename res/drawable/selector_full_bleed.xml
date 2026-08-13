@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple android:color="@color/transparent_pressed"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <item>
+        <selector android:dither="false" android:constantSize="true">
+            <item yelp:state_bottom="true" yelp:state_top="true">
+                <layer-list>
+                    <item>
+                        <shape>
+                            <stroke android:width="@dimen/separator_line_width" android:color="@color/sem_color_divider_default" />
+                        </shape>
+                    </item>
+                    <item android:top="@dimen/separator_line_width" android:bottom="@dimen/separator_line_width">
+                        <shape>
+                            <solid android:color="@color/sem_color_bg_default" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+            <item yelp:state_top="true">
+                <layer-list>
+                    <item>
+                        <shape>
+                            <stroke android:width="@dimen/separator_line_width" android:color="@color/sem_color_divider_default" />
+                            <padding android:top="@dimen/separator_line_width" />
+                        </shape>
+                    </item>
+                    <item>
+                        <shape>
+                            <solid android:color="@color/sem_color_bg_default" />
+                        </shape>
+                    </item>
+                    <item android:left="@dimen/base_container_margin">
+                        <shape>
+                            <solid android:color="@color/sem_color_divider_default" />
+                        </shape>
+                    </item>
+                    <item android:bottom="@dimen/separator_line_width">
+                        <shape>
+                            <solid android:color="@color/sem_color_bg_default" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+            <item yelp:state_bottom="true">
+                <layer-list>
+                    <item>
+                        <shape>
+                            <stroke android:width="@dimen/separator_line_width" android:color="@color/sem_color_divider_default" />
+                        </shape>
+                    </item>
+                    <item android:bottom="@dimen/separator_line_width">
+                        <shape>
+                            <solid android:color="@color/sem_color_bg_default" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+            <item>
+                <layer-list>
+                    <item>
+                        <shape>
+                            <solid android:color="@color/sem_color_bg_default" />
+                        </shape>
+                    </item>
+                    <item android:left="@dimen/base_container_margin">
+                        <shape>
+                            <stroke android:width="@dimen/separator_line_width" android:color="@color/sem_color_divider_default" />
+                        </shape>
+                    </item>
+                    <item android:bottom="@dimen/separator_line_width">
+                        <shape>
+                            <solid android:color="@color/sem_color_bg_default" />
+                        </shape>
+                    </item>
+                </layer-list>
+            </item>
+        </selector>
+    </item>
+</ripple>

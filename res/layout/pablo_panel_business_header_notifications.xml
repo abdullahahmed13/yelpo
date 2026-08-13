@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/frame_layout" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.widgets.YelpViewPager android:id="@id/biz_alerts_pager" android:clipToPadding="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legacy_cookbook_size_16" android:isScrollContainer="false" android:layout_marginStart="@dimen/legacy_cookbook_size_16" android:layout_marginEnd="@dimen/legacy_cookbook_size_16" />
+</FrameLayout>

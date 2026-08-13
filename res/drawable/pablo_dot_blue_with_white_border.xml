@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/ref_color_blue_400" />
+    <size android:height="@dimen/legacy_cookbook_size_8" android:width="@dimen/legacy_cookbook_size_8" />
+    <stroke android:width="@dimen/ref_border_width_200x" android:color="@color/ref_color_white_100" />
+    <padding android:left="@dimen/ref_spacing_50x" android:top="@dimen/ref_spacing_50x" android:right="@dimen/ref_spacing_50x" android:bottom="@dimen/ref_spacing_50x" />
+</shape>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_8" android:layout_marginStart="@dimen/legacy_cookbook_size_16" android:layout_marginEnd="@dimen/legacy_cookbook_size_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/image_view" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/checkmark_14x14" app:layout_constraintBottom_toBottomOf="@id/state_text" app:layout_constraintEnd_toStartOf="@id/state_text" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/state_text" />
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_gray_600" android:id="@id/state_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_8" app:layout_constraintStart_toEndOf="@id/image_view" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginStart="0.0dip" style="@style/Cookbook.TextView.Body2_Regular" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.appbar.AppBarLayout android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:theme="?toolbarTheme">
+        <com.google.android.material.appbar.CollapsingToolbarLayout android:id="@id/collapsing_toolbar_qa" android:fitsSystemWindows="true" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_scrollFlags="scroll|enterAlways" app:titleEnabled="false">
+            <androidx.appcompat.widget.Toolbar android:id="@id/toolbar_qa" android:layout_width="fill_parent" android:layout_height="?actionBarSize" app:layout_collapseMode="none" />
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+        <com.google.android.material.tabs.TabLayout android:id="@id/tab_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" app:tabGravity="fill" app:tabIndicatorColor="@color/white_interface" app:tabMode="fixed" app:tabSelectedTextColor="@color/white_interface" app:tabTextColor="@color/white_interface">
+            <com.google.android.material.tabs.TabItem android:id="@id/questions_asked_tab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/questions_asked" />
+            <com.google.android.material.tabs.TabItem android:id="@id/answers_given_tab" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/answers_given" />
+        </com.google.android.material.tabs.TabLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@id/fragment_viewpager" android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="fill_parent" app:layout_behavior="@string/appbar_scrolling_view_behavior" />
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

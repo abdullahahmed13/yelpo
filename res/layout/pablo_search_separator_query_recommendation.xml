@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/query_recommendations" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ref_spacing_600x" android:layout_marginEnd="@dimen/ref_spacing_600x"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Header3" />
+    <com.google.android.flexbox.FlexboxLayout android:id="@id/options" android:paddingTop="@dimen/legacy_cookbook_size_16" android:layout_width="fill_parent" android:layout_height="wrap_content" app:alignContent="flex_start" app:alignItems="flex_start" app:flexWrap="wrap" app:justifyContent="flex_start" app:layout_constraintTop_toBottomOf="@id/title" />
+</androidx.constraintlayout.widget.ConstraintLayout>

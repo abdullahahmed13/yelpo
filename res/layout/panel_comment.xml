@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/selector_list_cell_full_divider" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?gutterCellStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/user_photo" android:layout_width="@dimen/small_photo_size" android:layout_height="@dimen/small_photo_size" android:layout_marginRight="@dimen/default_image_gap_size" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" app:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+    <TextView android:textAppearance="@style/BodyText" android:autoLink="all" android:id="@id/username" android:layout_width="wrap_content" android:layout_height="wrap_content" android:includeFontPadding="false" android:layout_toRightOf="@id/user_photo" android:layout_alignParentTop="true" />
+    <TextView android:textAppearance="@style/BodyText" android:autoLink="all" android:id="@id/comment" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/user_photo" android:layout_below="@id/username" android:layout_alignParentRight="true" />
+    <TextView android:textAppearance="@style/CaptionBlackExtraLightText" android:id="@id/time_ago" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignRight="@id/username" android:layout_alignParentRight="true" />
+</RelativeLayout>

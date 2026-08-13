@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/sem_color_bg_default" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/business_image" android:layout_width="@dimen/platform_order_feedback_survey_image_width" android:layout_height="@dimen/platform_order_feedback_survey_image_height" android:layout_marginTop="@dimen/sem_spacing_padding_400x" android:contentDescription="@null" />
+    <TextView android:textAppearance="@style/SectionText" android:textStyle="bold" android:layout_gravity="center_horizontal" android:id="@id/business_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" />
+    <TextView android:textAppearance="@style/BodyGreyText" android:layout_gravity="center_horizontal" android:id="@id/summary" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" />
+</LinearLayout>

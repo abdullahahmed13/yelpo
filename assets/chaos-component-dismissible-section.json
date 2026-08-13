@@ -1,0 +1,247 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.dismissible-section",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "DismissibleSectionV1-basic",
+                            "DismissibleSectionV1-basic-noswipe",
+                            "DismissibleSectionV1-basic-w-header",
+                            "DismissibleSectionV1-basic-w-footer",
+                            "DismissibleSectionV1-basic-w-header-and-footer",
+                            "DismissibleSectionV1-multiple-items",
+                            "DismissibleSectionV1-multiple-items-max-2"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-3\", \"displayPolicyCacheId\": \"{self._component_identifier}-basic\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "DismissibleSectionV1-basic",
+                    "type": "chaos.experimental.dismissible-section.v1",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-2\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-4",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-5\", \"displayPolicyCacheId\": \"{self._component_identifier}-basic-noswipe\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": false}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-5",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "DismissibleSectionV1-basic-noswipe",
+                    "type": "chaos.experimental.dismissible-section.v1",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-4\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-6",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-7\", \"displayPolicyCacheId\": \"{self._component_identifier}-basic-w-header\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-7",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-8",
+                    "type": "chaos.experimental.section-header.v1",
+                    "parameters": "{\"title\": {\"data\": {\"style\": \"body1-text-regular\", \"value\": \"Basic Section Header\"}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "DismissibleSectionV1-basic-w-header",
+                    "type": "chaos.experimental.dismissible-section.v1",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-6\"], \"sectionHeaderId\": \"mock-uuid-8\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-9",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-10\", \"displayPolicyCacheId\": \"{self._component_identifier}-basic-w-footer\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-10",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-11",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"Basic Section Footer\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "DismissibleSectionV1-basic-w-footer",
+                    "type": "chaos.experimental.dismissible-section.v1",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-9\"], \"sectionFooterId\": \"mock-uuid-11\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-12",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-13\", \"displayPolicyCacheId\": \"{self._component_identifier}-basic-w-header-and-footer\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-13",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-14",
+                    "type": "chaos.experimental.section-header.v1",
+                    "parameters": "{\"title\": {\"data\": {\"style\": \"body1-text-regular\", \"value\": \"Basic Section Header\"}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-15",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"Basic Section Footer\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "DismissibleSectionV1-basic-w-header-and-footer",
+                    "type": "chaos.experimental.dismissible-section.v1",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-12\"], \"sectionHeaderId\": \"mock-uuid-14\", \"sectionFooterId\": \"mock-uuid-15\"}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-16",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-17\", \"displayPolicyCacheId\": \"{self._component_identifier}-multiple-items-1\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-17",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-18",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-19\", \"displayPolicyCacheId\": \"{self._component_identifier}-multiple-items-2\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-19",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-20",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-21\", \"displayPolicyCacheId\": \"{self._component_identifier}-multiple-items-3\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-21",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "DismissibleSectionV1-multiple-items",
+                    "type": "chaos.experimental.dismissible-section.v1",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-16\", \"mock-uuid-18\", \"mock-uuid-20\"]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-22",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-23\", \"displayPolicyCacheId\": \"{self._component_identifier}-multi-max-1\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-23",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 1\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-24",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-25\", \"displayPolicyCacheId\": \"{self._component_identifier}-multi-max-2\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-25",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 2\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-26",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-27\", \"displayPolicyCacheId\": \"{self._component_identifier}-multi-max-3\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-27",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 3\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-28",
+                    "type": "chaos.experimental.dismissible-section-item.v1",
+                    "parameters": "{\"componentId\": \"mock-uuid-29\", \"displayPolicyCacheId\": \"{self._component_identifier}-multi-max-4\", \"displayPolicy\": {}, \"allowSwipeToDismiss\": true}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "mock-uuid-29",
+                    "type": "chaos.component.text.v5",
+                    "parameters": "{\"data\": {\"style\": \"body1-text-regular\", \"value\": \"This is a dismissible section item 4\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "DismissibleSectionV1-multiple-items-max-2",
+                    "type": "chaos.experimental.dismissible-section.v1",
+                    "parameters": "{\"componentIds\": [\"mock-uuid-22\", \"mock-uuid-24\", \"mock-uuid-26\", \"mock-uuid-28\"], \"maxComponentsDisplayed\": 2}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.dismissible-section",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

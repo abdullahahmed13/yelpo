@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_300x">
+        <com.yelp.android.ui.widgets.SpannableRelativeLayout android:id="@id/answer" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:position="left|right" style="?sublistCell">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textAppearance="@style/BodyText" android:textStyle="bold" android:id="@id/question_text" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+                <View android:background="@color/gray_extra_light_interface" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" />
+                <include layout="@layout/business_question_answer_content" />
+            </LinearLayout>
+        </com.yelp.android.ui.widgets.SpannableRelativeLayout>
+        <FrameLayout android:orientation="vertical" android:id="@id/edit_answer" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:textAppearance="@style/CaptionText" android:clickable="false" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_100x" android:text="@string/edit_answer" style="@style/Widget.Button" />
+        </FrameLayout>
+        <FrameLayout android:orientation="vertical" android:id="@id/delete_answer" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:textAppearance="@style/CaptionText" android:clickable="false" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_100x" android:text="@string/remove_answer" style="@style/Widget.Button" />
+        </FrameLayout>
+        <FrameLayout android:orientation="vertical" android:id="@id/answer_more_questions" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:textStyle="bold" android:textColor="@color/link_color" android:background="@color/transparent" android:clickable="false" android:duplicateParentState="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_200x" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginRight="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:text="@string/answer_more_questions" android:textAllCaps="true" style="@style/Widget.Button" />
+        </FrameLayout>
+        <FrameLayout android:orientation="vertical" android:id="@id/report_answer" android:focusable="true" android:clickable="true" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:textColor="@color/gray_regular_interface" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/report_button" android:background="@color/transparent" android:paddingTop="@dimen/sem_spacing_padding_100x" android:paddingBottom="@dimen/sem_spacing_padding_100x" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_100x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:text="@string/report_answer" android:drawableLeft="@drawable/flag_18x18" android:drawablePadding="@dimen/sem_spacing_padding_100x" style="@style/Widget.Button" />
+        </FrameLayout>
+    </LinearLayout>
+</ScrollView>

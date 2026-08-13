@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/header_title" android:background="@color/gray_extra_light_interface" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?minorListSeparatorTextViewStyle" />
+    <com.yelp.android.ui.widgets.SpannableLinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:position="left|right" style="?sublistCell">
+        <com.yelp.android.cookbook.CookbookBusinessPassport android:id="@id/business_passport" android:layout_width="fill_parent" android:layout_height="fill_parent" yelp:cookbook_business_passport_size="small" />
+        <LinearLayout android:orientation="vertical" android:id="@id/reservation_details" android:paddingTop="@dimen/sem_spacing_padding_100x" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:weightSum="3.0">
+                <TextView android:textAppearance="@style/BodyText" android:id="@id/reservation_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableLeft="@drawable/reservation_18x18" android:drawablePadding="@dimen/sem_spacing_padding_100x" android:layout_weight="1.0" />
+                <TextView android:textAppearance="@style/BodyText" android:id="@id/reservation_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableLeft="@drawable/clock_18x18" android:drawablePadding="@dimen/sem_spacing_padding_100x" android:layout_weight="1.0" />
+                <TextView android:textAppearance="@style/BodyText" android:id="@id/reservation_parties" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawableLeft="@drawable/friends_18x18" android:drawablePadding="@dimen/sem_spacing_padding_100x" android:layout_weight="1.0" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:id="@id/past_buttons" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:weightSum="2.0">
+                <com.yelp.android.cookbook.CookbookButton android:id="@id/edit_review" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_100x" android:text="@string/add_review" android:layout_weight="1.0" style="@style/Cookbook.Button.Core.Ghost" />
+                <com.yelp.android.cookbook.CookbookButton android:id="@id/book_again" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_100x" android:text="@string/book_again" android:layout_weight="1.0" style="@style/Cookbook.Button.Core.Ghost" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.yelp.android.ui.widgets.SpannableLinearLayout>
+</LinearLayout>

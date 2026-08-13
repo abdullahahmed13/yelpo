@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/platform_icon_border" android:background="@drawable/platform_icon_border" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/platform_icon" android:layout_width="24.0dip" android:layout_height="24.0dip" android:src="@drawable/stations_v2_24x24" android:scaleType="centerInside" android:layout_centerHorizontal="true" android:layout_centerVertical="true" />
+</RelativeLayout>

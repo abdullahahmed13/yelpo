@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector android:drawable="@drawable/search_indeterminate_progress_bg_vector_drawable"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <target android:name="rect2_grp" android:animation="@animator/prog_indeterminate_rect2" />
+    <target android:name="rect1_grp" android:animation="@animator/prog_indeterminate_rect1" />
+</animated-vector>

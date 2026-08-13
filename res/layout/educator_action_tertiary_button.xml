@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookButton android:id="@id/button" android:focusable="false" android:clickable="false" android:layout_width="fill_parent" android:layout_height="wrap_content" android:maxHeight="@dimen/ref_sizing_1200x" android:minHeight="@dimen/legacy_cookbook_size_40" style="@style/Cookbook.Button.Core.Tertiary"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

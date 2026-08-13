@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/root" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+    <ImageView android:padding="@dimen/sem_spacing_padding_300x" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:srcCompat="@null" />
+    <TextView android:textAppearance="@style/TitleText" android:gravity="center_horizontal" android:id="@id/message" android:padding="@dimen/sem_spacing_padding_300x" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="2.0" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/go_back" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sign_up_button_padding" android:text="@string/find_another_business" style="@style/Cookbook.Button.Core.Primary" />
+</LinearLayout>

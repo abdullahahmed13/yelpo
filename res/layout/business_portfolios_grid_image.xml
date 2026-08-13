@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.ui.util.SquareRelativeLayout android:background="@android:color/white" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_50x"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/photo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:scaleType="centerCrop" android:contentDescription="@null" />
+    <com.yelp.android.cookbook.CookbookBadge android:gravity="center" android:id="@id/before_badge" android:padding="@dimen/sem_spacing_gap_100x" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textAllCaps="true" app:badge_backgroundColor="@color/black_extra_light_interface" app:badge_text="@string/before_badge" style="@style/Cookbook.Badge" />
+</com.yelp.android.ui.util.SquareRelativeLayout>

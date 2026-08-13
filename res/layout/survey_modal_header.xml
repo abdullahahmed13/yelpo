@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.cookbook.CookbookConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/legacy_cookbook_size_24" android:paddingEnd="@dimen/legacy_cookbook_size_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_black_100" android:id="@id/title" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/legacy_cookbook_size_8" android:drawablePadding="@dimen/legacy_cookbook_size_8" app:layout_constraintBottom_toTopOf="@id/subtitle" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Header3" />
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_black_100" android:id="@id/subtitle" android:layout_width="fill_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/title" style="@style/Cookbook.TextView.Body1_Regular" />
+</com.yelp.android.cookbook.CookbookConstraintLayout>

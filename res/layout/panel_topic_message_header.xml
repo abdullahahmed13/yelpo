@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/top_cell_parent" android:descendantFocusability="blocksDescendants" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?listCellRectStyle"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/CaptionBlackExtraLightText" android:id="@id/time_ago" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+    <com.yelp.android.cookbook.CookbookUserPassport android:id="@id/user_passport" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:showMoreOptions="false" yelp:showTimeAgo="false" />
+    <TextView android:textAppearance="@style/TitleText" android:id="@id/topic_title" android:paddingTop="@dimen/sem_spacing_padding_100x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/user_passport" />
+    <TextView android:textAppearance="@style/BodyText" android:id="@id/comment_text" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_below="@id/topic_title" />
+    <Button android:textAppearance="@style/ButtonText" android:id="@id/read_more_button" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="@dimen/talk_read_more_button_height" android:layout_marginTop="@dimen/sem_spacing_padding_200x" android:layout_marginBottom="@dimen/sem_spacing_padding_100x" android:text="@string/read_more" android:layout_below="@id/comment_text" />
+</RelativeLayout>

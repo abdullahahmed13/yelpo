@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.gms.maps.MapView android:id="@id/google_map_view" android:layout_width="fill_parent" android:layout_height="@dimen/map_height" app:layout_constraintTop_toTopOf="parent" />
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/expand_menu_icon" android:background="@color/sem_color_bg_default" android:layout_width="@dimen/legacy_cookbook_size_32" android:layout_height="@dimen/legacy_cookbook_size_32" android:layout_margin="@dimen/legacy_cookbook_size_8" android:layout_marginTop="@dimen/legacy_cookbook_size_8" android:src="@drawable/resize_v2_24x24" android:importantForAccessibility="no" android:layout_marginEnd="@dimen/legacy_cookbook_size_8" app:contentPadding="@dimen/legacy_cookbook_size_8" app:layout_constraintEnd_toEndOf="@id/google_map_view" app:layout_constraintTop_toTopOf="@id/google_map_view" app:shapeAppearanceOverlay="@style/Cookbook.Shapes.Rounded" />
+</androidx.constraintlayout.widget.ConstraintLayout>

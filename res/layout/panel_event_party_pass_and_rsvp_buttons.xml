@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.ui.widgets.SpannableLinearLayout android:orientation="vertical" android:id="@id/rsvp_button_container" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?sublistCell"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="@style/BodyText" android:id="@id/terms_and_condition_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" />
+    <Button android:textAppearance="@style/BodyGrayLightText" android:id="@id/party_pass_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_200x" android:text="@string/grab_your_party_pass" style="@style/Widget.Button.YoniStyle.Green" />
+    <Button android:textAppearance="@style/TitleText" android:id="@id/rsvp" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sem_spacing_padding_100x" android:text="@string/rsvp" />
+</com.yelp.android.ui.widgets.SpannableLinearLayout>

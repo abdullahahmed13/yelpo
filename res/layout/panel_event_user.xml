@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.ui.widgets.WidgetSpan android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.ui.widgets.SpannableRelativeLayout android:id="@id/user" android:layout_width="fill_parent" android:layout_height="wrap_content" style="?sublistCell">
+        <com.yelp.android.cookbook.CookbookUserPassport android:id="@id/user_passport" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentLeft="true" yelp:showMoreOptions="false" yelp:showTimeAgo="false" />
+        <androidx.appcompat.widget.SwitchCompat android:id="@android:id/text1" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/business_disclosure" android:paddingRight="@dimen/sem_spacing_padding_100x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@null" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:contentDescription="@null" />
+    </com.yelp.android.ui.widgets.SpannableRelativeLayout>
+</com.yelp.android.ui.widgets.WidgetSpan>

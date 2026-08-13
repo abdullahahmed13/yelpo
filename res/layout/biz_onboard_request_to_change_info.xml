@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/ref_color_teal_500" android:id="@id/request_to_change_number_cta" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_8" android:layout_marginBottom="@dimen/legacy_cookbook_size_12" android:text="@string/biz_onboard_verification_flow_change_number" style="@style/Cookbook.TextView.Body3_Bold" />
+    <com.yelp.android.cookbook.CookbookTextInput android:id="@id/request_to_change_email" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/legacy_cookbook_size_16" android:inputType="textEmailAddress" app:hint="@string/biz_onboard_email_option_email_label" app:textInputPlaceholder="@string/biz_onboard_email_option_email_placeholder" />
+    <com.yelp.android.cookbook.CookbookButton android:id="@id/send" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/biz_onboard_verification_flow_send" style="@style/Cookbook.Button.Core.Primary" />
+</LinearLayout>

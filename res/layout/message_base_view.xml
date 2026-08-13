@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:padding="@dimen/legacy_cookbook_size_16" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <Space android:layout_width="wrap_content" android:layout_height="@dimen/sem_spacing_gap_200x" />
+    <TextView android:textSize="@dimen/status_text_size" android:gravity="center" android:id="@id/messageHeader" android:padding="@dimen/sem_spacing_gap_200x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:layout_marginStart="@dimen/sem_spacing_gap_200x" />
+    <com.yelp.android.cookbook.CookbookTextView android:textColor="@color/gray_dark_interface" android:id="@id/messageTimestamp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="4.0dip" android:layout_marginStart="@dimen/sem_spacing_gap_200x" android:layout_marginEnd="@dimen/sem_spacing_gap_200x" style="@style/Cookbook.TextView.Body3_Regular" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/wholeMessageContainer" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <com.yelp.android.cookbook.CookbookImageView android:id="@id/avatar" android:layout_width="@dimen/avatar_image" android:layout_height="@dimen/avatar_image" android:src="@drawable/default_user_avatar_32x32" android:contentDescription="@null" android:layout_marginStart="@dimen/sem_spacing_gap_200x" yelp:shapeAppearanceOverlay="@style/Cookbook.Shapes.Circle" />
+        <LinearLayout android:orientation="vertical" android:id="@id/messageContainer" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sem_spacing_gap_200x" android:layout_marginEnd="@dimen/sem_spacing_gap_200x">
+            <ViewStub android:id="@id/messageContentStub" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <TextView android:textColor="@color/ref_color_gray_600" android:layout_gravity="end" android:id="@id/messageStatus" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/Cookbook.TextView.Body3_Bold" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:textSize="@dimen/status_text_size" android:gravity="center" android:id="@id/messageFooter" android:padding="@dimen/sem_spacing_gap_400x" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/message_status" />
+    <Space android:layout_width="wrap_content" android:layout_height="@dimen/sem_spacing_gap_200x" />
+</merge>

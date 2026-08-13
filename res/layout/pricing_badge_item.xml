@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/badge_icon" android:layout_width="@dimen/legacy_cookbook_size_16" android:layout_height="@dimen/legacy_cookbook_size_16" android:scaleType="center" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.yelp.android.cookbook.CookbookTextView android:gravity="center_vertical" android:id="@id/badge_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/ref_spacing_50x" app:layout_constraintStart_toEndOf="@id/badge_icon" app:layout_constraintTop_toTopOf="parent" style="@style/Cookbook.TextView.Body1_Regular" />
+</androidx.constraintlayout.widget.ConstraintLayout>

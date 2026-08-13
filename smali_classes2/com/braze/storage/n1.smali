@@ -1,0 +1,83 @@
+.class public final synthetic Lcom/braze/storage/n1;
+.super Lcom/yelp/android/j72/a;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/yelp/android/i72/q;
+.implements Lkotlin/coroutines/jvm/internal/SuspendFunction;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 7
+
+    .line 1
+    sget-object v2, Lcom/braze/storage/o1;->b:Lcom/braze/storage/m1;
+
+    .line 2
+    .line 3
+    const-string v5, "migrateEventsStorageToJson(Landroidx/datastore/migrations/SharedPreferencesView;Landroidx/datastore/preferences/core/Preferences;)Landroidx/datastore/preferences/core/Preferences;"
+
+    .line 4
+    .line 5
+    const/4 v6, 0x4
+
+    .line 6
+    const/4 v1, 0x3
+
+    .line 7
+    const-class v3, Lcom/braze/storage/m1;
+
+    .line 8
+    .line 9
+    const-string v4, "migrateEventsStorageToJson"
+
+    .line 10
+    .line 11
+    move-object v0, p0
+
+    .line 12
+    invoke-direct/range {v0 .. v6}, Lcom/yelp/android/j72/a;-><init>(ILjava/lang/Object;Ljava/lang/Class;Ljava/lang/String;Ljava/lang/String;I)V
+
+    .line 13
+    .line 14
+    .line 15
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/yelp/android/h8/e;
+
+    .line 2
+    .line 3
+    check-cast p2, Lcom/yelp/android/j8/g;
+
+    .line 4
+    .line 5
+    check-cast p3, Lkotlin/coroutines/Continuation;
+
+    .line 6
+    .line 7
+    iget-object p3, p0, Lcom/yelp/android/j72/a;->receiver:Ljava/lang/Object;
+
+    .line 8
+    .line 9
+    check-cast p3, Lcom/braze/storage/m1;
+
+    .line 10
+    .line 11
+    invoke-virtual {p3, p1, p2}, Lcom/braze/storage/m1;->a(Lcom/yelp/android/h8/e;Lcom/yelp/android/j8/g;)Lcom/yelp/android/j8/g;
+
+    .line 12
+    .line 13
+    .line 14
+    move-result-object p1
+
+    .line 15
+    return-object p1
+.end method

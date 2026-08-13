@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/filters_tag_root" android:paddingLeft="@dimen/sem_spacing_padding_100x" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_100x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookPill android:gravity="center" android:id="@id/filters_tag_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/search_tag_button_height" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:pillText="@string/filters" style="@style/Cookbook.Pill.Text" />
+</androidx.constraintlayout.widget.ConstraintLayout>

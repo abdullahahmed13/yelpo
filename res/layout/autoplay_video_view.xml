@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextureView android:id="@id/texture_view" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="@dimen/sem_spacing_padding_400x" android:layout_marginRight="@dimen/sem_spacing_padding_400x" android:layout_marginBottom="@dimen/sem_spacing_padding_400x" android:layout_alignTop="@id/preview" android:layout_alignBottom="@id/preview" />
+    <ImageView android:id="@id/preview" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sem_spacing_padding_400x" android:layout_marginRight="@dimen/sem_spacing_padding_400x" android:scaleType="fitCenter" android:adjustViewBounds="true" android:contentDescription="@null" />
+    <ImageView android:id="@id/audio_indicator" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_400x" android:tint="@color/white_interface" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:contentDescription="@null" />
+    <ImageView android:id="@id/play_icon" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent" android:src="@drawable/video_play_96x96" android:scaleType="center" android:tint="@color/white_interface" android:layout_alignTop="@id/preview" android:layout_alignBottom="@id/preview" android:contentDescription="@string/play_video" />
+</merge>

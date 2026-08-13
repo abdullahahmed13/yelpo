@@ -1,0 +1,202 @@
+[
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.alert",
+    "jsonFileName": "chaos-component-alert.json",
+    "displayName": "Alert"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.anchor",
+    "jsonFileName": "chaos-component-anchor.json",
+    "displayName": "Anchor"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.avatar",
+    "jsonFileName": "chaos-component-avatar.json",
+    "displayName": "Avatar"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.badge",
+    "jsonFileName": "chaos-component-badge.json",
+    "displayName": "Badge"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.blurred-container",
+    "jsonFileName": "chaos-component-blurred-container.json",
+    "displayName": "Blurred-container"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.bordered-container",
+    "jsonFileName": "chaos-component-bordered-container.json",
+    "displayName": "Bordered-container"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.button",
+    "jsonFileName": "chaos-component-button.json",
+    "displayName": "Button"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.carousel",
+    "jsonFileName": "chaos-component-carousel.json",
+    "displayName": "Carousel"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.chart",
+    "jsonFileName": "chaos-component-chart.json",
+    "displayName": "Chart"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.checkbox",
+    "jsonFileName": "chaos-component-checkbox.json",
+    "displayName": "Checkbox"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.dismissible-section",
+    "jsonFileName": "chaos-component-dismissible-section.json",
+    "displayName": "Dismissible-section"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.dynamic-component",
+    "jsonFileName": "chaos-component-dynamic-component.json",
+    "displayName": "Dynamic-component"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.expandable-text-box",
+    "jsonFileName": "chaos-component-expandable-text-box.json",
+    "displayName": "Expandable-text-box"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.for-each-dataset-row",
+    "jsonFileName": "chaos-component-for-each-dataset-row.json",
+    "displayName": "For-each-dataset-row"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.gradient-container",
+    "jsonFileName": "chaos-component-gradient-container.json",
+    "displayName": "Gradient-container"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.group-marker",
+    "jsonFileName": "chaos-component-group-marker.json",
+    "displayName": "Group-marker"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.heatmap",
+    "jsonFileName": "chaos-component-heatmap.json",
+    "displayName": "Heatmap"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.horizontal-stack",
+    "jsonFileName": "chaos-component-horizontal-stack.json",
+    "displayName": "Horizontal-stack"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.icon",
+    "jsonFileName": "chaos-component-icon.json",
+    "displayName": "Icon"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.illustration",
+    "jsonFileName": "chaos-component-illustration.json",
+    "displayName": "Illustration"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.image",
+    "jsonFileName": "chaos-component-image.json",
+    "displayName": "Image"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.large-business-passport",
+    "jsonFileName": "chaos-component-large-business-passport.json",
+    "displayName": "Large-business-passport"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.layered-container",
+    "jsonFileName": "chaos-component-layered-container.json",
+    "displayName": "Layered-container"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.markdown-text",
+    "jsonFileName": "chaos-component-markdown-text.json",
+    "displayName": "Markdown-text"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.pill",
+    "jsonFileName": "chaos-component-pill.json",
+    "displayName": "Pill"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.review-ribbon",
+    "jsonFileName": "chaos-component-review-ribbon.json",
+    "displayName": "Review-ribbon"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.separator",
+    "jsonFileName": "chaos-component-separator.json",
+    "displayName": "Separator"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.shimmer",
+    "jsonFileName": "chaos-component-shimmer.json",
+    "displayName": "Shimmer"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.small-business-passport",
+    "jsonFileName": "chaos-component-small-business-passport.json",
+    "displayName": "Small-business-passport"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.spinner",
+    "jsonFileName": "chaos-component-spinner.json",
+    "displayName": "Spinner"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.styled-text",
+    "jsonFileName": "chaos-component-styled-text.json",
+    "displayName": "Styled-text"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.switching-component",
+    "jsonFileName": "chaos-component-switching-component.json",
+    "displayName": "Switching-component"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.tabs-container",
+    "jsonFileName": "chaos-component-tabs-container.json",
+    "displayName": "Tabs-container"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.text-link",
+    "jsonFileName": "chaos-component-text-link.json",
+    "displayName": "Text-link"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.text-with-inline-icon",
+    "jsonFileName": "chaos-component-text-with-inline-icon.json",
+    "displayName": "Text-with-inline-icon"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.text",
+    "jsonFileName": "chaos-component-text.json",
+    "displayName": "Text"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.tip",
+    "jsonFileName": "chaos-component-tip.json",
+    "displayName": "Tip"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.tooltip-container",
+    "jsonFileName": "chaos-component-tooltip-container.json",
+    "displayName": "Tooltip-container"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.user-passport",
+    "jsonFileName": "chaos-component-user-passport.json",
+    "displayName": "User-passport"
+  },
+  {
+    "viewName": "common.public.internal.mocks.chaos.component.vertical-stack",
+    "jsonFileName": "chaos-component-vertical-stack.json",
+    "displayName": "Vertical-stack"
+  }
+]

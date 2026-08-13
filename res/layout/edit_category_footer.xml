@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/sem_color_divider_subtle" android:layout_width="fill_parent" android:layout_height="@dimen/sem_spacing_gap_200x" />
+    <TextView android:textAppearance="@style/SectionText" android:textColor="@color/sem_color_text_default" android:gravity="center_vertical" android:background="@color/sem_color_bg_default" android:paddingLeft="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="@string/add_category" android:drawableRight="@null" style="?sublistCell" />
+</LinearLayout>

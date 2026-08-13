@@ -1,0 +1,114 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.avatar",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "AvatarV1-small-with-url",
+                            "AvatarV1-medium-small-with-url",
+                            "AvatarV1-medium-with-url",
+                            "AvatarV1-large-with-url",
+                            "AvatarV1-xlarge-with-url",
+                            "AvatarV1-xxlarge-with-url",
+                            "AvatarV1-small-without-url",
+                            "AvatarV1-medium-small-without-url",
+                            "AvatarV1-medium-without-url",
+                            "AvatarV1-large-without-url",
+                            "AvatarV1-xlarge-without-url",
+                            "AvatarV1-xxlarge-without-url"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-small-with-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"size\": \"small\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-small\\\"}\", \"identifier\": \"mock-uuid-2\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-medium-small-with-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"size\": \"medium-small\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-medium-small\\\"}\", \"identifier\": \"mock-uuid-3\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-medium-with-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"size\": \"medium\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-medium\\\"}\", \"identifier\": \"mock-uuid-4\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-large-with-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"size\": \"large\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-large\\\"}\", \"identifier\": \"mock-uuid-5\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-xlarge-with-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"size\": \"xlarge\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-xlarge\\\"}\", \"identifier\": \"mock-uuid-6\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-xxlarge-with-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"url\": \"https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_960_720.png\", \"size\": \"xxlarge\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-xxlarge\\\"}\", \"identifier\": \"mock-uuid-7\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-small-without-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"size\": \"small\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-small\\\"}\", \"identifier\": \"mock-uuid-8\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-medium-small-without-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"size\": \"medium-small\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-medium-small\\\"}\", \"identifier\": \"mock-uuid-9\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-medium-without-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"size\": \"medium\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-medium\\\"}\", \"identifier\": \"mock-uuid-10\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-large-without-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"size\": \"large\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-large\\\"}\", \"identifier\": \"mock-uuid-11\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-xlarge-without-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"size\": \"xlarge\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-xlarge\\\"}\", \"identifier\": \"mock-uuid-12\"}]}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "AvatarV1-xxlarge-without-url",
+                    "type": "chaos.experimental.avatar.v1",
+                    "parameters": "{\"size\": \"xxlarge\", \"altText\": \"Avatar alt text\", \"onClick\": [{\"action_type\": \"chaos.experimental.show-toast.v1\", \"parameters\": \"{\\\"type\\\": \\\"success\\\", \\\"primaryMessageText\\\": \\\"Success\\\", \\\"secondaryMessageText\\\": \\\"onClick: AvatarV1-xxlarge\\\"}\", \"identifier\": \"mock-uuid-13\"}]}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [],
+            "initialViewId": "common.public.internal.mocks.chaos.component.avatar",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

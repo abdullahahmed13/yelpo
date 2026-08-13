@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/avatar" android:layout_width="@dimen/avatar_image" android:layout_height="@dimen/avatar_image" android:src="@drawable/default_user_avatar_32x32" android:contentDescription="@null" yelp:shapeAppearanceOverlay="@style/Cookbook.Shapes.Circle" />
+    <FrameLayout android:background="@drawable/rounded_gray_rect" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/legacy_cookbook_size_8">
+        <FrameLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/other_user_typing_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/legacy_cookbook_size_16" />
+    </FrameLayout>
+</merge>

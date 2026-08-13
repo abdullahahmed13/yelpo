@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/delivery_attributes_vertical_divider" android:layout_width="@dimen/pablo_divider_height" android:layout_height="fill_parent" android:layout_weight="0.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:background="@color/ref_color_gray_200" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+</FrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:id="@id/question_answer_scrollview" android:layout_width="fill_parent" android:layout_height="0.0dip" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textAppearance="@style/TitleText" android:id="@id/question_text" android:background="@drawable/white_cell_with_gutter" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <EditText android:textAppearance="@style/BodyText" android:gravity="top" android:id="@id/answer_edit_text" android:background="@drawable/white_cell_with_bottom_gray_stroke_border" android:padding="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="0.0dip" android:hint="@string/answer_a_question_hint" android:scrollHorizontally="false" android:layout_weight="1.0" android:inputType="textCapSentences|textMultiLine" />
+        </LinearLayout>
+    </ScrollView>
+    <Button android:id="@id/submit_button" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_200x" android:text="@string/post_answer" style="@style/Widget.Button.YoniStyle.Green" />
+</LinearLayout>

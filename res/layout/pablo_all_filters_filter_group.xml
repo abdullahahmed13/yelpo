@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/filter_group_parent" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:gravity="left" android:id="@id/filter_group_title" android:paddingBottom="@dimen/legacy_cookbook_size_12" android:focusable="true" android:layout_width="fill_parent" android:layout_height="wrap_content" android:paddingEnd="@dimen/legacy_cookbook_size_24" android:accessibilityHeading="true" style="@style/Cookbook.TextView.Header3" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/filters_group_recycler_view" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+    <View android:id="@id/filter_group_divider" android:background="@color/sem_color_divider_default" android:layout_width="fill_parent" android:layout_height="@dimen/separator_line_width" android:layout_marginTop="@dimen/legacy_cookbook_size_16" android:layout_marginBottom="@dimen/legacy_cookbook_size_16" />
+</LinearLayout>

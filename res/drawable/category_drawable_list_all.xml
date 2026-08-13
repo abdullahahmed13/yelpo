@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:opacity="opaque"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/food_24x24" />
+    <item android:drawable="@drawable/nightlife_24x24" />
+    <item android:drawable="@drawable/shopping_24x24" />
+    <item android:drawable="@drawable/ice_cream_24x24" />
+    <item android:drawable="@drawable/medical_24x24" />
+    <item android:drawable="@drawable/beauty_24x24" />
+    <item android:drawable="@drawable/tools_24x24" />
+    <item android:drawable="@drawable/key_24x24" />
+    <item android:drawable="@drawable/party_24x24" />
+    <item android:drawable="@drawable/music_24x24" />
+    <item android:drawable="@drawable/tennis_24x24" />
+    <item android:drawable="@drawable/professional_24x24" />
+    <item android:drawable="@drawable/car_24x24" />
+    <item android:drawable="@drawable/plane_24x24" />
+    <item android:drawable="@drawable/book_24x24" />
+    <item android:drawable="@drawable/house_24x24" />
+    <item android:drawable="@drawable/bone_24x24" />
+    <item android:drawable="@drawable/money_24x24" />
+    <item android:drawable="@drawable/star_24x24" />
+    <item android:drawable="@drawable/public_service_24x24" />
+    <item android:drawable="@drawable/television_24x24" />
+    <item android:drawable="@drawable/religion_24x24" />
+</layer-list>

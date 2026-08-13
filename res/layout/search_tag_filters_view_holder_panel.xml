@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/filters_tag_root" android:paddingLeft="@dimen/sem_spacing_padding_100x" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingRight="@dimen/sem_spacing_padding_100x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:background="@drawable/selector_search_tag_background" android:layout_width="wrap_content" android:foreground="?selectableItemBackground" style="@style/SearchTagButton">
+        <TextView android:textSize="12.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/filters_tag_num_selected_filters" android:background="@drawable/rounded_rectangle_blue_background" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:fontFamily="sans-serif" />
+        <ImageView android:layout_gravity="center" android:id="@id/filters_tag_icon" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/filter_24x24" android:contentDescription="@string/filters" />
+        <Space android:id="@id/filters_tag_space" android:layout_width="10.0dip" android:layout_height="fill_parent" />
+        <TextView android:textColor="@color/sem_color_text_default" android:gravity="center" android:layout_gravity="center_vertical" android:id="@id/filters_tag_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/filters" android:lines="1" />
+    </LinearLayout>
+</FrameLayout>

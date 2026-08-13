@@ -1,0 +1,312 @@
+{
+    "data": {
+        "chaosView": {
+            "views": [
+                {
+                    "identifier": "common.public.internal.mocks.chaos.component.badge",
+                    "layout": {
+                        "__typename": "ChaosSingleColumnLayout",
+                        "identifier": "mock-uuid-1",
+                        "main": [
+                            "BadgeV3-extraSmall-rounded",
+                            "BadgeV3-extraSmall-squared",
+                            "BadgeV3-small-rounded",
+                            "BadgeV3-small-squared",
+                            "BadgeV3-medium-rounded",
+                            "BadgeV3-medium-squared",
+                            "BadgeV3-large-rounded",
+                            "BadgeV3-large-squared",
+                            "BadgeV3-leading",
+                            "BadgeV3-trailing",
+                            "BadgeV3-red-light",
+                            "BadgeV3-blue-regular-50-percent",
+                            "BadgeV3-black-dark-border",
+                            "BadgeV3-black-regular-border-50-percent",
+                            "BadgeV3-dynamic-text",
+                            "BadgeV2-extraSmall-rounded",
+                            "BadgeV2-extraSmall-squared",
+                            "BadgeV2-small-rounded",
+                            "BadgeV2-small-squared",
+                            "BadgeV2-medium-rounded",
+                            "BadgeV2-medium-squared",
+                            "BadgeV2-large-rounded",
+                            "BadgeV2-large-squared",
+                            "BadgeV2-leading",
+                            "BadgeV2-trailing",
+                            "BadgeV2-red-light",
+                            "BadgeV2-black-dark-border",
+                            "BadgeV1-extraSmall-rounded",
+                            "BadgeV1-extraSmall-squared",
+                            "BadgeV1-small-rounded",
+                            "BadgeV1-small-squared",
+                            "BadgeV1-medium-rounded",
+                            "BadgeV1-medium-squared",
+                            "BadgeV1-large-rounded",
+                            "BadgeV1-large-squared",
+                            "BadgeV1-red-light",
+                            "BadgeV1-black-dark-border",
+                            "BadgeV1-dynamic-text"
+                        ],
+                        "margin": null,
+                        "padding": null,
+                        "horizontalAlignment": null
+                    },
+                    "onLoadActions": [
+                        "mock-uuid-2",
+                        "mock-uuid-3"
+                    ],
+                    "onConfigureActions": [],
+                    "onViewActions": [],
+                    "__typename": "ChaosView"
+                }
+            ],
+            "componentsJson": [
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-extraSmall-rounded",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"extraSmall-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"extraSmall\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-extraSmall-squared",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"extraSmall-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"extraSmall\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-small-rounded",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"small-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-small-squared",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"small-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-medium-rounded",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"medium-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-medium-squared",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"medium-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-large-rounded",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"large-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"large\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-large-squared",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"large-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"large\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-leading",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"leading\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"color\": \"ui-green-regular\", \"altText\": \"IconV1-Green\"}}, \"iconPosition\": \"leading\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-trailing",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"trailing\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"color\": \"ui-green-regular\", \"altText\": \"IconV1-Green\"}}, \"iconPosition\": \"trailing\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-red-light",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"ui-red-light\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"backgroundColor\": {\"color\": \"ui-red-light\", \"alpha\": 1.0}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-blue-regular-50-percent",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"ui-blue-regular-50%\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"backgroundColor\": {\"color\": \"ui-blue-regular\", \"alpha\": 0.5}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-black-dark-border",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"grayscale-black-dark-border\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"borderColor\": {\"color\": \"grayscale-black-dark\", \"alpha\": 1.0}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-black-regular-border-50-percent",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"grayscale-black-regular-border-50%\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"borderColor\": {\"color\": \"grayscale-black-regular\", \"alpha\": 0.5}}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV3-dynamic-text",
+                    "type": "chaos.component.badge.v3",
+                    "parameters": "{\"data\": {\"text\": \"\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"borderColor\": {\"color\": \"grayscale-black-dark\", \"alpha\": 1.0}}, \"dynamicText\": {\"name\": \"$view.chaos.properties.ephemeral.chaos_mocks_badge_v3_text\", \"type\": \"string\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-extraSmall-rounded",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"extraSmall-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"extraSmall\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-extraSmall-squared",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"extraSmall-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"extraSmall\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-small-rounded",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"small-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-small-squared",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"small-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-medium-rounded",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"medium-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-medium-squared",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"medium-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-large-rounded",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"large-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"large\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-large-squared",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"large-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"large\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-leading",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"leading\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"color\": \"ui-green-regular\", \"altText\": \"IconV1-Green\"}}, \"iconPosition\": \"leading\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-trailing",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"trailing\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"icon\": {\"data\": {\"name\": \"camera\", \"size\": \"16\", \"url\": \"https://s3-media0.fl.yelpcdn.com/assets/srv0/icons/9bcf79ce222c/android/drawable-mdpi/camera_v2_16x16.png\", \"color\": \"ui-green-regular\", \"altText\": \"IconV1-Green\"}}, \"iconPosition\": \"trailing\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-red-light",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"ui-red-light\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"backgroundColor\": \"ui-red-light\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV2-black-dark-border",
+                    "type": "chaos.experimental.badge.v2",
+                    "parameters": "{\"data\": {\"text\": \"grayscale-black-dark-border\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"borderColor\": \"grayscale-black-dark\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-extraSmall-rounded",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"extraSmall-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"extraSmall\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-extraSmall-squared",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"extraSmall-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"extraSmall\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-small-rounded",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"small-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-small-squared",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"small-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"small\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-medium-rounded",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"medium-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-medium-squared",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"medium-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"medium\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-large-rounded",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"large-rounded\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"large\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-large-squared",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"large-squared\", \"textStyle\": \"body1-text-regular\", \"shape\": \"squared\", \"size\": \"large\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-red-light",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"ui-red-light\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"backgroundColor\": \"ui-red-light\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-black-dark-border",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"grayscale-black-dark-border\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"borderColor\": \"grayscale-black-dark\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonComponent",
+                    "identifier": "BadgeV1-dynamic-text",
+                    "type": "chaos.experimental.badge.v1",
+                    "parameters": "{\"data\": {\"text\": \"\", \"textStyle\": \"body1-text-regular\", \"shape\": \"rounded\", \"size\": \"small\", \"borderColor\": \"grayscale-black-dark\"}, \"dynamicText\": {\"name\": \"$view.chaos.properties.ephemeral.chaos_mocks_badge_v1_text\", \"type\": \"string\"}}"
+                }
+            ],
+            "expressionsJson": [],
+            "actionsJson": [
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-2",
+                    "type": "chaos.experimental.set-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.properties.ephemeral.chaos_mocks_badge_v3_text\", \"type\": \"string\"}, \"value\": {\"dataType\": \"string\", \"data\": \"Dynamic Text\"}}"
+                },
+                {
+                    "__typename": "ChaosJsonAction",
+                    "identifier": "mock-uuid-3",
+                    "type": "chaos.experimental.set-property-value.v2",
+                    "parameters": "{\"property\": {\"name\": \"$view.chaos.properties.ephemeral.chaos_mocks_badge_v1_text\", \"type\": \"string\"}, \"value\": {\"dataType\": \"string\", \"data\": \"Dynamic Text\"}}"
+                }
+            ],
+            "initialViewId": "common.public.internal.mocks.chaos.component.badge",
+            "__typename": "ChaosConfiguration"
+        }
+    }
+}

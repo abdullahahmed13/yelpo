@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:background="@null" android:text="@string/read_before_reporting" style="?minorListSeparatorTextViewStyle" />
+        <com.yelp.android.ui.widgets.SpannedTextView android:id="@id/flagging_disclaimer" android:background="@drawable/selector_white_rect_inactive_default_states" android:layout_width="fill_parent" android:layout_height="wrap_content" yelp:position="left|right" style="?sublistCell" />
+        <TextView android:background="@null" android:text="@string/whats_the_problem" style="?minorListSeparatorTextViewStyle" />
+        <com.yelp.android.ui.widgets.recyclerview.YelpRecyclerView android:id="@id/flagging_list" android:layout_width="fill_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

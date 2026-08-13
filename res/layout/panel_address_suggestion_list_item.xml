@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.yelp.android.ui.widgets.SpannableRelativeLayout android:background="@drawable/selector_list_cell_full_divider" android:paddingTop="@dimen/sem_spacing_padding_200x" android:paddingBottom="@dimen/sem_spacing_padding_200x" android:layout_width="fill_parent" android:layout_height="wrap_content" android:minHeight="@dimen/clickable_size"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/icon" android:padding="@dimen/default_image_gap_size" android:paddingLeft="0.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:contentDescription="@null" />
+    <TextView android:textAppearance="@style/TitleText" android:id="@id/primary_address" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/icon" />
+    <TextView android:textAppearance="@style/CaptionText" android:textColor="@color/black_extra_light_interface" android:id="@id/secondary_address" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toRightOf="@id/icon" android:layout_below="@id/primary_address" />
+</com.yelp.android.ui.widgets.SpannableRelativeLayout>

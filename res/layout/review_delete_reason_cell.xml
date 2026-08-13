@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sem_spacing_padding_300x"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <CheckBox android:id="@id/selected_checkbox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sem_spacing_padding_300x" android:layout_alignParentTop="true" android:layout_alignParentStart="true" />
+    <TextView android:textAppearance="@style/TitleText" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toEndOf="@id/selected_checkbox" />
+    <TextView android:textAppearance="@style/BodyGreyText" android:id="@id/subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/title" android:layout_alignStart="@id/title" />
+</RelativeLayout>

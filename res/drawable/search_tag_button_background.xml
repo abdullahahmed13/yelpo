@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:dither="false" android:constantSize="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:yelp="http://schemas.android.com/apk/res-auto">
+    <item android:state_selected="true" yelp:state_compressed="true" yelp:state_left="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/slate_extra_light_interface" />
+                    <stroke android:width="@dimen/border" android:color="@color/slate_extra_light_interface" />
+                    <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="@dimen/sem_border_radius_small" android:bottomRightRadius="@dimen/sem_border_radius_small" />
+                </shape>
+            </item>
+            <item android:left="@dimen/border" android:top="@dimen/border" android:right="@dimen/border" android:bottom="@dimen/border">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/blue_regular_interface" />
+                    <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="@dimen/sem_border_radius_small" android:bottomRightRadius="@dimen/sem_border_radius_small" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_selected="true" yelp:state_compressed="false" yelp:state_left="true">
+        <layer-list>
+            <item android:right="-2.0dip">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/slate_extra_light_interface" />
+                    <stroke android:width="@dimen/border" android:color="@color/slate_extra_light_interface" />
+                    <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="0.0dip" android:bottomLeftRadius="@dimen/sem_border_radius_small" android:bottomRightRadius="0.0dip" />
+                </shape>
+            </item>
+            <item android:right="@dimen/border">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/blue_regular_interface" />
+                    <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="0.0dip" android:bottomLeftRadius="@dimen/sem_border_radius_small" android:bottomRightRadius="0.0dip" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item yelp:state_compressed="false" yelp:state_left="true">
+        <layer-list>
+            <item android:right="-2.0dip">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/gray_regular_interface" />
+                    <stroke android:width="@dimen/border" android:color="@color/slate_extra_light_interface" />
+                    <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="0.0dip" android:bottomLeftRadius="@dimen/sem_border_radius_small" android:bottomRightRadius="0.0dip" />
+                </shape>
+            </item>
+            <item android:left="@dimen/border" android:top="@dimen/border" android:right="@dimen/border" android:bottom="@dimen/border">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/gray_extra_light_interface" />
+                    <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="0.0dip" android:bottomLeftRadius="@dimen/sem_border_radius_small" android:bottomRightRadius="0.0dip" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_selected="false" yelp:state_compressed="true" yelp:state_left="true">
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/gray_regular_interface" />
+                    <stroke android:width="@dimen/border" android:color="@color/slate_extra_light_interface" />
+                    <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="@dimen/sem_border_radius_small" android:bottomRightRadius="@dimen/sem_border_radius_small" />
+                </shape>
+            </item>
+            <item android:left="@dimen/border" android:top="@dimen/border" android:right="@dimen/border" android:bottom="@dimen/border">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/gray_extra_light_interface" />
+                    <corners android:topLeftRadius="@dimen/sem_border_radius_small" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="@dimen/sem_border_radius_small" android:bottomRightRadius="@dimen/sem_border_radius_small" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_selected="true" yelp:state_right="true">
+        <layer-list>
+            <item android:left="-2.0dip">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/slate_extra_light_interface" />
+                    <stroke android:width="@dimen/border" android:color="@color/slate_extra_light_interface" />
+                    <corners android:topLeftRadius="0.0dip" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="0.0dip" android:bottomRightRadius="@dimen/sem_border_radius_small" />
+                </shape>
+            </item>
+            <item android:left="@dimen/border">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/blue_regular_interface" />
+                    <corners android:topLeftRadius="0.0dip" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="0.0dip" android:bottomRightRadius="@dimen/sem_border_radius_small" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item yelp:state_right="true">
+        <layer-list>
+            <item android:left="-2.0dip">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/slate_extra_light_interface" />
+                    <stroke android:width="@dimen/border" android:color="@color/slate_extra_light_interface" />
+                    <corners android:topLeftRadius="0.0dip" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="0.0dip" android:bottomRightRadius="@dimen/sem_border_radius_small" />
+                </shape>
+            </item>
+            <item android:left="@dimen/border" android:top="@dimen/border" android:right="@dimen/border" android:bottom="@dimen/border">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/gray_extra_light_interface" />
+                    <corners android:topLeftRadius="0.0dip" android:topRightRadius="@dimen/sem_border_radius_small" android:bottomLeftRadius="0.0dip" android:bottomRightRadius="@dimen/sem_border_radius_small" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item android:state_selected="true" yelp:state_middle="true">
+        <layer-list>
+            <item android:left="-2.0dip" android:right="-2.0dip">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/slate_extra_light_interface" />
+                    <stroke android:width="@dimen/border" android:color="@color/slate_extra_light_interface" />
+                </shape>
+            </item>
+            <item android:left="@dimen/border" android:right="@dimen/border">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/blue_regular_interface" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item yelp:state_middle="true">
+        <layer-list>
+            <item android:left="-2.0dip" android:right="-2.0dip">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/gray_light_interface" />
+                    <stroke android:width="@dimen/border" android:color="@color/slate_extra_light_interface" />
+                </shape>
+            </item>
+            <item android:left="@dimen/border" android:top="@dimen/border" android:right="@dimen/border" android:bottom="@dimen/border">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/gray_extra_light_interface" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

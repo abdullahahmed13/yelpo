@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.yelp.android.cookbook.CookbookImageView android:id="@id/image" android:layout_width="@dimen/biz_carousel_photo_size" android:layout_height="@dimen/biz_carousel_photo_size" android:src="@drawable/thumbnail_photo_frame" android:scaleType="centerCrop" android:adjustViewBounds="true" app:shapeAppearanceOverlay="@style/Cookbook.ImageViewOverlay" />
+    <ImageView android:layout_gravity="center" android:id="@id/play_video_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/video_play_56x56" android:tint="@color/white_interface" android:contentDescription="@string/play_video" />
+</FrameLayout>
